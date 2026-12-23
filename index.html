@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ジュフン アーカイブ — JUHOON ARCHIVE</title>
+<meta property="og:title" content="ジュフン アーカイブ">
+<meta property="og:description" content="◯年前の今日のジュフン。公式コンテンツ・出演・雑誌を日付ごとに遡る非公式アーカイブ">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%237fe0bd'/><text x='50' y='66' font-size='52' text-anchor='middle' font-weight='900'>주</text></svg>">
+<meta name="description" content="CORTISジュフンの公式コンテンツ・出演・雑誌を日付ごとに遡れる非公式アーカイブ">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+KR:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbfbf8; --bg2:#f1f4f6; --card:#ffffff; --line:#d8dee4;
+  --text:#111418; --muted:#46525e; --navy:#1d3a5f; --stripe:#6f93b8;
+  --gray:#9aa7b4; --mint:#c3d2e0; --mint-deep:#1d3a5f; --accent:#1d3a5f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-size:16.5px;
+  font-family:"Zen Kaku Gothic New","Noto Sans KR","Hiragino Kaku Gothic ProN",system-ui,sans-serif;
+  line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:var(--navy);text-decoration-color:var(--mint);text-decoration-thickness:2px;text-underline-offset:3px}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px 64px}
+header{padding:34px 0 8px;border-bottom:2px solid var(--text);position:relative}
+header::before{content:"";position:absolute;top:0;left:0;right:0;height:14px;
+  background:repeating-linear-gradient(90deg,var(--navy) 0 26px,#fff 26px 34px,var(--gray) 34px 44px,#fff 44px 50px,var(--stripe) 50px 62px,#fff 62px 70px)}
+.kicker{letter-spacing:.35em;font-size:11px;color:var(--navy);text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(28px,7vw,44px);margin:6px 0 2px;font-weight:800;line-height:1.2}
+h1 .thin{color:var(--navy);font-weight:300;box-shadow:inset 0 -0.32em 0 var(--mint)}
+.sub{color:var(--muted);font-size:15.5px;margin:4px 0 18px;max-width:34em}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:12px 0 16px}
+nav a{border:1px solid var(--line);border-radius:999px;padding:6px 14px;
+  font-size:13px;color:var(--text);text-decoration:none;background:var(--bg2)}
+nav a:active,nav a:hover{border-color:var(--navy);color:var(--navy);background:#eaf2f8}
+section{margin-top:36px}
+h2{font-size:24px;margin:0 0 4px;font-weight:900}
+h2 .kr{color:var(--navy);box-shadow:inset 0 -0.35em 0 var(--mint)}
+.lead{color:var(--muted);font-size:14.5px;margin:0 0 16px}
+.today-banner{background:#fff;border:2px solid var(--text);border-radius:6px;padding:20px;
+  box-shadow:8px 8px 0 var(--mint)}
+.today-banner .date{font-size:13px;color:var(--muted);letter-spacing:.15em}
+.today-banner .big{font-size:clamp(22px,6vw,32px);font-weight:800;margin:4px 0}
+.year-label{display:inline-block;background:var(--text);color:#fff;
+  font-weight:700;font-size:12px;border-radius:999px;padding:2px 12px;margin:14px 0 8px}
+.year-label::before{content:"● ";color:var(--mint)}
+.empty{border:1px dashed var(--line);border-radius:12px;padding:18px;color:var(--muted);
+  font-size:14px;background:var(--bg2)}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--navy);
+  border-radius:6px;padding:16px;margin:10px 0}
+.card .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--muted)}
+.badge{border:1px solid var(--stripe);color:var(--navy);border-radius:999px;
+  padding:1px 10px;font-size:11px;white-space:nowrap}
+.badge.plat{background:var(--navy);color:#fff;font-weight:700;border-color:var(--navy)}
+.card h3{margin:8px 0 2px;font-size:19px;line-height:1.5;font-weight:900}
+.card .orig{color:var(--muted);font-size:14px}
+.card .note{font-size:14.5px;color:#3d4752;margin-top:6px}
+.tags{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:11px;color:var(--navy);background:#eef4f9;border:1px solid var(--line);
+  border-radius:999px;padding:1px 8px}
+.card .src{margin-top:10px;font-size:13px}
+.controls{display:grid;gap:10px}
+.controls input[type=search],.controls select,.controls input[type=date]{
+  width:100%;background:var(--bg2);color:var(--text);border:1px solid var(--line);
+  border-radius:10px;padding:12px;font-size:15px}
+.filter-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+@media(max-width:560px){.filter-row{grid-template-columns:1fr}}
+button{background:var(--text);color:#fff;border:none;border-radius:999px;
+  padding:12px 20px;font-size:15px;font-weight:700;cursor:pointer}
+button.ghost{background:var(--bg2);color:var(--text);border:1px solid var(--line);font-weight:400}
+button:active{opacity:.8}
+.count{color:var(--muted);font-size:13px;margin:12px 0 0}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.cal-head .ym{font-weight:700;font-size:17px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal .dow{text-align:center;font-size:11px;color:var(--muted);padding:4px 0}
+.cal .day{aspect-ratio:1;border:1px solid var(--line);border-radius:8px;background:var(--bg2);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-size:13px;cursor:pointer;color:var(--muted);padding:0;font-weight:400}
+.cal .day.has{color:var(--text);border-color:var(--navy);font-weight:700}
+.cal .day.sel{background:var(--navy);color:#fff;font-weight:700}
+.cal .dot{width:6px;height:6px;border-radius:50%;background:var(--mint-deep);margin-top:2px}
+.cal .day.sel .dot{background:var(--mint)}
+.cal .blank{border:none;background:none;cursor:default}
+.inv-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table.inv{border-collapse:collapse;font-size:11px;min-width:760px;width:100%}
+table.inv th,table.inv td{border-bottom:1px solid var(--line);padding:6px 8px;
+  text-align:center;white-space:nowrap}
+table.inv th{background:var(--bg2);color:var(--muted);font-weight:600}
+table.inv td:first-child,table.inv th:first-child{text-align:left;position:sticky;left:0;background:var(--bg2)}
+.st-none{color:#a3adb8}.st-doing{color:#b8860b}.st-done{color:var(--mint-deep);font-weight:700}
+.legend{font-size:12px;color:var(--muted);margin-top:8px}
+footer{margin-top:56px;border-top:1px solid var(--line);padding-top:16px;
+  color:var(--muted);font-size:12px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.stat{border:1px solid var(--line);border-radius:12px;padding:10px 16px;background:var(--bg2)}
+.stat b{font-size:20px;color:var(--text);display:block;line-height:1.2;box-shadow:inset 0 -0.35em 0 var(--mint)}
+.stat span{font-size:11px;color:var(--muted)}
+
+.hero-photo{float:right;width:168px;margin:6px 0 14px 18px;background:#fff;padding:8px 8px 26px;
+  border:1px solid var(--line);box-shadow:6px 6px 0 var(--mint);transform:rotate(3deg)}
+.hero-photo img{width:100%;display:block;aspect-ratio:1;object-fit:cover}
+.hero-photo figcaption{font-size:11px;letter-spacing:.25em;text-align:center;margin-top:7px;color:var(--navy);font-weight:700}
+@media(max-width:560px){.hero-photo{width:118px;margin-left:12px}}
+.card{display:grid;grid-template-columns:176px 1fr;gap:16px;align-items:start}
+.card .thumb{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:4px;display:block;background:var(--bg2)}
+.card .thumb-ph{aspect-ratio:16/10;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  color:#fff;font-weight:900;background:repeating-linear-gradient(90deg,var(--navy) 0 22px,#fff 22px 29px,var(--gray) 29px 38px,#fff 38px 43px,var(--stripe) 43px 54px,#fff 54px 60px)}
+.card .thumb-ph span{background:var(--text);padding:2px 12px;border-radius:999px;font-size:13px}
+.card .thumb-ph small{background:var(--mint);color:var(--text);padding:0 10px;border-radius:999px;font-size:12px}
+@media(max-width:560px){.card{grid-template-columns:112px 1fr;gap:12px;padding:13px}}
+
+.bday-box{background:#fff;border:2px solid var(--text);border-radius:8px;
+  padding:20px;box-shadow:8px 8px 0 var(--stripe)}
+.bday-row{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end}
+@media(max-width:560px){.bday-row{grid-template-columns:1fr 1fr}.bday-row button{grid-column:1/-1}}
+.bday-row label{font-size:13px;font-weight:700;color:var(--navy)}
+.bday-row select{width:100%;background:#fff;color:var(--text);border:1.5px solid var(--text);
+  border-radius:10px;padding:12px;font-size:17px;margin-top:4px}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.intro-card{background:#fff;border:1px solid var(--line);border-top:6px solid var(--mint);border-radius:8px;padding:16px}
+.intro-card h3{margin:0 0 6px;font-size:18px}
+.intro-card p{margin:0;font-size:14.5px;color:#3d4752}
+.starter{counter-reset:st;display:grid;gap:10px}
+.starter a{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:8px;padding:12px 16px;color:var(--text);text-decoration:none}
+.starter a::before{counter-increment:st;content:counter(st);background:var(--navy);color:#fff;
+  width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-weight:900;flex:none}
+.starter small{display:block;color:var(--muted)}
+
+/* v5 compact + tabs */
+.wrap{max-width:760px;padding-bottom:96px}
+header{padding-top:26px}
+h1{font-size:clamp(26px,6.5vw,38px)}
+.hero-photo{width:104px;padding:6px 6px 20px}
+@media(max-width:560px){.hero-photo{width:88px}}
+.stats{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;clear:both}
+.stat{flex:none;padding:7px 12px}.stat b{font-size:17px}
+nav{display:none}
+section{margin-top:22px}
+section.tabpage{display:none}
+section.tabpage.active{display:block}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,255,255,.96);
+  border-top:2px solid var(--text);display:flex;justify-content:center;gap:2px;
+  padding:8px 6px calc(8px + env(safe-area-inset-bottom))}
+.tabbar button{background:none;color:var(--muted);border-radius:999px;padding:9px 13px;font-size:14px;font-weight:700}
+.tabbar button.active{background:var(--text);color:#fff}
+.tabbar button.active::after{content:"";display:block;height:3px;background:var(--mint);border-radius:2px;margin-top:2px}
+.card{grid-template-columns:132px 1fr;gap:13px;padding:12px;margin:8px 0}
+@media(max-width:560px){.card{grid-template-columns:104px 1fr}}
+.card h3{font-size:16.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .note{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13.5px}
+.card .orig{display:none}
+.tags{display:none}
+.card .src{margin-top:6px;font-size:13.5px;font-weight:700}
+.badge{font-size:10.5px;padding:0 8px}
+.today-banner{padding:14px 16px}.today-banner .big{font-size:clamp(20px,5.5vw,28px)}
+.lead{margin-bottom:12px}
+.intro-grid{grid-template-columns:1fr 1fr}
+@media(max-width:560px){.intro-grid{grid-template-columns:1fr}}
+footer{margin-top:32px}
+
+/* v7 magazine cover */
+body{background:#eceff1}
+.wrap{max-width:640px;padding:0 12px 96px}
+header.cover{border:none;padding:12px 0 0}
+header.cover::before{display:none}
+.cover-photo{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 14px 34px rgba(17,20,24,.28)}
+.cover-photo img{width:100%;height:min(62vh,520px);object-fit:cover;object-position:center 22%;display:block}
+.cover-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,30,.34),transparent 34%,transparent 52%,rgba(10,18,30,.78))}
+.cover-top{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;
+  padding:16px 18px;color:#fff;font-size:11px;font-weight:900;letter-spacing:.32em}
+.cover-title{position:absolute;left:20px;right:20px;bottom:20px;color:#fff}
+.cover-kr{font-size:clamp(38px,11vw,58px);font-weight:900;line-height:1.12;letter-spacing:.01em;
+  text-shadow:0 3px 18px rgba(0,0,0,.45)}
+.cover-name{box-shadow:inset 0 -0.30em 0 var(--mint);color:#fff}
+.cover-sub{margin-top:10px;display:inline-block;background:#fff;color:var(--text);
+  font-weight:900;font-size:13px;letter-spacing:.14em;padding:4px 14px;border-radius:999px}
+.poyoyoi{position:absolute;right:18px;top:64px;width:84px;height:84px;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#d9fff0,var(--mint) 62%,#4ecfa5);
+  display:flex;align-items:center;justify-content:center;transform:rotate(10deg);
+  box-shadow:0 8px 20px rgba(0,0,0,.30);animation:floaty 3.6s ease-in-out infinite}
+.poyoyoi span{font-size:11px;font-weight:900;letter-spacing:.08em;color:#06382a}
+@keyframes floaty{0%,100%{transform:rotate(10deg) translateY(0)}50%{transform:rotate(10deg) translateY(-7px)}}
+.cover-bar{display:flex;align-items:center;gap:10px;margin:14px 2px 0;
+  font-size:10.5px;font-weight:900;letter-spacing:.28em;color:var(--navy)}
+.cover-bar i{flex:1;height:10px;border-radius:3px;
+  background:repeating-linear-gradient(90deg,var(--navy) 0 20px,#fff 20px 26px,var(--gray) 26px 34px,#fff 34px 39px,var(--stripe) 39px 50px,#fff 50px 55px)}
+.stats{margin-top:12px}
+.stat{background:#fff;border:none;box-shadow:0 3px 10px rgba(17,20,24,.08)}
+h2{font-size:21px}
+.today-banner{background:var(--text);color:#fff;border:none;border-radius:16px;box-shadow:8px 8px 0 var(--mint)}
+.today-banner .date{color:var(--mint);font-weight:900;letter-spacing:.22em}
+.card{border:none;border-radius:14px;box-shadow:0 4px 14px rgba(17,20,24,.08)}
+.card .thumb,.card .thumb-ph{border-radius:10px}
+.year-label{background:var(--navy)}
+.bday-box{border:none;border-radius:16px;box-shadow:8px 8px 0 var(--stripe)}
+.tabbar{background:rgba(17,20,24,.96);border-top:none}
+.tabbar button{color:#c7d2dc}
+.tabbar button.active{background:#fff;color:var(--text)}
+
+/* v8 photo-first, less text, more fun */
+.stats{display:none}
+.cover-photo img{height:min(56vh,470px)}
+.strip{display:flex;gap:8px;overflow-x:auto;margin:14px -12px 0;padding:2px 12px 8px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip a{flex:none;width:118px;text-decoration:none}
+.strip img{width:118px;height:118px;object-fit:cover;border-radius:12px;display:block;
+  box-shadow:0 4px 12px rgba(17,20,24,.16)}
+.strip span{display:block;font-size:11px;font-weight:700;color:var(--muted);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:4px}
+.lead{font-size:13px;letter-spacing:.1em}
+.card{grid-template-columns:1fr;padding:0;overflow:hidden}
+.card .thumb,.card .thumb-ph{aspect-ratio:16/9;border-radius:0}
+.card>div:last-child{padding:12px 16px 14px}
+.card .note,.card .meta .badge:not(.plat){display:none}
+.card h3{font-size:17px;-webkit-line-clamp:2}
+.card .src{font-size:13px}
+#tl-body,#cal-body,#today-body,#b-body{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#today-body .today-banner,#today-body .year-label,#b-body .today-banner,#b-body .empty,
+#cal-body .empty,#tl-body .empty{grid-column:1/-1}
+#today-body .year-label{justify-self:start}
+@media(max-width:560px){#tl-body,#cal-body{grid-template-columns:1fr 1fr;gap:10px}
+  #today-body,#b-body{grid-template-columns:1fr}}
+.gacha-btn{width:100%;padding:18px;font-size:18px;border-radius:16px;
+  background:linear-gradient(135deg,var(--navy),#2f5b8f);box-shadow:0 8px 20px rgba(29,58,95,.35)}
+.gacha-btn:active{transform:scale(.98)}
+#random-body .card{animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{0%{transform:scale(.86) rotate(-1.5deg);opacity:0}100%{transform:scale(1) rotate(0);opacity:1}}
+.rarity{display:inline-block;font-weight:900;letter-spacing:.2em;font-size:13px;
+  padding:3px 16px;border-radius:999px;margin:16px 0 4px}
+.rarity.ssr{background:linear-gradient(90deg,#ffe27a,#ffb347);color:#5c3a00}
+.rarity.sr{background:var(--navy);color:#fff}
+.rarity.r{background:#dbe7f2;color:var(--navy)}
+.tabbar button{padding:9px 11px;font-size:13.5px}
+
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;background:#fff;color:var(--text);border:1.5px solid var(--text);
+  padding:8px 16px;font-size:14px}
+.chips button.on{background:var(--text);color:#fff}
+.chips.songs button{border-color:var(--stripe);color:var(--navy);font-weight:700}
+.chips.songs button.on{background:var(--navy);color:#fff}
+.card{position:relative}
+.fav-btn{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border-radius:50%;
+  background:rgba(255,255,255,.92);color:#b7c2cc;font-size:20px;padding:0;line-height:1;
+  box-shadow:0 3px 10px rgba(17,20,24,.18)}
+.fav-btn.on{color:#ff4d7e}
+
+/* v14 スマホ最適化 */
+img{max-width:100%}
+.cover-photo img{width:100%;height:min(54svh,470px);object-fit:cover}
+@media(max-width:560px){
+  .wrap{padding:0 10px 92px}
+  .cover-photo{border-radius:14px}
+  .cover-photo img{height:46svh;min-height:300px;object-position:center 20%}
+  .cover-kr{font-size:34px}
+  .cover-title{left:16px;right:16px;bottom:16px}
+  .cover-sub{font-size:11.5px;padding:3px 10px}
+  .strip a,.strip img{width:104px}
+  .strip img{height:104px}
+  .card h3{font-size:14.5px}
+  .card>div:last-child{padding:10px 12px 12px}
+  .tabbar button{padding:9px 8px;font-size:12.5px}
+  h2{font-size:19px}
+}
+@media(min-width:900px){
+  .wrap{max-width:880px}
+  #tl-body,#cal-body{grid-template-columns:repeat(3,1fr)}
+  #today-body,#b-body{grid-template-columns:1fr 1fr}
+}
+
+/* v17 表紙はスマホで全体が収まる形に */
+@media(max-width:560px){
+  .cover-photo img{height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center}
+  .cover-kr{font-size:30px}
+}
+
+/* v19 エディトリアル方向: 黒白のみ・角なし・細い線 */
+:root{--navy:#111;--stripe:#999;--mint:#e8e8e8;--mint-deep:#111;--line:#e3e3e3;--bg2:#f6f6f6;--muted:#6b6b6b}
+body{font-family:"Archivo","Noto Sans JP","Noto Sans KR",sans-serif;letter-spacing:-.01em}
+.cover-bar{display:none}
+.cover-kr{font-family:"Noto Sans KR","Archivo",sans-serif;font-weight:900;letter-spacing:-.04em}
+.cover-sub,.kicker{letter-spacing:.3em;text-transform:uppercase}
+.card{border:none;border-top:1px solid var(--line);border-left:none;border-radius:0;padding:14px 0;margin:0;box-shadow:none}
+.card .thumb,.card .thumb-ph,.strip img{border-radius:0}
+.card .thumb-ph{background:#111}
+.badge,.tag{border-radius:0;border-color:#111;color:#111;background:#fff}
+.badge.plat{background:#111}
+button,.chips button{border-radius:0}
+.chips button{background:#fff;color:#111;border:1px solid #111}
+.chips button.on{background:#111;color:#fff}
+.today-banner{border:none;border-top:2px solid #111;border-radius:0;padding:18px 0}
+.cal .day{border-radius:0}
+.cal .day.sel{background:#111}
+.tabbar{border-top:1px solid #111}
+h2 .kr,h1 .thin{box-shadow:none;color:#111}
+a{color:#111}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Noto+Sans+KR:wght@500;700;900&family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet"></head>
+<body>
+<div class="wrap">
+<header class="cover">
+  <div class="cover-photo"><img id="cover-img" src="assets/juhoon-hero.jpg" alt="ジュフン">
+    <div class="cover-shade"></div>
+    <div class="cover-top"><span>JUHOON ARCHIVE</span><span id="cover-date"></span></div>
+    <div class="cover-title">
+      <div class="cover-kr"><span class="cover-name">주훈</span> 아카이브</div>
+      <div class="cover-sub">◯年前の今日のジュフン</div> <div class="cover-sub" id="bday-count" style="background:var(--mint)"></div>
+    </div>
+  </div>
+  <div class="cover-bar"><i></i><span>2025.07.14 —</span><a href="https://x.com/5ortiis" target="_blank" rel="noopener" style="color:var(--navy);text-decoration:none">𝕏 @5ortiis</a><i></i></div>
+  <div class="strip" id="strip"></div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<section id="today" class="tabpage">
+  <h2><span class="kr">오늘</span> — ◯年前の今日</h2>
+  <p class="lead" id="today-lead"></p>
+  <div id="today-body"><div class="empty">読み込み中…</div></div>
+</section>
+
+<section id="calendar" class="tabpage">
+  <h2>日付から探す</h2>
+  <p class="lead">日付を選ぶと、その日のエントリと、過去の同月同日をまとめて表示します。ドットのある日は収録済みエントリがある日です。</p>
+  <div class="controls" style="margin-bottom:14px">
+    <input type="date" id="date-input" aria-label="日付を指定">
+  </div>
+  <div class="cal-head">
+    <button class="ghost" id="cal-prev" aria-label="前の月">‹</button>
+    <div class="ym" id="cal-ym"></div>
+    <button class="ghost" id="cal-next" aria-label="次の月">›</button>
+  </div>
+  <div class="cal" id="cal"></div>
+  <div id="date-body" style="margin-top:16px"></div>
+</section>
+
+<section id="timeline" class="tabpage">
+  <h2>一覧</h2>
+  <div class="chips" id="quick-chips"></div>
+  <div class="chips songs" id="song-chips"></div>
+  <div class="controls">
+    <input type="search" id="q" placeholder="キーワード検索（例：GO! / 音楽番組 / 誕生日）">
+    <div class="filter-row">
+      <select id="f-platform" aria-label="プラットフォーム"></select>
+      <select id="f-type" aria-label="種別"></select>
+      <select id="f-scope" aria-label="ソロ・ユニット・グループ">
+        <option value="">ソロ/ユニット/グループ：すべて</option>
+        <option value="solo">ソロ</option>
+        <option value="unit">ユニット</option>
+        <option value="group">グループ</option>
+      </select>
+    </div>
+  </div>
+  <p class="count" id="tl-count"></p>
+  <div id="tl-body"></div>
+</section>
+
+
+<section id="birthday" class="tabpage">
+  <h2>あなたの誕生日の<span class="kr">주훈</span></h2>
+  <p class="lead">あなたの誕生日と同じ月日に、ジュフンは何をしていた？ 月日を選んでね（年は不要）。</p>
+  <div class="bday-box">
+    <div class="bday-row">
+      <label>月<select id="b-month"></select></label>
+      <label>日<select id="b-day"></select></label>
+      <button id="b-btn">ジュフンを探す</button>
+    </div>
+    <div id="b-body" style="margin-top:16px"></div>
+  </div>
+</section>
+
+<section id="random" class="tabpage">
+  <h2>ジュフンガチャ</h2>
+  <button id="random-btn" class="gacha-btn">🎲 ジュフンを引く</button>
+  <div id="random-body"></div>
+</section>
+
+<section id="inventory" class="tabpage">
+  <h2>収録状況（棚卸し）</h2>
+  <p class="lead">プラットフォーム×月ごとの棚卸し状態です。「未着手」はまだ確認できていない期間で、コンテンツが無かったという意味ではありません。</p>
+  <div class="inv-scroll"><table class="inv" id="inv-table"></table></div>
+  <p class="legend">○ 未着手　◐ 進行中　● 完了</p>
+</section>
+
+<footer>
+  <p>本サイトはファンによる非公式アーカイブです。CORTIS／BIGHIT MUSICとは関係ありません。各コンテンツの権利は権利者に帰属します。掲載はタイトル・日付・元リンクを中心とし、公式ページへの誘導を目的としています。</p>
+  <p>収録範囲：公式コンテンツ＋出演・雑誌。ファン撮影の写真・動画（ファンカム、プレビュー）は収録しません。</p>
+</footer>
+</div>
+<div class="tabbar" role="tablist">
+  <button data-tab="today" class="active">오늘</button>
+  <button data-tab="birthday">誕生日</button>
+  <button data-tab="calendar">カレンダー</button>
+  <button data-tab="timeline">一覧</button>
+  <button data-tab="random">🎲 ガチャ</button>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+let ENTRIES=[], INVENTORY=null;
+const params=new URLSearchParams(location.search);
+function todayStr(){
+  const p=params.get('date');
+  if(p && /^\d{4}-\d{2}-\d{2}$/.test(p)) return p;
+  const d=new Date();
+  return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+}
+const TODAY=todayStr();
+function fmtDate(s){
+  if(!s) return '';
+  const [y,m,d]=s.split('-').map(Number);
+  const dow='日月火水木金土'[new Date(y,m-1,d).getDay()];
+  return `${y}年${m}月${d}日（${dow}）`;
+}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+const SCOPE_JA={solo:'ソロ',unit:'ユニット',group:'グループ'};
+function card(e){
+  const names=(e.members&&e.members.names||[]).join(' · ');
+  const ev=e.event_date&&e.event_date!==e.published_date
+    ? `<span>開催・撮影日 ${fmtDate(e.event_date)}</span>`:'';
+  const tags=(e.tags||[]).map(t=>`<span class="tag">#${esc(t)}</span>`).join('');
+  const yt=(e.url||'').match(/(?:v=|youtu\.be\/)([\w-]{11})/);
+  const thumb=e.thumbnail||(yt?`https://img.youtube.com/vi/${yt[1]}/mqdefault.jpg`:null);
+  const visual=thumb?`<img class="thumb" src="${esc(thumb)}" alt="" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=this.src.replace('mqdefault','hqdefault')">`
+    :`<div class="thumb-ph"><span>${esc(e.platform)}</span><small>${esc(e.published_date.slice(5).replace('-','/'))}</small></div>`;
+  return `<article class="card">
+    <button class="fav-btn ${FAVS.has(e.id)?'on':''}" data-fav="${esc(e.id)}" aria-label="お気に入り">♥</button>
+    ${visual}
+    <div>
+    <div class="meta">
+      <span class="badge plat">${esc(e.platform)}</span>
+      <span class="badge">${esc(e.type)}</span>
+      <span class="badge">${esc(SCOPE_JA[e.members&&e.members.scope]||'')}</span>
+      <span>${fmtDate(e.published_date)} 公開</span>${ev}
+    </div>
+    <h3>${esc(e.title_ja)}</h3>
+    ${e.title_original&&e.title_original!==e.title_ja?`<div class="orig">${esc(e.title_original)}</div>`:''}
+    ${names?`<div class="note">${esc(names)}</div>`:''}
+    ${e.note?`<div class="note">${esc(e.note)}</div>`:''}
+    ${tags?`<div class="tags">${tags}</div>`:''}
+    ${e.url?`<div class="src"><a href="${esc(e.url)}" target="_blank" rel="noopener">元のコンテンツを見る ↗</a></div>`:''}
+    </div>
+  </article>`;
+}
+function sameMonthDay(dateStr){
+  const md=dateStr.slice(5);
+  return ENTRIES.filter(e=>e.published_date.slice(5)===md)
+    .sort((a,b)=>b.published_date.localeCompare(a.published_date));
+}
+function renderOnThisDay(dateStr,container,{includeSameYear=true}={}){
+  const baseYear=Number(dateStr.slice(0,4));
+  let list=sameMonthDay(dateStr);
+  if(!includeSameYear) list=list.filter(e=>Number(e.published_date.slice(0,4))!==baseYear);
+  if(!list.length){
+    // 近い日付の提案：前後14日以内で最も近いもの最大3件
+    const t=new Date(dateStr+'T00:00:00');
+    const near=ENTRIES.map(e=>({e,diff:Math.abs((new Date(e.published_date+'T00:00:00')-t)/864e5)}))
+      .filter(x=>x.diff>0&&x.diff<=45).sort((a,b)=>a.diff-b.diff).slice(0,3);
+    container.innerHTML=`<div class="empty">この日付（${fmtDate(dateStr)}）の同月同日は、まだ収録できていない日です。棚卸しが進むとここに表示されます。</div>`
+      +(near.length?`<p class="lead" style="margin-top:14px">近い日付の収録済みエントリ：</p>`+near.map(x=>card(x.e)).join(''):'');
+    return;
+  }
+  const years=[...new Set(list.map(e=>Number(e.published_date.slice(0,4))))];
+  container.innerHTML=years.map(y=>{
+    const diff=baseYear-y;
+    const label=diff===0?'今年の今日':diff===1?'1년 전 오늘（1年前の今日）':`${diff}년 전 오늘（${diff}年前の今日）`;
+    return `<div><span class="year-label">${label} · ${y}年</span>`
+      +list.filter(e=>Number(e.published_date.slice(0,4))===y).map(card).join('')+'</div>';
+  }).join('');
+}
+function renderToday(){
+  $('#today-lead').textContent=fmtDate(TODAY);
+  const past=sameMonthDay(TODAY).filter(e=>e.published_date<TODAY);
+  const body=$('#today-body');
+  if(past.length){
+    body.innerHTML=`<div class="today-banner"><div class="date">${TODAY}</div>
+      <div class="big">${Number(TODAY.slice(0,4))-Number(past[0].published_date.slice(0,4))}년 전 오늘의 주훈</div></div>`;
+    const div=document.createElement('div');body.appendChild(div);
+    renderOnThisDay(TODAY,div,{includeSameYear:false});
+  }else{
+    renderOnThisDay(TODAY,body,{includeSameYear:false});
+  }
+}
+/* カレンダー */
+let calY=Number(TODAY.slice(0,4)), calM=Number(TODAY.slice(5,7));
+let selectedDate=TODAY;
+function renderCal(){
+  $('#cal-ym').textContent=`${calY}年${calM}月`;
+  const first=new Date(calY,calM-1,1), startDow=first.getDay();
+  const days=new Date(calY,calM,0).getDate();
+  const has=new Set(ENTRIES.map(e=>e.published_date));
+  let html='日月火水木金土'.split('').map(d=>`<div class="dow">${d}</div>`).join('');
+  for(let i=0;i<startDow;i++) html+='<div class="blank"></div>';
+  for(let d=1;d<=days;d++){
+    const s=`${calY}-${String(calM).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
+    html+=`<button class="day ${has.has(s)?'has':''} ${s===selectedDate?'sel':''}" data-date="${s}">${d}${has.has(s)?'<span class="dot"></span>':''}</button>`;
+  }
+  $('#cal').innerHTML=html;
+  document.querySelectorAll('#cal .day').forEach(b=>b.addEventListener('click',()=>{
+    selectDate(b.dataset.date);
+  }));
+}
+function selectDate(s){
+  selectedDate=s;
+  $('#date-input').value=s;
+  calY=Number(s.slice(0,4));calM=Number(s.slice(5,7));
+  renderCal();
+  const exact=ENTRIES.filter(e=>e.published_date===s);
+  let html=`<h3 style="margin:0 0 8px">${fmtDate(s)}</h3>`;
+  html+=exact.length?exact.map(card).join('')
+    :`<div class="empty">この日付のエントリはまだ収録できていません。</div>`;
+  html+=`<p class="lead" style="margin-top:18px">過去の同月同日：</p><div id="sameday"></div>`;
+  $('#date-body').innerHTML=html;
+  renderOnThisDay(s,$('#sameday'),{includeSameYear:false});
+}
+/* タイムライン */
+function fillSelect(sel,values,label){
+  sel.innerHTML=`<option value="">${label}：すべて</option>`
+    +values.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');
+}
+let TL_LIMIT=60;
+function renderTimeline(){
+  const q=$('#q').value.trim().toLowerCase();
+  const plat=$('#f-platform').value, type=$('#f-type').value, scope=$('#f-scope').value;
+  const list=ENTRIES.filter(e=>{
+    if(QUICK==='solo'&&(e.members||{}).scope!=='solo')return false;
+    if(QUICK==='fav'&&!FAVS.has(e.id))return false;
+    if(QUICK&&QUICK!=='solo'&&QUICK!=='fav'&&e.type!==QUICK)return false;
+    if(plat&&e.platform!==plat)return false;
+    if(type&&e.type!==type)return false;
+    if(scope&&(e.members||{}).scope!==scope)return false;
+    if(q){
+      const hay=[e.title_ja,e.title_original,e.platform,e.type,e.note,
+        ...(e.tags||[]),...((e.members||{}).names||[])].join(' ').toLowerCase();
+      if(!hay.includes(q))return false;
+    }
+    return true;
+  }).sort((a,b)=>b.published_date.localeCompare(a.published_date));
+  $('#tl-count').textContent=`${list.length}件 / 全${ENTRIES.length}件`;
+  $('#tl-body').innerHTML=list.length?list.slice(0,TL_LIMIT).map(card).join('')+(list.length>TL_LIMIT?`<button class="ghost" id="tl-more" style="grid-column:1/-1">もっと見る（残り${list.length-TL_LIMIT}件）</button>`:'')
+    :`<div class="empty">条件に合うエントリがありません。</div>`;
+  const mb=$('#tl-more');if(mb)mb.addEventListener('click',()=>{TL_LIMIT+=60;renderTimeline();});
+}
+/* 収録状況 */
+function renderInventory(){
+  if(!INVENTORY){$('#inv-table').innerHTML='<tr><td>収録状況データ未読み込み</td></tr>';return;}
+  const months=INVENTORY.months, rows=INVENTORY.platforms;
+  const mark={none:'○',doing:'◐',done:'●'};
+  let html='<tr><th>プラットフォーム</th>'+months.map(m=>`<th>${m.slice(2)}</th>`).join('')+'</tr>';
+  for(const p of rows){
+    html+=`<tr><td>${esc(p.name)}</td>`+months.map(m=>{
+      const st=(p.status||{})[m]||'none';
+      return `<td class="st-${st}">${mark[st]||'○'}</td>`;
+    }).join('')+'</tr>';
+  }
+  $('#inv-table').innerHTML=html;
+}
+function renderStats(){
+  const dates=ENTRIES.map(e=>e.published_date).sort();
+  const plats=new Set(ENTRIES.map(e=>e.platform)).size;
+  $('#stats').innerHTML=`
+    <div class="stat"><b>${ENTRIES.length}</b><span>収録エントリ</span></div>
+    <div class="stat"><b>${plats}</b><span>プラットフォーム</span></div>
+    <div class="stat"><b>${dates[0]||'-'}</b><span>最古の収録日</span></div>
+    <div class="stat"><b>${dates[dates.length-1]||'-'}</b><span>最新の収録日</span></div>`;
+}
+async function load(){
+  try{
+    const load=async n=>{for(const p of ['data/'+n,'../data/'+n]){try{const r=await fetch(p);if(r.ok)return await r.json();}catch(e){}}return null;};
+    ENTRIES=await load('entries.json');
+    if(!ENTRIES) throw new Error('entries.json not found');
+    INVENTORY=await load('inventory.json');
+  }catch(err){
+    $('#today-body').innerHTML=`<div class="empty">データを読み込めませんでした（${esc(err.message)}）。ローカルで開く場合は、juhoon-archiveフォルダで簡易サーバーを起動して開いてください（README参照）。</div>`;
+    return;
+  }
+  fillSelect($('#f-platform'),[...new Set(ENTRIES.map(e=>e.platform))].sort(),'プラットフォーム');
+  fillSelect($('#f-type'),[...new Set(ENTRIES.map(e=>e.type))].sort(),'種別');
+  document.getElementById('cover-date').textContent=TODAY.replaceAll('-','.');
+  {const now=new Date(TODAY+'T00:00:00');let bd=new Date(now.getFullYear(),0,3);
+   if(bd<now)bd=new Date(now.getFullYear()+1,0,3);
+   const d=Math.round((bd-now)/864e5);
+   document.getElementById('bday-count').textContent=d===0?'🎂 今日はジュフンの誕生日！':`🎂 誕生日まであと${d}日`;}renderStats();renderToday();renderCal();selectDate(TODAY);initBirthday();renderStrip();renderChips();dailyCover();showTab((location.hash||'#today').slice(1) in TAB_GROUPS?(location.hash||'#today').slice(1):'today');
+  renderTimeline();renderInventory();
+}
+$('#cal-prev').addEventListener('click',()=>{calM--;if(calM<1){calM=12;calY--;}renderCal();});
+$('#cal-next').addEventListener('click',()=>{calM++;if(calM>12){calM=1;calY++;}renderCal();});
+$('#date-input').addEventListener('change',e=>{if(e.target.value)selectDate(e.target.value);});
+['q','f-platform','f-type','f-scope'].forEach(id=>{
+  document.getElementById(id).addEventListener('input',()=>{TL_LIMIT=60;renderTimeline();});
+});
+$('#random-btn').addEventListener('click',()=>{
+  const e=ENTRIES[Math.floor(Math.random()*ENTRIES.length)];
+  const rarity=e.members&&e.members.scope==='solo'?['SSR','ssr']:e.type==='出演'||e.type==='雑誌'?['SR','sr']:['R','r'];
+  $('#random-body').innerHTML=`<span class="rarity ${rarity[1]}">${rarity[0]}</span>`+card(e);
+});
+
+/* あなたの誕生日のジュフン */
+let lastShare={title:'ジュフン アーカイブ',text:'',url:location.href};
+function mdLabel(md){const [m,d]=md.split('-').map(Number);return `${m}月${d}日`;}
+function shareBlock(text){
+  lastShare={title:'ジュフン アーカイブ',text,url:location.href.split('#')[0]};
+  return `<div class="share-row">
+    <button id="share-card-btn">シェア用カード画像を作る</button>
+    <button class="ghost" id="share-copy-btn">投稿文をコピー</button>
+    <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}" target="_blank" rel="noopener"
+       style="align-self:center;font-weight:700">Xで投稿する ↗</a></div>
+    <p class="count" id="share-msg"></p>`;
+}
+function bindShare(){
+  const cb=$('#share-card-btn'),cp=$('#share-copy-btn');
+  if(cb)cb.addEventListener('click',makeShareCard);
+  if(cp)cp.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(lastShare.text);$('#share-msg').textContent='コピーしたよ！';}
+    catch(e){$('#share-msg').textContent=lastShare.text;}
+  });
+}
+function renderBirthday(md){
+  const exact=ENTRIES.filter(e=>e.published_date.slice(5)===md)
+    .sort((a,b)=>b.published_date.localeCompare(a.published_date));
+  const body=$('#b-body');
+  if(exact.length){
+    const first=exact[0];
+    body.innerHTML=`<div class="today-banner"><div class="date">YOUR BIRTHDAY · ${mdLabel(md)}</div>
+      <div class="big">${mdLabel(md)}のジュフン</div>
+      <p style="margin:6px 0 0">同じ月日の収録は${exact.length}件。いちばん新しいのは${fmtDate(first.published_date)}の「${esc(first.title_ja)}」だよ。</p></div>`
+      +exact.map(card).join('')
+      +shareBlock(`私の誕生日（${mdLabel(md)}）のジュフンは「${first.title_ja}」でした🩵\nあなたの誕生日のジュフンは？\n#JUHOON #주훈 #CORTIS`);
+  }else{
+    const ref=new Date(`2024-${md}T00:00:00`);
+    const near=ENTRIES.map(e=>{
+      const d=new Date(`2024-${e.published_date.slice(5)}T00:00:00`);
+      let diff=Math.round((d-ref)/864e5); if(diff>182)diff-=366; if(diff<-182)diff+=366;
+      return {e,diff};
+    }).sort((a,b)=>Math.abs(a.diff)-Math.abs(b.diff)).slice(0,3);
+    body.innerHTML=`<div class="empty">${mdLabel(md)}ちょうどの収録はまだ無いけれど、いちばん近い日のジュフンはこちら。棚卸しが進むと、あなたの誕生日当日も埋まるかも。</div>`
+      +near.map(x=>`<p class="lead" style="margin:14px 0 0">${x.diff===0?'当日':x.diff>0?`${x.diff}日後`:`${-x.diff}日前`} · ${mdLabel(x.e.published_date.slice(5))}</p>`+card(x.e)).join('')
+      +shareBlock(`私の誕生日（${mdLabel(md)}）にいちばん近いジュフンは「${near[0].e.title_ja}」でした🩵\nあなたの誕生日のジュフンは？\n#JUHOON #주훈 #CORTIS`);
+  }
+  bindShare();
+  try{history.replaceState(null,'',`?birthday=${md}#birthday`);}catch(e){}
+}
+function initBirthday(){
+  const ms=$('#b-month'),ds=$('#b-day');
+  ms.innerHTML=Array.from({length:12},(_,i)=>`<option value="${String(i+1).padStart(2,'0')}">${i+1}月</option>`).join('');
+  const fillDays=()=>{const m=Number(ms.value);const max=[31,29,31,30,31,30,31,31,30,31,30,31][m-1];
+    const cur=ds.value;ds.innerHTML=Array.from({length:max},(_,i)=>`<option value="${String(i+1).padStart(2,'0')}">${i+1}日</option>`).join('');
+    if(cur&&Number(cur)<=max)ds.value=cur;};
+  ms.addEventListener('change',fillDays);fillDays();
+  $('#b-btn').addEventListener('click',()=>renderBirthday(`${ms.value}-${ds.value}`));
+  const q=params.get('birthday');
+  if(q&&/^\d{2}-\d{2}$/.test(q)){ms.value=q.slice(0,2);fillDays();ds.value=q.slice(3);renderBirthday(q);}
+}
+/* シェア用カード画像（Canvas生成） */
+function makeShareCard(){
+  const c=document.createElement('canvas');c.width=1200;c.height=675;
+  const x=c.getContext('2d');
+  x.fillStyle='#fbfbf8';x.fillRect(0,0,1200,675);
+  const cols=['#1d3a5f','#ffffff','#9aa7b4','#ffffff','#6f93b8','#ffffff'];
+  let px=0;const ws=[90,26,42,20,56,28];
+  while(px<1200){cols.forEach((col,i)=>{x.fillStyle=col;x.fillRect(px,0,ws[i],34);px+=ws[i];});}
+  x.fillStyle='#111418';x.font='900 64px "Zen Kaku Gothic New","Noto Sans KR",sans-serif';
+  x.fillText('주훈 아카이브',64,150);
+  x.fillStyle='#1d3a5f';x.fillRect(64,172,420,14);
+  x.fillStyle='#1d3a5f';x.font='700 34px "Zen Kaku Gothic New",sans-serif';
+  const lines=lastShare.text.split('\n');
+  lines.forEach((ln,i)=>{x.fillStyle=i===0?'#111418':'#46525e';x.font=(i===0?'700 40px':'500 32px')+' "Zen Kaku Gothic New","Noto Sans KR",sans-serif';x.fillText(ln.slice(0,34),64,270+i*62);});
+  x.beginPath();x.arc(1060,520,86,0,Math.PI*2);x.fillStyle='#1d3a5f';x.fill();
+  x.fillStyle='#111418';x.font='900 30px "Zen Kaku Gothic New",sans-serif';x.textAlign='center';
+  x.fillText('JUHOON',1060,532);x.textAlign='left';
+  x.fillStyle='#46525e';x.font='500 26px "Zen Kaku Gothic New",sans-serif';
+  x.fillText('JUHOON ARCHIVE · 非公式ファンアーカイブ',64,620);
+  const msg=$('#share-msg');
+  c.toBlob(async blob=>{
+    const file=new File([blob],'juhoon-share-card.png',{type:'image/png'});
+    if(navigator.canShare&&navigator.canShare({files:[file]})){
+      try{await navigator.share({files:[file],title:'주훈 아카이브'});if(msg)msg.textContent='共有シートから「画像を保存」で写真に入るよ。';return;}
+      catch(e){if(e.name==='AbortError')return;}
+    }
+    const a=document.createElement('a');a.download='juhoon-share-card.png';a.href=URL.createObjectURL(blob);a.click();
+    if(msg)msg.textContent='ダウンロードしたよ。ファイルアプリのダウンロードに入ってるはず。';
+  },'image/png');
+}
+/* ジュフン入門：まず見る7本 */
+function renderStarter(){
+  const picks=[
+    ['GO!','デビュー前に出た最初の1曲'],
+    ['What You Want','デビュー曲。ここから始まった'],
+    ['FaSHioN','1st EPのリード曲'],
+    ['JoyRide','爽やかなMV'],
+    ['Lullaby','しっとりした一面'],
+    ['Fly','歌謡大祭典のカバー。ストライプ衣装'],
+    ['REDRED','2nd EPのリード曲'],
+  ];
+  $('#starter').innerHTML=picks.map(([kw,desc])=>{
+    const e=ENTRIES.find(en=>en.title_ja.includes(kw)&&en.platform==='YouTube')
+      ||ENTRIES.find(en=>en.title_ja.includes(kw));
+    if(!e)return '';
+    return `<a href="${esc(e.url)}" target="_blank" rel="noopener"><span><b>${esc(e.title_ja)}</b><small>${esc(desc)} · ${fmtDate(e.published_date)}</small></span></a>`;
+  }).join('');
+}
+
+
+
+function thumbOf(e){const yt=e.url.match(/youtube\.com\/watch\?v=([\w-]+)/);return e.thumbnail||(yt?`https://img.youtube.com/vi/${yt[1]}/mqdefault.jpg`:null);}
+/* 写真ストリップ */
+function renderStrip(){
+  const yt=ENTRIES.filter(e=>thumbOf(e)).sort((a,b)=>b.published_date.localeCompare(a.published_date)).slice(0,14);
+  document.getElementById('strip').innerHTML=yt.map(e=>
+    `<a href="${esc(e.url)}" target="_blank" rel="noopener"><img src="${esc(thumbOf(e))}" alt="" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=this.src.replace('mqdefault','hqdefault')"><span>${esc(e.published_date.slice(5).replace('-','/'))} ${esc(e.title_ja)}</span></a>`).join('');
+}
+
+
+/* お気に入り */
+let FAVS=new Set();
+try{FAVS=new Set(JSON.parse(localStorage.getItem('juhoon-favs')||'[]'));}catch(e){}
+document.addEventListener('click',ev=>{
+  const b=ev.target.closest('.fav-btn');if(!b)return;
+  const id=b.dataset.fav;
+  FAVS.has(id)?FAVS.delete(id):FAVS.add(id);
+  try{localStorage.setItem('juhoon-favs',JSON.stringify([...FAVS]));}catch(e){}
+  document.querySelectorAll(`.fav-btn[data-fav="${CSS.escape(id)}"]`).forEach(x=>x.classList.toggle('on',FAVS.has(id)));
+  if(QUICK==='fav')renderTimeline();
+});
+/* クイック絞り込み＋曲別 */
+let QUICK='';
+const QUICK_DEFS=[['','全部'],['solo','ソロだけ'],['チッケム','チッケム'],['Shorts','Shorts'],['MV','MV'],['fav','♥ お気に入り']];
+const SONGS=['GO!','What You Want','FaSHioN','JoyRide','Lullaby','REDRED','Fly'];
+function renderChips(){
+  $('#quick-chips').innerHTML=QUICK_DEFS.map(([v,label])=>
+    `<button data-quick="${v}" class="${QUICK===v?'on':''}">${label}</button>`).join('');
+  $('#song-chips').innerHTML=SONGS.map(song=>
+    `<button data-song="${esc(song)}" class="${$('#q').value===song?'on':''}">♪ ${esc(song)}</button>`).join('');
+  document.querySelectorAll('[data-quick]').forEach(b=>b.addEventListener('click',()=>{
+    QUICK=b.dataset.quick;TL_LIMIT=60;renderChips();renderTimeline();
+  }));
+  document.querySelectorAll('[data-song]').forEach(b=>b.addEventListener('click',()=>{
+    $('#q').value=$('#q').value===b.dataset.song?'':b.dataset.song;
+    TL_LIMIT=60;renderChips();renderTimeline();
+  }));
+}
+/* 表紙の日替わり写真 */
+function dailyCover(){
+  const md=TODAY.slice(5);
+  const sameDay=ENTRIES.filter(e=>e.published_date.slice(5)===md&&thumbOf(e))
+    .sort((a,b)=>((b.members||{}).scope==='solo')-((a.members||{}).scope==='solo')
+      ||b.published_date.localeCompare(a.published_date));
+  let pick=sameDay[0];
+  if(!pick){
+    const pool=ENTRIES.filter(e=>thumbOf(e)&&(e.members||{}).scope==='solo');
+    const seed=Number(TODAY.replaceAll('-',''));
+    pick=pool[seed%pool.length];
+  }
+  if(!pick)return;
+  const img=document.getElementById('cover-img');
+  const yt=pick.url.match(/youtube\.com\/watch\?v=([\w-]+)/);
+  if(yt){
+    const fallback=()=>{img.onerror=null;img.onload=null;img.src=`https://img.youtube.com/vi/${yt[1]}/mqdefault.jpg`;};
+    img.onerror=fallback;
+    img.onload=()=>{if(img.naturalWidth<=120)fallback();};
+    img.src=`https://img.youtube.com/vi/${yt[1]}/maxresdefault.jpg`;
+  }else if(pick.thumbnail){img.src=pick.thumbnail;}
+}
+
+/* タブ切り替え */
+const TAB_GROUPS={today:['today'],birthday:['birthday'],calendar:['calendar'] ,
+  timeline:['timeline','inventory'],random:['random']};
+function showTab(name){
+  const show=TAB_GROUPS[name]||['today'];
+  document.querySelectorAll('section.tabpage').forEach(sec=>{
+    sec.classList.toggle('active',show.includes(sec.id));
+  });
+  document.querySelectorAll('.tabbar button').forEach(b=>{
+    b.classList.toggle('active',b.dataset.tab===name);
+  });
+  window.scrollTo({top:0,behavior:'instant'});
+}
+document.querySelectorAll('.tabbar button').forEach(b=>{
+  b.addEventListener('click',()=>{showTab(b.dataset.tab);try{history.replaceState(null,'','#'+b.dataset.tab);}catch(e){}});
+});
+
+load();
+</script>
+</body>
+</html>
