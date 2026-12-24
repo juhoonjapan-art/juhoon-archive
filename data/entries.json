@@ -785,7 +785,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -1407,34 +1407,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-08-12-instagram-dnppjeav6v9",
-  "published_date": "2025-08-12",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🏃🏃🏃🏃🏃 #CORTIS #코르티스 #CORTIS_GO",
-  "title_original": "🏃🏃🏃🏃🏃 #CORTIS #코르티스 #CORTIS_GO",
-  "url": "https://www.instagram.com/reel/DNPpJEAv6V9/",
-  "thumbnail": "thumbs-sheet-00.jpg#7,2",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -3067,7 +3040,7 @@
   "url": "https://www.instagram.com/p/DNdaP9uPVg7/",
   "thumbnail": "thumbs-sheet-00.jpg#6,5",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -4787,31 +4760,6 @@
   "verified": true
  },
  {
-  "id": "2025-08-21-instagram-dnnmurrps9e",
-  "published_date": "2025-08-21",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 📸📸📸📸📸",
-  "title_original": "📸📸📸📸📸",
-  "url": "https://www.instagram.com/p/DNnmuRrPS9e/",
-  "thumbnail": "thumbs-sheet-00.jpg#3,9",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-08-21-jpnews-1a9c874ac6c0",
   "published_date": "2025-08-21",
   "event_date": null,
@@ -5277,31 +5225,6 @@
   "title_original": "너무나 즐거웠던 뮤직뱅크!",
   "url": "https://www.instagram.com/p/DNqLcbzv5e8/",
   "thumbnail": "thumbs-sheet-01.jpg#0,0",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-08-22-instagram-dnqlwf-p8m5",
-  "published_date": "2025-08-22",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🤍",
-  "title_original": "🤍",
-  "url": "https://www.instagram.com/p/DNqLWF-P8m5/",
-  "thumbnail": "thumbs-sheet-01.jpg#1,0",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -6017,31 +5940,6 @@
   "verified": true
  },
  {
-  "id": "2025-08-23-instagram-dnswxxwxptw",
-  "published_date": "2025-08-23",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram ❗❗❗",
-  "title_original": "❗❗❗",
-  "url": "https://www.instagram.com/p/DNswxXwXpTW/",
-  "thumbnail": "thumbs-sheet-01.jpg#1,1",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-08-23-instagram-dnswzfq3idt",
   "published_date": "2025-08-23",
   "event_date": null,
@@ -6491,7 +6389,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -7855,31 +7753,6 @@
   "title_original": "찰칵📸",
   "url": "https://www.instagram.com/p/DN3A9Jq3pNF/",
   "thumbnail": "thumbs-sheet-01.jpg#6,3",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-08-27-instagram-dn3bc5txs3r",
-  "published_date": "2025-08-27",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😉",
-  "title_original": "😉",
-  "url": "https://www.instagram.com/p/DN3BC5TXs3R/",
-  "thumbnail": "thumbs-sheet-01.jpg#7,3",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -9267,7 +9140,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -10085,31 +9958,6 @@
   "verified": true
  },
  {
-  "id": "2025-09-04-instagram-doly1mdj7cs",
-  "published_date": "2025-09-04",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🔥",
-  "title_original": "🔥",
-  "url": "https://www.instagram.com/p/DOLy1mdj7CS/",
-  "thumbnail": "thumbs-sheet-01.jpg#4,7",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-09-04-instagram-dolyvp6d1do",
   "published_date": "2025-09-04",
   "event_date": null,
@@ -10379,31 +10227,6 @@
   "title_original": "😉",
   "url": "https://www.instagram.com/p/DOOTdAcD06H/",
   "thumbnail": "thumbs-sheet-01.jpg#9,7",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-09-05-instagram-dootunsj5ay",
-  "published_date": "2025-09-05",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🍕",
-  "title_original": "🍕",
-  "url": "https://www.instagram.com/p/DOOTUnsj5AY/",
-  "thumbnail": "thumbs-sheet-01.jpg#0,8",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -12109,7 +11932,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -13442,31 +13265,6 @@
   "verified": true
  },
  {
-  "id": "2025-09-13-instagram-doi1elqj9yc",
-  "published_date": "2025-09-13",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😎",
-  "title_original": "😎",
-  "url": "https://www.instagram.com/p/DOi1ELQj9Yc/",
-  "thumbnail": "thumbs-sheet-02.jpg#8,3",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-09-13-instagram-doismameqbk",
   "published_date": "2025-09-13",
   "event_date": null,
@@ -13746,31 +13544,6 @@
   "verified": true
  },
  {
-  "id": "2025-09-14-instagram-dola3vrd_0n",
-  "published_date": "2025-09-14",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 👯",
-  "title_original": "👯",
-  "url": "https://www.instagram.com/p/DOla3VRD_0N/",
-  "thumbnail": "thumbs-sheet-02.jpg#2,4",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-09-14-instagram-dola6f4j-k6",
   "published_date": "2025-09-14",
   "event_date": null,
@@ -13790,81 +13563,6 @@
   "title_original": "💥",
   "url": "https://www.instagram.com/p/DOla6F4j-K6/",
   "thumbnail": "thumbs-sheet-02.jpg#3,4",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-09-14-instagram-dola8cyd1fy",
-  "published_date": "2025-09-14",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 👊",
-  "title_original": "👊",
-  "url": "https://www.instagram.com/p/DOla8cYD1Fy/",
-  "thumbnail": "thumbs-sheet-02.jpg#4,4",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-09-14-instagram-dola_qsj1yo",
-  "published_date": "2025-09-14",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🍀",
-  "title_original": "🍀",
-  "url": "https://www.instagram.com/p/DOla_Qsj1yO/",
-  "thumbnail": "thumbs-sheet-02.jpg#5,4",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-09-14-instagram-dolaztnj2xz",
-  "published_date": "2025-09-14",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🤟",
-  "title_original": "🤟",
-  "url": "https://www.instagram.com/p/DOlaztnj2xZ/",
-  "thumbnail": "thumbs-sheet-02.jpg#6,4",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -17037,7 +16735,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -17521,7 +17219,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -18026,31 +17724,6 @@
   "verified": true
  },
  {
-  "id": "2025-09-28-instagram-dpiqdnvjz1b",
-  "published_date": "2025-09-28",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 막방🥲",
-  "title_original": "막방🥲",
-  "url": "https://www.instagram.com/p/DPIQdnvjz1B/",
-  "thumbnail": "thumbs-sheet-03.jpg#3,2",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-09-28-instagram-dpiqgvrj2hk",
   "published_date": "2025-09-28",
   "event_date": null,
@@ -18076,56 +17749,6 @@
   "verified": true
  },
  {
-  "id": "2025-09-28-instagram-dpiqkcvd9pw",
-  "published_date": "2025-09-28",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😏",
-  "title_original": "😏",
-  "url": "https://www.instagram.com/p/DPIQkCvD9Pw/",
-  "thumbnail": "thumbs-sheet-03.jpg#5,2",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-09-28-instagram-dpiqny0j6g9",
-  "published_date": "2025-09-28",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😬",
-  "title_original": "😬",
-  "url": "https://www.instagram.com/p/DPIQny0j6g9/",
-  "thumbnail": "thumbs-sheet-03.jpg#6,2",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-09-28-instagram-dpiqr48dzvc",
   "published_date": "2025-09-28",
   "event_date": null,
@@ -18145,31 +17768,6 @@
   "title_original": "fam",
   "url": "https://www.instagram.com/p/DPIQr48Dzvc/",
   "thumbnail": "thumbs-sheet-03.jpg#7,2",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-09-28-instagram-dpiqz8zd6ae",
-  "published_date": "2025-09-28",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🤔",
-  "title_original": "🤔",
-  "url": "https://www.instagram.com/p/DPIQZ8ZD6AE/",
-  "thumbnail": "thumbs-sheet-03.jpg#8,2",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -19590,7 +19188,7 @@
   "url": "https://www.instagram.com/p/DPY9TaODz3M/",
   "thumbnail": "thumbs-sheet-03.jpg#2,5",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -20027,57 +19625,7 @@
   "url": "https://www.instagram.com/p/DPdb5sJj5JT/",
   "thumbnail": "thumbs-sheet-03.jpg#1,6",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-10-06-instagram-dpdb_-qj08a",
-  "published_date": "2025-10-06",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🤓",
-  "title_original": "🤓",
-  "url": "https://www.instagram.com/p/DPdb_-qj08a/",
-  "thumbnail": "thumbs-sheet-03.jpg#2,6",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-10-06-instagram-dpdbzycdyif",
-  "published_date": "2025-10-06",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🌈",
-  "title_original": "🌈",
-  "url": "https://www.instagram.com/p/DPdbzYCDyIf/",
-  "thumbnail": "thumbs-sheet-03.jpg#3,6",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -20187,7 +19735,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -20391,7 +19939,7 @@
   "url": "https://www.instagram.com/p/DPgXOEWj7di/",
   "thumbnail": "thumbs-sheet-03.jpg#3,7",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -20659,7 +20207,7 @@
   "url": "https://www.instagram.com/p/DPlgdSnjzuA/",
   "thumbnail": "thumbs-sheet-03.jpg#9,7",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -21323,7 +20871,7 @@
   "url": "https://www.instagram.com/p/DPwO-d3Dxqv/",
   "thumbnail": "thumbs-sheet-03.jpg#7,9",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -21348,7 +20896,7 @@
   "url": "https://www.instagram.com/p/DPwPAEWj2tj/",
   "thumbnail": "thumbs-sheet-03.jpg#8,9",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -21373,7 +20921,7 @@
   "url": "https://www.instagram.com/p/DPwPCMqD88l/",
   "thumbnail": "thumbs-sheet-03.jpg#9,9",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -21398,7 +20946,7 @@
   "url": "https://www.instagram.com/p/DPwPD5xjzeo/",
   "thumbnail": "thumbs-sheet-04.jpg#0,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -21423,7 +20971,7 @@
   "url": "https://www.instagram.com/p/DPwPFuOD3ND/",
   "thumbnail": "thumbs-sheet-04.jpg#1,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -21473,7 +21021,7 @@
   "url": "https://www.instagram.com/p/DPwPIu-j5mS/",
   "thumbnail": "thumbs-sheet-04.jpg#3,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -21523,7 +21071,7 @@
   "url": "https://www.instagram.com/p/DPwPLKoD9PW/",
   "thumbnail": "thumbs-sheet-04.jpg#5,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -21578,33 +21126,6 @@
   "tags": [],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間1468秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2025-10-14-instagram-dpx2cxlksoq",
-  "published_date": "2025-10-14",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 💸💸💸",
-  "title_original": "💸💸💸\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DPx2CXLkSoQ/",
-  "thumbnail": "thumbs-sheet-04.jpg#6,0",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
  {
@@ -22444,31 +21965,6 @@
   "verified": true
  },
  {
-  "id": "2025-10-22-instagram-dqg6kctd9nu",
-  "published_date": "2025-10-22",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 📼✌️",
-  "title_original": "📼✌️",
-  "url": "https://www.instagram.com/p/DQG6kcTD9Nu/",
-  "thumbnail": "thumbs-sheet-04.jpg#6,2",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-10-22-instagram-dqg6nlid739",
   "published_date": "2025-10-22",
   "event_date": null,
@@ -22923,7 +22419,7 @@
   "url": "https://www.instagram.com/p/DQO0S8PD0Wy/",
   "thumbnail": "thumbs-sheet-04.jpg#7,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -23087,31 +22583,6 @@
   "verified": true
  },
  {
-  "id": "2025-10-27-instagram-dqt0_z1d5w7",
-  "published_date": "2025-10-27",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😎",
-  "title_original": "😎",
-  "url": "https://www.instagram.com/p/DQT0_Z1D5w7/",
-  "thumbnail": "thumbs-sheet-04.jpg#2,4",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-10-27-instagram-dqt1hznd_jb",
   "published_date": "2025-10-27",
   "event_date": null,
@@ -23131,31 +22602,6 @@
   "title_original": "🤓",
   "url": "https://www.instagram.com/p/DQT1HZND_jb/",
   "thumbnail": "thumbs-sheet-04.jpg#3,4",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-10-27-instagram-dqt1qnej2jk",
-  "published_date": "2025-10-27",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😲",
-  "title_original": "😲",
-  "url": "https://www.instagram.com/p/DQT1QnEj2jK/",
-  "thumbnail": "thumbs-sheet-04.jpg#4,4",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -24339,33 +23785,6 @@
   "verified": true
  },
  {
-  "id": "2025-11-05-instagram-dqqmzdqj5ub",
-  "published_date": "2025-11-05",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🫦💗",
-  "title_original": "🫦💗\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DQqmZDqj5Ub/",
-  "thumbnail": "thumbs-sheet-04.jpg#8,6",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-11-05-instagram-dqqttg3j1ui",
   "published_date": "2025-11-05",
   "event_date": null,
@@ -24761,7 +24180,7 @@
   "url": "https://www.instagram.com/p/DQwGqCtD_Gq/",
   "thumbnail": "thumbs-sheet-04.jpg#9,7",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -25386,81 +24805,6 @@
   "verified": true
  },
  {
-  "id": "2025-11-14-instagram-drchclzdynf",
-  "published_date": "2025-11-14",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🍡",
-  "title_original": "🍡",
-  "url": "https://www.instagram.com/p/DRCHClzDynF/",
-  "thumbnail": "thumbs-sheet-04.jpg#3,9",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-11-14-instagram-drchlazdz_i",
-  "published_date": "2025-11-14",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram ✌️",
-  "title_original": "✌️",
-  "url": "https://www.instagram.com/p/DRCHLAzDz_I/",
-  "thumbnail": "thumbs-sheet-04.jpg#4,9",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-11-14-instagram-drchrzpd4wk",
-  "published_date": "2025-11-14",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😬",
-  "title_original": "😬",
-  "url": "https://www.instagram.com/p/DRCHRzPD4wk/",
-  "thumbnail": "thumbs-sheet-04.jpg#5,9",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-11-14-instagram-drchzzud6tx",
   "published_date": "2025-11-14",
   "event_date": null,
@@ -25636,7 +24980,7 @@
   "url": "https://www.instagram.com/p/DRHdgwDj_44/",
   "thumbnail": "thumbs-sheet-05.jpg#0,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -25800,7 +25144,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -28070,31 +27414,6 @@
   "verified": true
  },
  {
-  "id": "2025-12-05-instagram-dr4yz62jx3a",
-  "published_date": "2025-12-05",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 👥",
-  "title_original": "👥",
-  "url": "https://www.instagram.com/p/DR4Yz62jx3A/",
-  "thumbnail": "thumbs-sheet-05.jpg#3,4",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-12-05-yt-wapbgouopiw",
   "published_date": "2025-12-05",
   "event_date": null,
@@ -29146,31 +28465,6 @@
   "verified": true
  },
  {
-  "id": "2025-12-13-instagram-dsmxol0j30i",
-  "published_date": "2025-12-13",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🍂",
-  "title_original": "🍂",
-  "url": "https://www.instagram.com/p/DSMxOL0j30I/",
-  "thumbnail": "thumbs-sheet-05.jpg#2,7",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-12-15-yt-yyrjqvipdxo",
   "published_date": "2025-12-15",
   "event_date": null,
@@ -29323,7 +28617,7 @@
   "url": "https://www.instagram.com/p/DSZ26nwj0fT/",
   "thumbnail": "thumbs-sheet-05.jpg#5,7",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -29397,31 +28691,6 @@
   "title_original": "true friendship",
   "url": "https://www.instagram.com/p/DSZ3PjYj0Tl/",
   "thumbnail": "thumbs-sheet-05.jpg#8,7",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-12-18-instagram-dsz3t7xjztl",
-  "published_date": "2025-12-18",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🦔🤟",
-  "title_original": "🦔🤟",
-  "url": "https://www.instagram.com/p/DSZ3T7xjztL/",
-  "thumbnail": "thumbs-sheet-05.jpg#9,7",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -29536,31 +28805,6 @@
   "verified": true
  },
  {
-  "id": "2025-12-20-instagram-dsfaguhjzvr",
-  "published_date": "2025-12-20",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🦅",
-  "title_original": "🦅",
-  "url": "https://www.instagram.com/p/DSfAgUhjzVR/",
-  "thumbnail": "thumbs-sheet-05.jpg#2,8",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-12-20-instagram-dsfalahj_bf",
   "published_date": "2025-12-20",
   "event_date": null,
@@ -29581,7 +28825,7 @@
   "url": "https://www.instagram.com/p/DSfAlAhj_bF/",
   "thumbnail": "thumbs-sheet-05.jpg#3,8",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -29606,7 +28850,7 @@
   "url": "https://www.instagram.com/p/DSfAo6hDxvM/",
   "thumbnail": "thumbs-sheet-05.jpg#4,8",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -29631,7 +28875,7 @@
   "url": "https://www.instagram.com/p/DSfAsLqjxke/",
   "thumbnail": "thumbs-sheet-05.jpg#5,8",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -30136,131 +29380,6 @@
   "verified": true
  },
  {
-  "id": "2025-12-24-instagram-dso76a9kyrs",
-  "published_date": "2025-12-24",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🎅",
-  "title_original": "🎅",
-  "url": "https://www.instagram.com/p/DSo76a9kYRS/",
-  "thumbnail": "thumbs-sheet-05.jpg#9,9",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-12-24-instagram-dso7_izeyp3",
-  "published_date": "2025-12-24",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🎄",
-  "title_original": "🎄",
-  "url": "https://www.instagram.com/p/DSo7_IZEYP3/",
-  "thumbnail": "thumbs-sheet-06.jpg#0,0",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-12-24-instagram-dso7phokts0",
-  "published_date": "2025-12-24",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😎 🧣",
-  "title_original": "😎 🧣",
-  "url": "https://www.instagram.com/p/DSo7phOkTs0/",
-  "thumbnail": "thumbs-sheet-06.jpg#1,0",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-12-24-instagram-dso7ssbezl2",
-  "published_date": "2025-12-24",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🧸👿",
-  "title_original": "🧸👿",
-  "url": "https://www.instagram.com/p/DSo7ssBEZl2/",
-  "thumbnail": "thumbs-sheet-06.jpg#2,0",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-12-24-instagram-dso8hxpevza",
-  "published_date": "2025-12-24",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🥷🎁",
-  "title_original": "🥷🎁",
-  "url": "https://www.instagram.com/p/DSo8HxpEVZA/",
-  "thumbnail": "thumbs-sheet-06.jpg#3,0",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-12-24-instagram-dspf6cfkx0q",
   "published_date": "2025-12-24",
   "event_date": null,
@@ -30283,7 +29402,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -30498,7 +29617,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -31428,56 +30547,6 @@
   "verified": true
  },
  {
-  "id": "2025-12-30-instagram-ds35iv-jynr",
-  "published_date": "2025-12-30",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😶‍🌫️🍪",
-  "title_original": "😶‍🌫️🍪",
-  "url": "https://www.instagram.com/p/DS35iv-jyNr/",
-  "thumbnail": "thumbs-sheet-06.jpg#4,2",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-12-30-instagram-ds35n2pd-be",
-  "published_date": "2025-12-30",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😴☀️",
-  "title_original": "😴☀️",
-  "url": "https://www.instagram.com/p/DS35n2pD-bE/",
-  "thumbnail": "thumbs-sheet-06.jpg#5,2",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-12-30-instagram-ds35tfcd4o9",
   "published_date": "2025-12-30",
   "event_date": null,
@@ -31598,7 +30667,7 @@
   "url": "https://www.instagram.com/p/DS4cITHkdYX/",
   "thumbnail": "thumbs-sheet-06.jpg#0,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -31834,33 +30903,6 @@
   "verified": true
  },
  {
-  "id": "2025-12-31-instagram-ds65vl3kcdn",
-  "published_date": "2025-12-31",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 💪",
-  "title_original": "💪\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DS65vL3kcdn/",
-  "thumbnail": "thumbs-sheet-06.jpg#1,3",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-12-31-instagram-ds6esvld6nj",
   "published_date": "2025-12-31",
   "event_date": null,
@@ -31935,7 +30977,7 @@
   "url": "https://www.instagram.com/p/DS6y1lrEbIy/",
   "thumbnail": "thumbs-sheet-06.jpg#4,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -31960,7 +31002,7 @@
   "url": "https://www.instagram.com/p/DS6y7uBERSw/",
   "thumbnail": "thumbs-sheet-06.jpg#5,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -32380,31 +31422,6 @@
   "verified": true
  },
  {
-  "id": "2026-01-01-instagram-ds9swaid0cp",
-  "published_date": "2026-01-01",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😉",
-  "title_original": "😉",
-  "url": "https://www.instagram.com/p/DS9sWaiD0CP/",
-  "thumbnail": "thumbs-sheet-06.jpg#4,4",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-01-01-mbc-ao43ttvjatc",
   "published_date": "2026-01-01",
   "event_date": "2025-12-31",
@@ -32732,7 +31749,7 @@
   "url": "https://www.instagram.com/p/DTAzawpD_j8/",
   "thumbnail": "thumbs-sheet-06.jpg#9,4",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -32782,7 +31799,7 @@
   "url": "https://www.instagram.com/p/DTAzhQ_D8XK/",
   "thumbnail": "thumbs-sheet-06.jpg#1,5",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -32832,7 +31849,7 @@
   "url": "https://www.instagram.com/p/DTAzqFRj-Hb/",
   "thumbnail": "thumbs-sheet-06.jpg#3,5",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -32857,7 +31874,7 @@
   "url": "https://www.instagram.com/p/DTAzuvxj0tG/",
   "thumbnail": "thumbs-sheet-06.jpg#4,5",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -33363,31 +32380,6 @@
   "verified": true
  },
  {
-  "id": "2026-01-04-instagram-dtfhihqj53l",
-  "published_date": "2026-01-04",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🥶",
-  "title_original": "🥶",
-  "url": "https://www.instagram.com/p/DTFhihQj53L/",
-  "thumbnail": "thumbs-sheet-06.jpg#5,6",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-01-04-instagram-dtfhlavd7je",
   "published_date": "2026-01-04",
   "event_date": null,
@@ -33538,31 +32530,6 @@
   "title_original": "🐢🧢",
   "url": "https://www.instagram.com/p/DTH4hgWEezm/",
   "thumbnail": "thumbs-sheet-06.jpg#9,6",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-01-05-instagram-dth4oxlksoa",
-  "published_date": "2026-01-05",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🤓",
-  "title_original": "🤓",
-  "url": "https://www.instagram.com/p/DTH4oXlkSOa/",
-  "thumbnail": "thumbs-sheet-06.jpg#0,7",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -33780,31 +32747,6 @@
   "verified": true
  },
  {
-  "id": "2026-01-06-instagram-dtkdyfhkbt9",
-  "published_date": "2026-01-06",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😛",
-  "title_original": "😛",
-  "url": "https://www.instagram.com/p/DTKdYfhkbT9/",
-  "thumbnail": "thumbs-sheet-06.jpg#8,7",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-01-06-yt-m10prwlcbao",
   "published_date": "2026-01-06",
   "event_date": null,
@@ -33901,31 +32843,6 @@
   "title_original": "가요대제전 ❤️‍🔥",
   "url": "https://www.instagram.com/p/DTPq6pnEVY2/",
   "thumbnail": "thumbs-sheet-06.jpg#1,8",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-01-08-instagram-dtpq_tbebhj",
-  "published_date": "2026-01-08",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😉",
-  "title_original": "😉",
-  "url": "https://www.instagram.com/p/DTPq_TBEbHJ/",
-  "thumbnail": "thumbs-sheet-06.jpg#2,8",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -34604,57 +33521,7 @@
   "url": "https://www.instagram.com/p/DTalIHXjxQM/",
   "thumbnail": "thumbs-sheet-06.jpg#9,9",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-01-12-instagram-dtalofcj_nr",
-  "published_date": "2026-01-12",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram DAY",
-  "title_original": "DAY",
-  "url": "https://www.instagram.com/p/DTalofcj_nR/",
-  "thumbnail": "thumbs-sheet-07.jpg#0,0",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-01-12-instagram-dtamqvdd8dg",
-  "published_date": "2026-01-12",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 17",
-  "title_original": "17",
-  "url": "https://www.instagram.com/p/DTamQvDD8dg/",
-  "thumbnail": "thumbs-sheet-07.jpg#1,0",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -34679,7 +33546,7 @@
   "url": "https://www.instagram.com/p/DTamypDj2Tn/",
   "thumbnail": "thumbs-sheet-07.jpg#2,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -34704,7 +33571,7 @@
   "url": "https://www.instagram.com/p/DTanZIzj7Yz/",
   "thumbnail": "thumbs-sheet-07.jpg#3,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -34729,7 +33596,7 @@
   "url": "https://www.instagram.com/p/DTaoe-GDzx-/",
   "thumbnail": "thumbs-sheet-07.jpg#4,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -34754,7 +33621,7 @@
   "url": "https://www.instagram.com/p/DTapIGkj36U/",
   "thumbnail": "thumbs-sheet-07.jpg#5,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -34779,7 +33646,7 @@
   "url": "https://www.instagram.com/p/DTapo1dj0KM/",
   "thumbnail": "thumbs-sheet-07.jpg#6,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -34804,7 +33671,7 @@
   "url": "https://www.instagram.com/p/DTaqRyHD0J5/",
   "thumbnail": "thumbs-sheet-07.jpg#7,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -34829,7 +33696,7 @@
   "url": "https://www.instagram.com/p/DTZ6HtrEY8r/",
   "thumbnail": "thumbs-sheet-07.jpg#8,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -35183,31 +34050,6 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-01-14-instagram-dtfdzp5apdg",
-  "published_date": "2026-01-14",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🏃‍♂️‍➡️🏃‍♂️‍➡️",
-  "title_original": "🏃‍♂️‍➡️🏃‍♂️‍➡️",
-  "url": "https://www.instagram.com/p/DTfDzP5APDg/",
-  "thumbnail": "thumbs-sheet-07.jpg#9,1",
-  "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
@@ -36776,81 +35618,6 @@
   "verified": true
  },
  {
-  "id": "2026-01-27-instagram-dubgmydj4si",
-  "published_date": "2026-01-27",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🎹",
-  "title_original": "🎹",
-  "url": "https://www.instagram.com/p/DUBGMYDj4sI/",
-  "thumbnail": "thumbs-sheet-07.jpg#9,5",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-01-27-instagram-dubgs4zd80r",
-  "published_date": "2026-01-27",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🕴",
-  "title_original": "🕴",
-  "url": "https://www.instagram.com/p/DUBGs4zD80R/",
-  "thumbnail": "thumbs-sheet-07.jpg#0,6",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-01-27-instagram-dubhthfd95j",
-  "published_date": "2026-01-27",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 👑",
-  "title_original": "👑",
-  "url": "https://www.instagram.com/p/DUBHThfD95J/",
-  "thumbnail": "thumbs-sheet-07.jpg#1,6",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-01-28-instagram-dugaun6ewtr",
   "published_date": "2026-01-28",
   "event_date": null,
@@ -36935,61 +35702,6 @@
   "verified": true
  },
  {
-  "id": "2026-01-29-instagram-dugn_e0j8ku",
-  "published_date": "2026-01-29",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🤳😎",
-  "title_original": "🤳😎\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DUGN_e0j8Ku/",
-  "thumbnail": "thumbs-sheet-07.jpg#4,6",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-01-29-tt-7600707009029164308",
-  "published_date": "2026-01-29",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "🤳😎 #CORTIS #코르티스",
-  "title_original": "🤳😎 #CORTIS #코르티스",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7600707009029164308",
-  "thumbnail": "thumbs-sheet-07.jpg#5,6",
-  "tags": [
-   "CORTIS",
-   "코르티스"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間17秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
   "id": "2026-01-29-yt-2of7x1oenaq",
   "published_date": "2026-01-29",
   "event_date": null,
@@ -37041,81 +35753,6 @@
   "tags": [],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間1226秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-01-30-instagram-duiqijzevyg",
-  "published_date": "2026-01-30",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😎",
-  "title_original": "😎",
-  "url": "https://www.instagram.com/p/DUIQiJZEVyg/",
-  "thumbnail": "thumbs-sheet-07.jpg#6,6",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-01-30-instagram-duire3_eukb",
-  "published_date": "2026-01-30",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 💡",
-  "title_original": "💡",
-  "url": "https://www.instagram.com/p/DUIRE3_EUkb/",
-  "thumbnail": "thumbs-sheet-07.jpg#7,6",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-01-30-instagram-duirrubet8_",
-  "published_date": "2026-01-30",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😁",
-  "title_original": "😁",
-  "url": "https://www.instagram.com/p/DUIRrUBET8_/",
-  "thumbnail": "thumbs-sheet-07.jpg#8,6",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
  {
@@ -37273,7 +35910,7 @@
   "url": "https://www.instagram.com/p/DUNvz8zj0LW/",
   "thumbnail": "thumbs-sheet-07.jpg#3,7",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -37400,31 +36037,6 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-02-03-instagram-dus4r4-jysn",
-  "published_date": "2026-02-03",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🥓",
-  "title_original": "🥓",
-  "url": "https://www.instagram.com/p/DUS4R4-jySn/",
-  "thumbnail": "thumbs-sheet-07.jpg#8,7",
-  "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
@@ -38655,31 +37267,6 @@
   "verified": true
  },
  {
-  "id": "2026-02-10-instagram-dukxiqwmp60",
-  "published_date": "2026-02-10",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 👔",
-  "title_original": "👔",
-  "url": "https://www.instagram.com/p/DUkXiQwmp60/",
-  "thumbnail": "thumbs-sheet-08.jpg#1,1",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-02-10-instagram-dukyfj-mhfm",
   "published_date": "2026-02-10",
   "event_date": null,
@@ -38700,32 +37287,7 @@
   "url": "https://www.instagram.com/p/DUkYFJ-mhFM/",
   "thumbnail": "thumbs-sheet-08.jpg#2,1",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-02-10-instagram-dukyozvgoem",
-  "published_date": "2026-02-10",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🦈",
-  "title_original": "🦈",
-  "url": "https://www.instagram.com/p/DUkYozvGoEM/",
-  "thumbnail": "thumbs-sheet-08.jpg#3,1",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -39219,7 +37781,7 @@
   "url": "https://www.instagram.com/p/DUqEjniGpn8/",
   "thumbnail": "thumbs-sheet-08.jpg#7,2",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -39514,7 +38076,7 @@
   "url": "https://www.instagram.com/p/DUs96oImt5w/",
   "thumbnail": "thumbs-sheet-08.jpg#7,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -39539,7 +38101,7 @@
   "url": "https://www.instagram.com/p/DUs9Yw7Gs-S/",
   "thumbnail": "thumbs-sheet-08.jpg#8,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -39564,7 +38126,7 @@
   "url": "https://www.instagram.com/p/DUs_Ijmmp9H/",
   "thumbnail": "thumbs-sheet-08.jpg#9,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -39693,7 +38255,7 @@
   "url": "https://www.instagram.com/p/DUtAyd3mll2/",
   "thumbnail": "thumbs-sheet-08.jpg#4,4",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -39718,7 +38280,7 @@
   "url": "https://www.instagram.com/p/DUtBWaeGlBV/",
   "thumbnail": "thumbs-sheet-08.jpg#5,4",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -40598,7 +39160,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -41328,7 +39890,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -41991,7 +40553,7 @@
   "url": "https://www.instagram.com/p/DVA6BFWmiE1/",
   "thumbnail": "thumbs-sheet-08.jpg#7,9",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -42021,31 +40583,6 @@
   "verified": true
  },
  {
-  "id": "2026-02-21-instagram-dva7isvgpha",
-  "published_date": "2026-02-21",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🤨",
-  "title_original": "🤨",
-  "url": "https://www.instagram.com/p/DVA7ISvGphA/",
-  "thumbnail": "thumbs-sheet-08.jpg#9,9",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-02-21-instagram-dva7ttcgs6r",
   "published_date": "2026-02-21",
   "event_date": null,
@@ -42066,7 +40603,7 @@
   "url": "https://www.instagram.com/p/DVA7tTcGs6r/",
   "thumbnail": "thumbs-sheet-09.jpg#0,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -42290,7 +40827,7 @@
   "url": "https://www.instagram.com/p/DVDL6pdmnia/",
   "thumbnail": "thumbs-sheet-09.jpg#6,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -45012,33 +43549,6 @@
   "verified": true
  },
  {
-  "id": "2026-03-06-instagram-dvi6rloekq_",
-  "published_date": "2026-03-06",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 영🔥🔥",
-  "title_original": "영🔥🔥\n\n#CORTIS #코르티스 #CORTIS_YOUNGCREATORCREW",
-  "url": "https://www.instagram.com/reel/DVi6rLoEkq_/",
-  "thumbnail": "thumbs-sheet-09.jpg#7,7",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-03-06-jpnews-e892af96caf3",
   "published_date": "2026-03-06",
   "event_date": null,
@@ -45092,35 +43602,6 @@
    "GREENGREEN"
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間25秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-03-06-tt-7614004286959144210",
-  "published_date": "2026-03-06",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "영🔥🔥  #CORTIS #코르티스 #CORTIS_YOUNGCREATORCREW",
-  "title_original": "영🔥🔥  #CORTIS #코르티스 #CORTIS_YOUNGCREATORCREW",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7614004286959144210",
-  "thumbnail": "thumbs-sheet-09.jpg#0,8",
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_YOUNGCREATORCREW"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間15秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -46208,7 +44689,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -46236,7 +44717,7 @@
    "CORTIS",
    "코르티스"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間6秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間6秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -47368,7 +45849,7 @@
   "url": "https://www.instagram.com/p/DWEf1j8gExV/",
   "thumbnail": "thumbs-sheet-10.jpg#9,2",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -47393,7 +45874,7 @@
   "url": "https://www.instagram.com/p/DWEf3SHgLQy/",
   "thumbnail": "thumbs-sheet-10.jpg#0,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -47418,7 +45899,7 @@
   "url": "https://www.instagram.com/p/DWEf5dYgCCO/",
   "thumbnail": "thumbs-sheet-10.jpg#1,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -47443,7 +45924,7 @@
   "url": "https://www.instagram.com/p/DWEf66HgGtM/",
   "thumbnail": "thumbs-sheet-10.jpg#2,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -47468,7 +45949,7 @@
   "url": "https://www.instagram.com/p/DWEf9meGlVR/",
   "thumbnail": "thumbs-sheet-10.jpg#3,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -47493,7 +45974,7 @@
   "url": "https://www.instagram.com/p/DWEf_WrgPNy/",
   "thumbnail": "thumbs-sheet-10.jpg#4,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -47518,7 +45999,7 @@
   "url": "https://www.instagram.com/p/DWEfrJaAGTV/",
   "thumbnail": "thumbs-sheet-10.jpg#5,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -47543,7 +46024,7 @@
   "url": "https://www.instagram.com/p/DWEfz6RgPkt/",
   "thumbnail": "thumbs-sheet-10.jpg#6,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -47568,7 +46049,7 @@
   "url": "https://www.instagram.com/p/DWEgA17AHjJ/",
   "thumbnail": "thumbs-sheet-10.jpg#7,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -48994,7 +47475,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -49080,7 +47561,7 @@
    "코르티스",
    "CORTIS_YOUNGCREATORCREW"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間35秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間35秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -49361,7 +47842,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -49444,7 +47925,7 @@
    "CORTIS",
    "코르티스"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間8秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間8秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -49919,33 +48400,6 @@
   "verified": true
  },
  {
-  "id": "2026-03-28-instagram-dwbkf82zs08",
-  "published_date": "2026-03-28",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🦇",
-  "title_original": "🦇\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DWbkF82zs08/",
-  "thumbnail": "thumbs-sheet-10.jpg#9,9",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-03-28-tt-7622171788935695637",
   "published_date": "2026-03-28",
   "event_date": null,
@@ -49970,34 +48424,6 @@
    "코르티스"
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間13秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-03-28-tt-7622174494299376916",
-  "published_date": "2026-03-28",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "🦇 #CORTIS #코르티스",
-  "title_original": "🦇 #CORTIS #코르티스",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7622174494299376916",
-  "thumbnail": "thumbs-sheet-11.jpg#1,0",
-  "tags": [
-   "CORTIS",
-   "코르티스"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間9秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -50352,7 +48778,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -50455,7 +48881,7 @@
    "CORTIS",
    "코르티스"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間9秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間9秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -50694,32 +49120,7 @@
   "url": "https://www.instagram.com/p/DWnQnEMGjg6/",
   "thumbnail": "thumbs-sheet-11.jpg#5,2",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-04-02-instagram-dwnrgb4msvr",
-  "published_date": "2026-04-02",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🫢😗",
-  "title_original": "🫢😗",
-  "url": "https://www.instagram.com/p/DWnRGB4msvr/",
-  "thumbnail": "thumbs-sheet-11.jpg#6,2",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -50798,7 +49199,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -51494,7 +49895,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -56781,7 +55182,7 @@
   "url": "https://www.instagram.com/p/DXrSgVDGh96/",
   "thumbnail": "thumbs-sheet-12.jpg#7,6",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -58290,7 +56691,7 @@
   "url": "https://www.instagram.com/p/DX0yr8xGg2O/",
   "thumbnail": "thumbs-sheet-12.jpg#9,9",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -59131,7 +57532,7 @@
   "url": "https://www.instagram.com/p/DX3biihGq91/",
   "thumbnail": "thumbs-sheet-13.jpg#6,1",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -61570,7 +59971,7 @@
   "url": "https://www.instagram.com/p/DYBkdSymsk8/",
   "thumbnail": "thumbs-sheet-13.jpg#3,7",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -65054,7 +63455,7 @@
   "url": "https://www.instagram.com/p/DYO6LiTmgOm/",
   "thumbnail": "thumbs-sheet-14.jpg#4,4",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -67659,7 +66060,7 @@
   "url": "https://www.instagram.com/p/DYbbPebGuSd/",
   "thumbnail": "thumbs-sheet-14.jpg#8,9",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -68171,31 +66572,6 @@
   "verified": true
  },
  {
-  "id": "2026-05-18-instagram-dyektvkmgoy",
-  "published_date": "2026-05-18",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🤘🤘",
-  "title_original": "🤘🤘",
-  "url": "https://www.instagram.com/p/DYeKTvKmgOY/",
-  "thumbnail": "thumbs-sheet-15.jpg#2,1",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-05-18-instagram-dyekybcmuiu",
   "published_date": "2026-05-18",
   "event_date": null,
@@ -68216,7 +66592,7 @@
   "url": "https://www.instagram.com/p/DYeKYbCmuiu/",
   "thumbnail": "thumbs-sheet-15.jpg#3,1",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -68729,31 +67105,6 @@
   "title_original": "돌박이일 🫵",
   "url": "https://www.instagram.com/p/DYg0SkxGred/",
   "thumbnail": "thumbs-sheet-15.jpg#1,2",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-05-19-instagram-dyg0yrmmo0t",
-  "published_date": "2026-05-19",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🎢",
-  "title_original": "🎢",
-  "url": "https://www.instagram.com/p/DYg0yRMmo0T/",
-  "thumbnail": "thumbs-sheet-15.jpg#2,2",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -69574,33 +67925,6 @@
   "verified": true
  },
  {
-  "id": "2026-05-21-instagram-dylbircavve",
-  "published_date": "2026-05-21",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 💪",
-  "title_original": "💪\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DYlbiRcAVvE/",
-  "thumbnail": "thumbs-sheet-15.jpg#2,4",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-05-21-instagram-dylprzihmcj",
   "published_date": "2026-05-21",
   "event_date": null,
@@ -69790,34 +68114,6 @@
    "CORTIS_ACAI"
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間18秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-05-21-tt-7642174337348373780",
-  "published_date": "2026-05-21",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "💪 #CORTIS #코르티스",
-  "title_original": "💪 #CORTIS #코르티스",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7642174337348373780",
-  "thumbnail": "thumbs-sheet-15.jpg#7,4",
-  "tags": [
-   "CORTIS",
-   "코르티스"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間8秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -77135,7 +75431,7 @@
   "url": "https://www.instagram.com/p/DZZdyBImm-j/",
   "thumbnail": "thumbs-sheet-17.jpg#2,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -77868,7 +76164,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -77896,7 +76192,7 @@
    "CORTIS",
    "코르티스"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間14秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間14秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -78231,7 +76527,7 @@
   "url": "https://www.instagram.com/p/DZrD3mUkvj7/",
   "thumbnail": "thumbs-sheet-17.jpg#6,2",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -78935,7 +77231,7 @@
   "url": "https://www.instagram.com/p/DZzb9OXGoMH/",
   "thumbnail": "thumbs-sheet-17.jpg#3,4",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -78960,7 +77256,7 @@
   "url": "https://www.instagram.com/p/DZzbZg2GjCv/",
   "thumbnail": "thumbs-sheet-17.jpg#4,4",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -79828,31 +78124,6 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間34秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-06-25-instagram-daaauyrmtnp",
-  "published_date": "2026-06-25",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram ☀️",
-  "title_original": "☀️\n\n#parisfashionweek #ysl @ysl @anthonyvaccarello",
-  "url": "https://www.instagram.com/p/DaAaUyrmtNp/",
-  "thumbnail": "thumbs-sheet-17.jpg#8,6",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
  {
@@ -81192,31 +79463,6 @@
   "verified": true
  },
  {
-  "id": "2026-07-05-instagram-dazbux6h7rk",
-  "published_date": "2026-07-05",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🕺",
-  "title_original": "🕺\n\n#ysl @ysl @anthonyvaccarello",
-  "url": "https://www.instagram.com/p/DaZbUX6H7RK/",
-  "thumbnail": "thumbs-sheet-18.jpg#4,0",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-07-05-yt-v_9ptcetnh8",
   "published_date": "2026-07-05",
   "event_date": null,
@@ -81287,57 +79533,7 @@
   "url": "https://www.instagram.com/p/Dac14wommI6/",
   "thumbnail": "thumbs-sheet-18.jpg#6,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-07-06-instagram-dac2_k7gowy",
-  "published_date": "2026-07-06",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🖤",
-  "title_original": "🖤\n\n#parisfashionweek #ysl @ysl @anthonyvaccarello",
-  "url": "https://www.instagram.com/p/Dac2_k7Gowy/",
-  "thumbnail": "thumbs-sheet-18.jpg#7,0",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-07-06-instagram-dac2gd-mkgs",
-  "published_date": "2026-07-06",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 📷",
-  "title_original": "📷\n\n#parisfashionweek #ysl @ysl @anthonyvaccarello #Dior #DiorSummer27 @dior",
-  "url": "https://www.instagram.com/p/Dac2gd-mkgS/",
-  "thumbnail": "thumbs-sheet-18.jpg#8,0",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -81362,7 +79558,7 @@
   "url": "https://www.instagram.com/p/Daejs_Hmn5K/",
   "thumbnail": "thumbs-sheet-18.jpg#9,0",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -81437,7 +79633,7 @@
   "url": "https://www.instagram.com/p/DaelfKAml3P/",
   "thumbnail": "thumbs-sheet-18.jpg#2,1",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -81536,31 +79732,6 @@
   "title_original": "fashion killa",
   "url": "https://www.instagram.com/p/DahBtA9mv6N/",
   "thumbnail": "thumbs-sheet-18.jpg#5,1",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-07-08-instagram-dahcm0cgj-u",
-  "published_date": "2026-07-08",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🛴",
-  "title_original": "🛴",
-  "url": "https://www.instagram.com/p/DahCM0CGj-u/",
-  "thumbnail": "thumbs-sheet-18.jpg#6,1",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -82033,7 +80204,7 @@
   "url": "https://www.instagram.com/p/Daui1wymvMC/",
   "thumbnail": "thumbs-sheet-18.jpg#8,2",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -82058,7 +80229,7 @@
   "url": "https://www.instagram.com/p/Dauj_rlmvt5/",
   "thumbnail": "thumbs-sheet-18.jpg#9,2",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -82108,7 +80279,7 @@
   "url": "https://www.instagram.com/p/DaukhCQmqgk/",
   "thumbnail": "thumbs-sheet-18.jpg#1,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -82399,31 +80570,6 @@
   "title_original": "내 친구들",
   "url": "https://www.instagram.com/p/Da2RRnkmhmZ/",
   "thumbnail": "thumbs-sheet-18.jpg#8,3",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-07-16-instagram-da2rwarmtgr",
-  "published_date": "2026-07-16",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🕶️",
-  "title_original": "🕶️",
-  "url": "https://www.instagram.com/p/Da2RWArmtGr/",
-  "thumbnail": "thumbs-sheet-18.jpg#9,3",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -83152,31 +81298,6 @@
   "verified": true
  },
  {
-  "id": "2026-07-23-instagram-dbijf9tmhjv",
-  "published_date": "2026-07-23",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🚢",
-  "title_original": "🚢",
-  "url": "https://www.instagram.com/p/DbIJF9TmhjV/",
-  "thumbnail": "thumbs-sheet-18.jpg#8,5",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-07-23-instagram-dbijsapmmyd",
   "published_date": "2026-07-23",
   "event_date": null,
@@ -83797,7 +81918,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -85917,7 +84038,7 @@
   "url": "https://www.instagram.com/p/DbrziV5GnRq/",
   "thumbnail": "thumbs-sheet-19.jpg#6,2",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -86981,7 +85102,7 @@
   "url": "https://www.instagram.com/p/Db0FaCYmk6i/",
   "thumbnail": "thumbs-sheet-19.jpg#3,5",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -87006,7 +85127,7 @@
   "url": "https://www.instagram.com/p/Db0GDnTmoNA/",
   "thumbnail": "thumbs-sheet-19.jpg#4,5",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -87385,7 +85506,7 @@
   "url": "https://www.instagram.com/p/Db-YFlOmgHA/",
   "thumbnail": "thumbs-sheet-19.jpg#4,6",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -87892,7 +86013,7 @@
   "url": "https://www.instagram.com/p/DcJT-3zAzYV/",
   "thumbnail": "thumbs-sheet-19.jpg#7,7",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -87917,57 +86038,7 @@
   "url": "https://www.instagram.com/p/DcJT1SrgyCy/",
   "thumbnail": "thumbs-sheet-19.jpg#8,7",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-08-17-instagram-dcjt2crgwik",
-  "published_date": "2026-08-17",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram l",
-  "title_original": "l",
-  "url": "https://www.instagram.com/p/DcJT2cRgwIK/",
-  "thumbnail": "thumbs-sheet-19.jpg#9,7",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-08-17-instagram-dcjt3hma2lf",
-  "published_date": "2026-08-17",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram o",
-  "title_original": "o",
-  "url": "https://www.instagram.com/p/DcJT3hmA2Lf/",
-  "thumbnail": "thumbs-sheet-19.jpg#0,8",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -87992,7 +86063,7 @@
   "url": "https://www.instagram.com/p/DcJT6gzmksW/",
   "thumbnail": "thumbs-sheet-19.jpg#1,8",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -88042,7 +86113,7 @@
   "url": "https://www.instagram.com/p/DcJT_2FAG72/",
   "thumbnail": "thumbs-sheet-19.jpg#3,8",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -88067,7 +86138,7 @@
   "url": "https://www.instagram.com/p/DcJTvhZgA-i/",
   "thumbnail": "thumbs-sheet-19.jpg#4,8",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -88092,7 +86163,7 @@
   "url": "https://www.instagram.com/p/DcJUA9BATsc/",
   "thumbnail": "thumbs-sheet-19.jpg#5,8",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -89271,7 +87342,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -89327,7 +87398,7 @@
    "CORTIS",
    "코르티스"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間12秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間12秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -91520,7 +89591,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -91771,7 +89842,7 @@
   "url": "https://www.instagram.com/p/DcnWcVeGsZj/",
   "thumbnail": "thumbs-sheet-20.jpg#9,6",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -91798,35 +89869,6 @@
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-08-29-tt-7678910628697738514",
-  "published_date": "2026-08-29",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "잡았다 #CORTIS #코르티스 #CORTIS_MONEYMONEYMONEY",
-  "title_original": "잡았다 #CORTIS #코르티스 #CORTIS_MONEYMONEYMONEY",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7678910628697738514",
-  "thumbnail": "thumbs-sheet-20.jpg#1,7",
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_MONEYMONEYMONEY"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間8秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
  {
@@ -93150,31 +91192,6 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間13秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-09-03-instagram-dc0-ieuglc5",
-  "published_date": "2026-09-03",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🖤 #ysl @ysl",
-  "title_original": "🖤 #ysl @ysl",
-  "url": "https://www.instagram.com/p/Dc0-iEuGlc5/",
-  "thumbnail": "thumbs-sheet-20.jpg#9,9",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
  {
@@ -94696,31 +92713,6 @@
   "verified": true
  },
  {
-  "id": "2026-09-08-instagram-ddbzbyugnzs",
-  "published_date": "2026-09-08",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🙌",
-  "title_original": "🙌",
-  "url": "https://www.instagram.com/p/DdBzbyUGnzs/",
-  "thumbnail": "thumbs-sheet-21.jpg#0,4",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-09-08-tt-7683063308177526037",
   "published_date": "2026-09-08",
   "event_date": null,
@@ -95690,31 +93682,6 @@
   "title_original": "Music Bank in Barcelona",
   "url": "https://www.instagram.com/p/DdQXFDcmocX/",
   "thumbnail": "thumbs-sheet-21.jpg#4,6",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-09-14-instagram-ddqxkvpgls_",
-  "published_date": "2026-09-14",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🐒🐒",
-  "title_original": "🐒🐒",
-  "url": "https://www.instagram.com/p/DdQXKvPGls_/",
-  "thumbnail": "thumbs-sheet-21.jpg#5,6",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -97112,7 +95079,7 @@
    "CORTIS",
    "코르티스"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間11秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間11秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -98300,31 +96267,6 @@
   "verified": true
  },
  {
-  "id": "2026-10-06-instagram-deih11vh-ml",
-  "published_date": "2026-10-06",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🕊️",
-  "title_original": "🕊️\n\n#CHANELSpringSummer #CHANELShow\n@matthieu_blazy",
-  "url": "https://www.instagram.com/p/DeIh11vH-mL/",
-  "thumbnail": "thumbs-sheet-22.jpg#5,2",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-10-06-sbs-du5aqyg2xuk",
   "published_date": "2026-10-06",
   "event_date": null,
@@ -98651,7 +96593,7 @@
   "url": "https://www.instagram.com/p/DeOCySPmpau/",
   "thumbnail": "thumbs-sheet-22.jpg#2,3",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -100734,61 +98676,6 @@
   "verified": true
  },
  {
-  "id": "2026-10-30-instagram-dfhvx6db295",
-  "published_date": "2026-10-30",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😉",
-  "title_original": "😉\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DfHvx6dB295/",
-  "thumbnail": "thumbs-sheet-22.jpg#3,8",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-10-30-tt-7702460174644170005",
-  "published_date": "2026-10-30",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "😉 #CORTIS #코르티스",
-  "title_original": "😉 #CORTIS #코르티스",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7702460174644170005",
-  "thumbnail": "thumbs-sheet-22.jpg#4,8",
-  "tags": [
-   "CORTIS",
-   "코르티스"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間5秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
   "id": "2026-10-30-weverse-artist-photo-5",
   "published_date": "2026-10-30",
   "event_date": null,
@@ -101102,31 +98989,6 @@
   "verified": true
  },
  {
-  "id": "2026-11-04-instagram-dftjvncmop5",
-  "published_date": "2026-11-04",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🎙️",
-  "title_original": "🎙️",
-  "url": "https://www.instagram.com/p/DfTjvNCmoP5/",
-  "thumbnail": "thumbs-sheet-22.jpg#2,9",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-11-04-instagram-dftktcwgmft",
   "published_date": "2026-11-04",
   "event_date": null,
@@ -101222,7 +99084,7 @@
   "url": "https://www.instagram.com/p/DfW_ZJMmizR/",
   "thumbnail": "thumbs-sheet-22.jpg#5,9",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -102029,31 +99891,6 @@
   "verified": true
  },
  {
-  "id": "2026-11-14-instagram-dftuynwgrbb",
-  "published_date": "2026-11-14",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 😛",
-  "title_original": "😛",
-  "url": "https://www.instagram.com/p/DftUynWGrBB/",
-  "thumbnail": "thumbs-sheet-23.jpg#7,1",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-11-14-instagram-dfuxubcgb-u",
   "published_date": "2026-11-14",
   "event_date": null,
@@ -102297,31 +100134,6 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間10秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-11-16-instagram-dfy_6yngqn5",
-  "published_date": "2026-11-16",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🕶️",
-  "title_original": "🕶️",
-  "url": "https://www.instagram.com/p/Dfy_6YnGqN5/",
-  "thumbnail": "thumbs-sheet-23.jpg#5,2",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
  {
@@ -102996,7 +100808,7 @@
   "url": "https://www.instagram.com/p/Df6t9H7GlRw/",
   "thumbnail": "thumbs-sheet-23.jpg#3,4",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -103298,33 +101110,6 @@
   "verified": true
  },
  {
-  "id": "2026-11-20-instagram-df8v3jub4bp",
-  "published_date": "2026-11-20",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🫣",
-  "title_original": "🫣\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/Df8v3JUB4Bp/",
-  "thumbnail": "thumbs-sheet-23.jpg#2,5",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-11-20-instagram-df99pm2gpdu",
   "published_date": "2026-11-20",
   "event_date": null,
@@ -103349,34 +101134,6 @@
   ],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-11-20-tt-7710098477908413716",
-  "published_date": "2026-11-20",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "🫣 #CORTIS #코르티스",
-  "title_original": "🫣 #CORTIS #코르티스",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7710098477908413716",
-  "thumbnail": "thumbs-sheet-23.jpg#4,5",
-  "tags": [
-   "CORTIS",
-   "코르티스"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間8秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
  {
@@ -103844,33 +101601,8 @@
   "tags": [
    "GREENGREEN"
   ],
-  "note": "公式@cortis投稿。棚卸し第5弾で検索＋投稿ページで日付・作者確認（投稿時刻をKST変換）。キャプション原文は未確認。サムネイル画像URLは取得できずnull（CDN URLは期限切れの可能性があるため未記録）",
+  "note": "公式@cortis投稿。棚卸し第5弾で検索＋投稿ページで日付・作者確認（投稿時刻をKST変換）。キャプション原文は未確認。サムネイル画像URLは取得できずnull（CDN URLは期限切れの可能性があるため未記録） 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "Instagram公式投稿ページのテキスト取得＋検索結果",
-  "verified": true
- },
- {
-  "id": "2026-11-22-instagram-dgcpumpmvjm",
-  "published_date": "2026-11-22",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 👽",
-  "title_original": "👽",
-  "url": "https://www.instagram.com/p/DgCPuMpmvJM/",
-  "thumbnail": "thumbs-sheet-23.jpg#6,6",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
  {
@@ -104033,33 +101765,6 @@
   "verified": true
  },
  {
-  "id": "2026-11-23-instagram-dgfi7cobr_u",
-  "published_date": "2026-11-23",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🤓",
-  "title_original": "🤓\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DgFi7COBr_u/",
-  "thumbnail": "thumbs-sheet-23.jpg#1,7",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-11-23-jpnews-f8ac0ca4f544",
   "published_date": "2026-11-23",
   "event_date": null,
@@ -104112,34 +101817,6 @@
    "코르티스"
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間20秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-11-23-tt-7711366250613558529",
-  "published_date": "2026-11-23",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "🤓 #CORTIS #코르티스",
-  "title_original": "🤓 #CORTIS #코르티스",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7711366250613558529",
-  "thumbnail": "thumbs-sheet-23.jpg#3,7",
-  "tags": [
-   "CORTIS",
-   "코르티스"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間10秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -104440,7 +102117,7 @@
   "url": "https://www.instagram.com/p/DgJoaRwGkvQ/",
   "thumbnail": "thumbs-sheet-23.jpg#8,7",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -105175,7 +102852,7 @@
   "url": "https://www.instagram.com/p/DgWaBXKmin_/",
   "thumbnail": null,
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -105200,7 +102877,7 @@
   "url": "https://www.instagram.com/p/DgWaFYYGsPf/",
   "thumbnail": "thumbs-sheet-23.jpg#2,9",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -109093,7 +106770,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -109150,7 +106827,7 @@
    "CORTIS",
    "코르티스"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間32秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間32秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】絵文字／極短キャプション投稿。サムネイル目視でジュフン出演を確定できず（混入監査第2弾2026-12-24）",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
