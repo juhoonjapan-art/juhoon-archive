@@ -289,6 +289,12 @@ body{font-family:"Archivo","Noto Sans JP","Noto Sans KR",sans-serif;letter-spaci
 .cover-sub,.kicker{letter-spacing:.3em;text-transform:uppercase}
 .card{border:none;border-top:1px solid var(--line);border-left:none;border-radius:0;padding:14px 0;margin:0;box-shadow:none}
 .card .thumb,.card .thumb-ph,.strip img{border-radius:0}
+.sp{background-repeat:no-repeat;background-size:1000% 1000%;background-color:#111}
+.card .thumb.sp{width:100%;aspect-ratio:16/9;display:block}
+.strip .sp{width:118px;height:118px;display:block}
+@media(max-width:640px){.strip .sp{width:104px;height:104px}}
+.cover-sprite{width:100%;height:min(54svh,470px);display:none}
+@media(max-width:640px){.cover-sprite{height:auto;aspect-ratio:16/10}}
 .card .thumb-ph{background:#111}
 .badge,.tag{border-radius:0;border-color:#111;color:#111;background:#fff}
 .badge.plat{background:#111}
@@ -306,7 +312,7 @@ a{color:#111}
 <body>
 <div class="wrap">
 <header class="cover">
-  <div class="cover-photo"><img id="cover-img" src="assets/juhoon-hero.jpg" alt="ジュフン">
+  <div class="cover-photo"><img id="cover-img" src="assets/juhoon-hero.jpg" alt="ジュフン"><div id="cover-sprite" class="sp cover-sprite" role="img" aria-label="ジュフン"></div>
     <div class="cover-shade"></div>
     <div class="cover-top"><span>JUHOON ARCHIVE</span><span id="cover-date"></span></div>
     <div class="cover-title">
@@ -420,14 +426,20 @@ function fmtDate(s){
 }
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 const SCOPE_JA={solo:'ソロ',unit:'ユニット',group:'グループ'};
+let SPRITE_BASE='';
+function spriteOf(e){const m=(e.thumbnail||'').match(/^(thumbs-sheet-\d+\.jpg)#(\d+),(\d+)$/);
+  return m?{sheet:m[1],x:+m[2],y:+m[3]}:null;}
+function spriteStyle(sp){return `background-image:url(${SPRITE_BASE}${sp.sheet});background-position:${sp.x/9*100}% ${sp.y/9*100}%`;}
 function card(e){
   const names=(e.members&&e.members.names||[]).join(' · ');
   const ev=e.event_date&&e.event_date!==e.published_date
     ? `<span>開催・撮影日 ${fmtDate(e.event_date)}</span>`:'';
   const tags=(e.tags||[]).map(t=>`<span class="tag">#${esc(t)}</span>`).join('');
   const yt=(e.url||'').match(/(?:v=|youtu\.be\/)([\w-]{11})/);
-  const thumb=e.thumbnail||(yt?`https://img.youtube.com/vi/${yt[1]}/mqdefault.jpg`:null);
-  const visual=thumb?`<img class="thumb" src="${esc(thumb)}" alt="" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=this.src.replace('mqdefault','hqdefault')">`
+  const sp=spriteOf(e);
+  const thumb=!sp&&(e.thumbnail&&!e.thumbnail.includes('#')?e.thumbnail:(yt?`https://img.youtube.com/vi/${yt[1]}/mqdefault.jpg`:null));
+  const visual=sp?`<div class="thumb sp" style="${spriteStyle(sp)}" role="img" aria-label=""></div>`
+    :thumb?`<img class="thumb" src="${esc(thumb)}" alt="" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=this.src.replace('mqdefault','hqdefault')">`
     :`<div class="thumb-ph"><span>${esc(e.platform)}</span><small>${esc(e.published_date.slice(5).replace('-','/'))}</small></div>`;
   return `<article class="card">
     <button class="fav-btn ${FAVS.has(e.id)?'on':''}" data-fav="${esc(e.id)}" aria-label="お気に入り">♥</button>
@@ -572,7 +584,7 @@ function renderStats(){
 }
 async function load(){
   try{
-    const load=async n=>{for(const p of ['data/'+n,'../data/'+n]){try{const r=await fetch(p);if(r.ok)return await r.json();}catch(e){}}return null;};
+    const load=async n=>{for(const p of ['data/'+n,'../data/'+n]){try{const r=await fetch(p);if(r.ok){if(p.startsWith('../'))SPRITE_BASE='../dist/';return await r.json();}}catch(e){}}return null;};
     ENTRIES=await load('entries.json');
     if(!ENTRIES) throw new Error('entries.json not found');
     INVENTORY=await load('inventory.json');
@@ -708,12 +720,14 @@ function renderStarter(){
 
 
 
-function thumbOf(e){const yt=e.url.match(/youtube\.com\/watch\?v=([\w-]+)/);return e.thumbnail||(yt?`https://img.youtube.com/vi/${yt[1]}/mqdefault.jpg`:null);}
+function thumbOf(e){if(spriteOf(e))return 'sprite';const yt=(e.url||'').match(/youtube\.com\/watch\?v=([\w-]+)/);return (e.thumbnail&&!e.thumbnail.includes('#')?e.thumbnail:null)||(yt?`https://img.youtube.com/vi/${yt[1]}/mqdefault.jpg`:null);}
 /* 写真ストリップ */
 function renderStrip(){
   const yt=ENTRIES.filter(e=>thumbOf(e)).sort((a,b)=>b.published_date.localeCompare(a.published_date)).slice(0,14);
-  document.getElementById('strip').innerHTML=yt.map(e=>
-    `<a href="${esc(e.url)}" target="_blank" rel="noopener"><img src="${esc(thumbOf(e))}" alt="" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=this.src.replace('mqdefault','hqdefault')"><span>${esc(e.published_date.slice(5).replace('-','/'))} ${esc(e.title_ja)}</span></a>`).join('');
+  document.getElementById('strip').innerHTML=yt.map(e=>{const sp=spriteOf(e);
+    const visual=sp?`<div class="sp" style="${spriteStyle(sp)}"></div>`
+      :`<img src="${esc(thumbOf(e))}" alt="" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src=this.src.replace('mqdefault','hqdefault')">`;
+    return `<a href="${esc(e.url)}" target="_blank" rel="noopener">${visual}<span>${esc(e.published_date.slice(5).replace('-','/'))} ${esc(e.title_ja)}</span></a>`;}).join('');
 }
 
 
@@ -759,13 +773,16 @@ function dailyCover(){
   }
   if(!pick)return;
   const img=document.getElementById('cover-img');
-  const yt=pick.url.match(/youtube\.com\/watch\?v=([\w-]+)/);
+  const sp=spriteOf(pick);
+  if(sp){const d=document.getElementById('cover-sprite');
+    d.style.cssText=spriteStyle(sp);d.style.display='block';img.style.display='none';return;}
+  const yt=(pick.url||'').match(/youtube\.com\/watch\?v=([\w-]+)/);
   if(yt){
     const fallback=()=>{img.onerror=null;img.onload=null;img.src=`https://img.youtube.com/vi/${yt[1]}/mqdefault.jpg`;};
     img.onerror=fallback;
     img.onload=()=>{if(img.naturalWidth<=120)fallback();};
     img.src=`https://img.youtube.com/vi/${yt[1]}/maxresdefault.jpg`;
-  }else if(pick.thumbnail){img.src=pick.thumbnail;}
+  }else if(pick.thumbnail&&!pick.thumbnail.includes('#')){img.src=pick.thumbnail;}
 }
 
 /* タブ切り替え */
