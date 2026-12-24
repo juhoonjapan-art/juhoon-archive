@@ -623,7 +623,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（JAMESと一緒の投稿、撮影者・出演者未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -1131,7 +1131,7 @@
    "CORTIS_GO",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間19秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間19秒。 【要確認】ジュフン出演未確認（JAMESと一緒の投稿、撮影者・出演者未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -2745,33 +2745,6 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間12秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2025-08-15-instagram-dnx4qy3s01g",
-  "published_date": "2025-08-15",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 'GO!' choreo tutorial by JAMES",
-  "title_original": "'GO!' choreo tutorial by JAMES\nalright, now your turn 🫵🫵🫵 #CORTIS #코르티스 #CORTIS_GO",
-  "url": "https://www.instagram.com/reel/DNX4qY3S01G/",
-  "thumbnail": "thumbs-sheet-00.jpg#7,4",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
  {
@@ -7831,7 +7804,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（監督が他メンバー、出演未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -7967,7 +7940,7 @@
    "CORTIS_GO",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間17秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間17秒。 【要確認】ジュフン出演未確認（監督が他メンバー、出演未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -12598,33 +12571,6 @@
   "verified": true
  },
  {
-  "id": "2025-09-12-instagram-dof7fg8j5dy",
-  "published_date": "2025-09-12",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 야밤 새벽 앨범 배송 by SEONGHYEON & KEONHO",
-  "title_original": "야밤 새벽 앨범 배송 by SEONGHYEON & KEONHO\n\n#CORTIS #코르티스 \n#COLOR_OUTSIDE_THE_LINES #COTL",
-  "url": "https://www.instagram.com/reel/DOf7fG8j5Dy/",
-  "thumbnail": "thumbs-sheet-02.jpg#0,2",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-09-12-instagram-dof7t7_dwr8",
   "published_date": "2025-09-12",
   "event_date": null,
@@ -12806,31 +12752,6 @@
   "title_original": "my vision",
   "url": "https://www.instagram.com/p/DOgZBdVj_UT/",
   "thumbnail": "thumbs-sheet-02.jpg#7,2",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-09-12-instagram-dogzfjdjyq0",
-  "published_date": "2025-09-12",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram who needs a superhero when we have James 🦸",
-  "title_original": "who needs a superhero when we have James 🦸",
-  "url": "https://www.instagram.com/p/DOgZFJDjyq0/",
-  "thumbnail": "thumbs-sheet-02.jpg#8,2",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
@@ -14199,60 +14120,6 @@
   "verified": true
  },
  {
-  "id": "2025-09-15-instagram-dom92bpj7m3",
-  "published_date": "2025-09-15",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram watch till the end..JAMES is JAMESING",
-  "title_original": "watch till the end..JAMES is JAMESING\n\n#CORTIS #코르티스 #CORTIS_FaSHioN",
-  "url": "https://www.instagram.com/reel/DOm92BPj7m3/",
-  "thumbnail": "thumbs-sheet-02.jpg#0,5",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-09-15-instagram-dom9n2wj3ok",
-  "published_date": "2025-09-15",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram perfect finish by KEONHO",
-  "title_original": "perfect finish by KEONHO\n\n#CORTIS #코르티스 #CORTIS_FaSHioN",
-  "url": "https://www.instagram.com/reel/DOm9N2wj3oK/",
-  "thumbnail": "thumbs-sheet-02.jpg#1,5",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2025-09-15-instagram-don_kfrd8kw",
   "published_date": "2025-09-15",
   "event_date": null,
@@ -14437,36 +14304,6 @@
    "Shorts"
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間15秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2025-09-15-yt-w-tsynmtghg",
-  "published_date": "2025-09-15",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "watch till the end..JAMES is JAMESING #CORTIS #코르티스 #CORTIS_FaSHioN",
-  "title_original": "watch till the end..JAMES is JAMESING #CORTIS #코르티스 #CORTIS_FaSHioN",
-  "url": "https://www.youtube.com/watch?v=w-tsYnmtGhg",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_FaSHioN",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間38秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -16206,33 +16043,6 @@
   "title_original": "OOTD\n\n#CORTIS #코르티스 #CORTIS_FaSHioN",
   "url": "https://www.instagram.com/reel/DO0JzCMj4as/",
   "thumbnail": "thumbs-sheet-02.jpg#4,8",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-09-20-instagram-do0xk4sjxoj",
-  "published_date": "2025-09-20",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram perfect finish by MARTIN",
-  "title_original": "perfect finish by MARTIN\n\n#CORTIS #코르티스 #CORTIS_FaSHioN",
-  "url": "https://www.instagram.com/reel/DO0Xk4SjxoJ/",
-  "thumbnail": "thumbs-sheet-02.jpg#5,8",
   "tags": [
    "リール"
   ],
@@ -21924,7 +21734,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（JAMES誕生日系、出演未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -21951,32 +21761,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2025-10-15-instagram-dp02pfyebtz",
-  "published_date": "2025-10-15",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram crash smash james cake🫠",
-  "title_original": "crash smash james cake🫠",
-  "url": "https://www.instagram.com/p/DP02PFYEbTZ/",
-  "thumbnail": "thumbs-sheet-04.jpg#2,1",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（JAMES誕生日系、出演未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -22064,7 +21849,7 @@
    "코르티스",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間58秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間58秒。 【要確認】ジュフン出演未確認（JAMES誕生日系、出演未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -22093,7 +21878,7 @@
    "코르티스",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間59秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間59秒。 【要確認】ジュフン出演未確認（JAMES誕生日系、出演未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -23666,7 +23451,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（MARTIN単独の可能性）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -23725,7 +23510,7 @@
    "코르티스",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間24秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間24秒。 【要確認】ジュフン出演未確認（MARTIN単独の可能性）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -24815,7 +24600,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（MARTINの行為対象が未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -24876,7 +24661,7 @@
    "코르티스",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間9秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間9秒。 【要確認】ジュフン出演未確認（MARTINの行為対象が未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -28095,7 +27880,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（撮影がMARTIN、出演未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -28178,7 +27963,7 @@
    "CORTIS_GO",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間12秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間12秒。 【要確認】ジュフン出演未確認（撮影がMARTIN、出演未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -28912,7 +28697,7 @@
   "url": "https://www.instagram.com/p/DSFqoJnD6pj/",
   "thumbnail": "thumbs-sheet-05.jpg#9,5",
   "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（撮影者POV、出演未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -30552,7 +30337,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（ニックネームの本人特定未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -30657,7 +30442,7 @@
    "코르티스",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間30秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間30秒。 【要確認】ジュフン出演未確認（ニックネームの本人特定未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -35592,31 +35377,6 @@
   "verified": true
  },
  {
-  "id": "2026-01-14-yt-jzvhpqinrce",
-  "published_date": "2026-01-14",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "動画",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "성현이 아~",
-  "title_original": "성현이 아~",
-  "url": "https://www.youtube.com/watch?v=JzvhPqInrcE",
-  "thumbnail": null,
-  "tags": [],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間491秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
   "id": "2026-01-14-yt-ux4mvpyv6mk",
   "published_date": "2026-01-14",
   "event_date": null,
@@ -36456,33 +36216,6 @@
   "verified": true
  },
  {
-  "id": "2026-01-20-instagram-dtu1jeid-qa",
-  "published_date": "2026-01-20",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram martin as always",
-  "title_original": "martin as always\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DTu1JeID-Qa/",
-  "thumbnail": "thumbs-sheet-07.jpg#5,4",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-01-20-instagram-dtugim3d-3e",
   "published_date": "2026-01-20",
   "event_date": null,
@@ -36505,63 +36238,6 @@
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-01-20-tt-7597313244373470484",
-  "published_date": "2026-01-20",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "martin as always #CORTIS #코르티스",
-  "title_original": "martin as always #CORTIS #코르티스",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7597313244373470484",
-  "thumbnail": "thumbs-sheet-07.jpg#7,4",
-  "tags": [
-   "CORTIS",
-   "코르티스"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間18秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-01-20-yt-ct_8sggb0o4",
-  "published_date": "2026-01-20",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "martin as always #CORTIS #코르티스",
-  "title_original": "martin as always #CORTIS #코르티스",
-  "url": "https://www.youtube.com/watch?v=ct_8sggB0O4",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間18秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
  {
@@ -38705,33 +38381,6 @@
   "verified": true
  },
  {
-  "id": "2026-02-09-instagram-duihvnjgtjs",
-  "published_date": "2026-02-09",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram martin, keonho and james got moves",
-  "title_original": "martin, keonho and james got moves\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DUiHVnJGtJs/",
-  "thumbnail": "thumbs-sheet-08.jpg#3,0",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-02-09-instagram-duip1qqmpiw",
   "published_date": "2026-02-09",
   "event_date": null,
@@ -39500,33 +39149,6 @@
   "verified": true
  },
  {
-  "id": "2026-02-12-instagram-dup1olieq3o",
-  "published_date": "2026-02-12",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram watch keonhos go go go",
-  "title_original": "watch keonhos go go go\n\n#CORTIS #코르티스 #CORTIS_GO",
-  "url": "https://www.instagram.com/reel/DUp1olIEq3O/",
-  "thumbnail": "thumbs-sheet-08.jpg#4,2",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-02-12-instagram-duqd9u_goit",
   "published_date": "2026-02-12",
   "event_date": null,
@@ -39681,65 +39303,6 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間32秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-02-12-tt-7605855448192814343",
-  "published_date": "2026-02-12",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "watch keonhos go go go #CORTIS #코르티스 #CORTIS_GO",
-  "title_original": "watch keonhos go go go #CORTIS #코르티스 #CORTIS_GO",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7605855448192814343",
-  "thumbnail": "thumbs-sheet-08.jpg#1,3",
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_GO"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間49秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-02-12-yt-3uk-4l3vzys",
-  "published_date": "2026-02-12",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "watch keonhos go go go #CORTIS #코르티스 #CORTIS_GO",
-  "title_original": "watch keonhos go go go #CORTIS #코르티스 #CORTIS_GO",
-  "url": "https://www.youtube.com/watch?v=3uK-4L3Vzys",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_GO",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間49秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
  {
@@ -40414,7 +39977,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（KEONHO誕生日系、出演未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -40441,7 +40004,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（KEONHO模倣の主体未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -40468,32 +40031,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-02-14-instagram-duvnm8ggjil",
-  "published_date": "2026-02-14",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram BIRTHDAY BOY KEONHO!",
-  "title_original": "BIRTHDAY BOY KEONHO!",
-  "url": "https://www.instagram.com/p/DUvNM8gGjIl/",
-  "thumbnail": "thumbs-sheet-08.jpg#4,5",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（KEONHO誕生日系、出演未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -40549,7 +40087,7 @@
    "CORTIS",
    "코르티스"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間60秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間60秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】ジュフン出演未確認（KEONHO模倣の主体未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -40577,7 +40115,7 @@
    "CORTIS",
    "코르티스"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間57秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間57秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】ジュフン出演未確認（KEONHO誕生日系、出演未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -40606,7 +40144,7 @@
    "코르티스",
    "CORTIS_YOUNGCREATORCREW"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間29秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間29秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】ジュフン出演未確認（KEONHO誕生日系、出演未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -40635,7 +40173,7 @@
    "코르티스",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間57秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間57秒。 【要確認】ジュフン出演未確認（KEONHO誕生日系、出演未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -40664,7 +40202,7 @@
    "코르티스",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間60秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間60秒。 【要確認】ジュフン出演未確認（KEONHO模倣の主体未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -40723,7 +40261,7 @@
    "CORTIS_YOUNGCREATORCREW",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間30秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間30秒。 【要確認】ジュフン出演未確認（KEONHO誕生日系、出演未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -43466,31 +43004,6 @@
   "verified": true
  },
  {
-  "id": "2026-02-25-instagram-dvl0b69gkxx",
-  "published_date": "2026-02-25",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 🏆 <엄정현> by 엄성현 🏆",
-  "title_original": "🏆 <엄정현> by 엄성현 🏆",
-  "url": "https://www.instagram.com/p/DVL0B69Gkxx/",
-  "thumbnail": "thumbs-sheet-09.jpg#5,2",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-02-25-instagram-dvlwgagmluw",
   "published_date": "2026-02-25",
   "event_date": null,
@@ -44996,34 +44509,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-03-04-instagram-dvdxhtfanfo",
-  "published_date": "2026-03-04",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram created by SEONGHYEON",
-  "title_original": "created by SEONGHYEON\n\n#CORTIS #코르티스 #CORTIS_YOUNGCREATORCREW",
-  "url": "https://www.instagram.com/reel/DVdxHTFANFo/",
-  "thumbnail": "thumbs-sheet-09.jpg#4,6",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（ニックネームの本人特定未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -45086,35 +44572,6 @@
   "verified": true
  },
  {
-  "id": "2026-03-04-tt-7613324840879148306",
-  "published_date": "2026-03-04",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "created by SEONGHYEON  #CORTIS #코르티스 #CORTIS_YOUNGCREATORCREW",
-  "title_original": "created by SEONGHYEON  #CORTIS #코르티스 #CORTIS_YOUNGCREATORCREW",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7613324840879148306",
-  "thumbnail": "thumbs-sheet-09.jpg#7,6",
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_YOUNGCREATORCREW"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間28秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
   "id": "2026-03-04-tt-7613350081235881234",
   "published_date": "2026-03-04",
   "event_date": null,
@@ -45139,7 +44596,7 @@
    "코르티스",
    "CORTIS_YOUNGCREATORCREW"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間49秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間49秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】ジュフン出演未確認（ニックネームの本人特定未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -45169,7 +44626,7 @@
    "CORTIS_YOUNGCREATORCREW",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間50秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間50秒。 【要確認】ジュフン出演未確認（ニックネームの本人特定未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -45358,7 +44815,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（ニックネームの本人特定未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -45440,7 +44897,7 @@
    "코르티스",
    "CORTIS_YOUNGCREATORCREW"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間33秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間33秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】ジュフン出演未確認（ニックネームの本人特定未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -45523,35 +44980,8 @@
    "CORTIS_YOUNGCREATORCREW",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間34秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間34秒。 【要確認】ジュフン出演未確認（ニックネームの本人特定未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-03-06-instagram-dvh80ogki3y",
-  "published_date": "2026-03-06",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram created by KEONHO",
-  "title_original": "created by KEONHO\n\n#CORTIS #코르티스 #CORTIS_YOUNGCREATORCREW",
-  "url": "https://www.instagram.com/reel/DVh80ogki3Y/",
-  "thumbnail": "thumbs-sheet-09.jpg#5,7",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
  {
@@ -45662,35 +45092,6 @@
    "GREENGREEN"
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間25秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-03-06-tt-7614002763789307144",
-  "published_date": "2026-03-06",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "created by KEONHO #CORTIS #코르티스 #CORTIS_YOUNGCREATORCREW",
-  "title_original": "created by KEONHO #CORTIS #코르티스 #CORTIS_YOUNGCREATORCREW",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7614002763789307144",
-  "thumbnail": "thumbs-sheet-09.jpg#9,7",
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_YOUNGCREATORCREW"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間34秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -48364,33 +47765,6 @@
   "verified": true
  },
  {
-  "id": "2026-03-20-instagram-dwgn9vbak7o",
-  "published_date": "2026-03-20",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram martin the smallest",
-  "title_original": "martin the smallest\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DWGN9vbAK7o/",
-  "thumbnail": "thumbs-sheet-10.jpg#3,4",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-03-20-instagram-dwgosjammhv",
   "published_date": "2026-03-20",
   "event_date": null,
@@ -48494,34 +47868,6 @@
    "코르티스"
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間59秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-03-20-tt-7619228685391891733",
-  "published_date": "2026-03-20",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "martin the smallest #CORTIS #코르티스",
-  "title_original": "martin the smallest #CORTIS #코르티스",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7619228685391891733",
-  "thumbnail": "thumbs-sheet-10.jpg#8,4",
-  "tags": [
-   "CORTIS",
-   "코르티스"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間57秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -48671,35 +48017,6 @@
    "Shorts"
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間59秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-03-20-yt-zwqpc8nlqtc",
-  "published_date": "2026-03-20",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "martin the smallest #CORTIS #코르티스",
-  "title_original": "martin the smallest #CORTIS #코르티스",
-  "url": "https://www.youtube.com/watch?v=zwqPc8nLqtc",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間57秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -51172,87 +50489,6 @@
   "verified": true
  },
  {
-  "id": "2026-04-01-instagram-dwkr0zksjkv",
-  "published_date": "2026-04-01",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram i‘m a weirdo (박건호 ver.)",
-  "title_original": "i‘m a weirdo (박건호 ver.)\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DWkr0zKSJkV/",
-  "thumbnail": "thumbs-sheet-11.jpg#3,1",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-04-01-instagram-dwks9xxswuu",
-  "published_date": "2026-04-01",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram send this to someone who is nonchalant (김임스 ver.)",
-  "title_original": "send this to someone who is nonchalant (김임스 ver.)\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DWks9xXSwuu/",
-  "thumbnail": "thumbs-sheet-11.jpg#4,1",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-04-01-instagram-dwksu4wse5y",
-  "published_date": "2026-04-01",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram martin as always (조마틴 ver.)",
-  "title_original": "martin as always (조마틴 ver.)\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DWksU4wSE5Y/",
-  "thumbnail": "thumbs-sheet-11.jpg#5,1",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-04-01-instagram-dwlu7pwsjbl",
   "published_date": "2026-04-01",
   "event_date": null,
@@ -51272,33 +50508,6 @@
   "title_original": "wahwahwah (엄주훈 ver.)\n\n#CORTIS #코르티스",
   "url": "https://www.instagram.com/reel/DWlU7PWSJBL/",
   "thumbnail": "thumbs-sheet-11.jpg#6,1",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-04-01-instagram-dwlvh6jskpw",
-  "published_date": "2026-04-01",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram don’t leave him alone with the phone 🤭 (안성현 ver.)",
-  "title_original": "don’t leave him alone with the phone 🤭 (안성현 ver.)\n\n#CORTIS #코르티스",
-  "url": "https://www.instagram.com/reel/DWlVh6jSkPW/",
-  "thumbnail": "thumbs-sheet-11.jpg#7,1",
   "tags": [
    "リール"
   ],
@@ -51334,90 +50543,6 @@
   "verified": true
  },
  {
-  "id": "2026-04-01-tt-7623612547110898964",
-  "published_date": "2026-04-01",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "i'm a weirdo (박건호 ver.) #CORTIS #코르티스",
-  "title_original": "i'm a weirdo (박건호 ver.) #CORTIS #코르티스",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7623612547110898964",
-  "thumbnail": "thumbs-sheet-11.jpg#9,1",
-  "tags": [
-   "CORTIS",
-   "코르티스"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間19秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-04-01-tt-7623613028222700821",
-  "published_date": "2026-04-01",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "martin as always (조마틴 ver.) #CORTIS #코르티스",
-  "title_original": "martin as always (조마틴 ver.) #CORTIS #코르티스",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7623613028222700821",
-  "thumbnail": "thumbs-sheet-11.jpg#0,2",
-  "tags": [
-   "CORTIS",
-   "코르티스"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間18秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-04-01-tt-7623613368993090837",
-  "published_date": "2026-04-01",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "send this to someone who is nonchalant (김임스 ver.) #CORTIS #코르티스",
-  "title_original": "send this to someone who is nonchalant (김임스 ver.) #CORTIS #코르티스",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7623613368993090837",
-  "thumbnail": "thumbs-sheet-11.jpg#1,2",
-  "tags": [
-   "CORTIS",
-   "코르티스"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間15秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
   "id": "2026-04-01-tt-7623705303707667732",
   "published_date": "2026-04-01",
   "event_date": null,
@@ -51438,34 +50563,6 @@
    "코르티스"
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間8秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-04-01-tt-7623706214240619797",
-  "published_date": "2026-04-01",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "don't leave him alone with the phone 🤭 (안성현 ver.) #CORTIS #코르티스",
-  "title_original": "don't leave him alone with the phone 🤭 (안성현 ver.) #CORTIS #코르티스",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7623706214240619797",
-  "thumbnail": "thumbs-sheet-11.jpg#3,2",
-  "tags": [
-   "CORTIS",
-   "코르티스"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間6秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -51552,64 +50649,6 @@
   "verified": true
  },
  {
-  "id": "2026-04-01-yt-cs9y7u_ht5u",
-  "published_date": "2026-04-01",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "i'm a weirdo (박건호 ver.) #CORTIS #코르티스",
-  "title_original": "i'm a weirdo (박건호 ver.) #CORTIS #코르티스",
-  "url": "https://www.youtube.com/watch?v=cs9y7U_hT5U",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間20秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-04-01-yt-jjxdpuoml5y",
-  "published_date": "2026-04-01",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "send this to someone who is nonchalant (김임스 ver.) #CORTIS #코르티스",
-  "title_original": "send this to someone who is nonchalant (김임스 ver.) #CORTIS #코르티스",
-  "url": "https://www.youtube.com/watch?v=jJXdPUoMl5Y",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間15秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
   "id": "2026-04-01-yt-jwsz4xkjbrm",
   "published_date": "2026-04-01",
   "event_date": null,
@@ -51631,64 +50670,6 @@
   "thumbnail": null,
   "tags": [],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間828秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-04-01-yt-njokjcc2xd4",
-  "published_date": "2026-04-01",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "don't leave him alone with the phone 🤭 (안성현 ver.) #CORTIS #코르티스",
-  "title_original": "don't leave him alone with the phone 🤭 (안성현 ver.) #CORTIS #코르티스",
-  "url": "https://www.youtube.com/watch?v=nJOKJCc2xd4",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間7秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-04-01-yt-nnsptxt7koy",
-  "published_date": "2026-04-01",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "martin as always (조마틴 ver.) #CORTIS #코르티스",
-  "title_original": "martin as always (조마틴 ver.) #CORTIS #코르티스",
-  "url": "https://www.youtube.com/watch?v=nnspTxT7KOY",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間18秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -81349,33 +80330,6 @@
   "verified": true
  },
  {
-  "id": "2026-06-29-instagram-dak-qthnyg_",
-  "published_date": "2026-06-29",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram Cortis James and Martin at the Saint Laurent Men’s Summer 27 Show by Anthony Vac",
-  "title_original": "Cortis James and Martin at the Saint Laurent Men’s Summer 27 Show by Anthony Vaccarello\n \nSoundtrack by SebastiAn\n \n#YSL #YvesSaintLaurent #SaintLaurent\n@anthonyvaccarello\n@sebastian_edbgr\n@cortis\n \nBourse de Commerce — Pinault Collection\n© Tadao Ando Architect & Associates, Niney et Marca Architectes, Agence Pierre-Antoine Gatier \nFujiko Nakaya, Cloud #07156, 2026",
-  "url": "https://www.instagram.com/reel/DaK-QthNYG_/",
-  "thumbnail": "thumbs-sheet-17.jpg#4,8",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-06-29-instagram-dalfckrbctq",
   "published_date": "2026-06-29",
   "event_date": null,
@@ -83817,33 +82771,6 @@
   "verified": true
  },
  {
-  "id": "2026-07-19-instagram-da-upnbgqff",
-  "published_date": "2026-07-19",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram martin pov 📹",
-  "title_original": "martin pov 📹\n\n#CORTIS #코르티스 #CORTIS_TOUR\n#PUTYOURPHONEDOWN #PYPD_IN_INCHEON",
-  "url": "https://www.instagram.com/reel/Da-UPnBgqff/",
-  "thumbnail": "thumbs-sheet-18.jpg#6,4",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-07-19-instagram-da9seo1gnxl",
   "published_date": "2026-07-19",
   "event_date": null,
@@ -83902,37 +82829,6 @@
   "verified": true
  },
  {
-  "id": "2026-07-19-tt-7664207581027503380",
-  "published_date": "2026-07-19",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "martin pov 📹 #CORTIS #코르티스 #CORTIS_TOUR #PUTYOURPHONEDOWN #PYPD_IN_INCHEON",
-  "title_original": "martin pov 📹 #CORTIS #코르티스 #CORTIS_TOUR #PUTYOURPHONEDOWN #PYPD_IN_INCHEON",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7664207581027503380",
-  "thumbnail": "thumbs-sheet-18.jpg#9,4",
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_TOUR",
-   "PUTYOURPHONEDOWN",
-   "PYPD_IN_INCHEON"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間40秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
   "id": "2026-07-19-yt-speqavnigie",
   "published_date": "2026-07-19",
   "event_date": null,
@@ -83961,38 +82857,6 @@
    "Shorts"
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間56秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-07-19-yt-yz2tq6uy8fq",
-  "published_date": "2026-07-19",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "martin pov 📹 #CORTIS #코르티스 #CORTIS_TOUR #PUTYOURPHONEDOWN #PYPD_IN_INCHEON",
-  "title_original": "martin pov 📹 #CORTIS #코르티스 #CORTIS_TOUR #PUTYOURPHONEDOWN #PYPD_IN_INCHEON",
-  "url": "https://www.youtube.com/watch?v=yZ2tq6uy8FQ",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_TOUR",
-   "PUTYOURPHONEDOWN",
-   "PYPD_IN_INCHEON",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間40秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -90053,31 +88917,6 @@
   "verified": true
  },
  {
-  "id": "2026-08-20-instagram-dcp9k9vgphi",
-  "published_date": "2026-08-20",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram martin cam archive",
-  "title_original": "martin cam archive",
-  "url": "https://www.instagram.com/p/DcP9k9vGpHI/",
-  "thumbnail": "thumbs-sheet-20.jpg#4,0",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-08-20-instagram-dcq7v-xakf-",
   "published_date": "2026-08-20",
   "event_date": null,
@@ -91244,31 +90083,6 @@
   "verified": true
  },
  {
-  "id": "2026-08-23-yt-vvl_qddoto0",
-  "published_date": "2026-08-23",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "動画",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "제임스 샤워 중",
-  "title_original": "제임스 샤워 중",
-  "url": "https://www.youtube.com/watch?v=Vvl_qDDOTo0",
-  "thumbnail": null,
-  "tags": [],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間557秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
   "id": "2026-08-24-instagram-dca0nl2mhbo",
   "published_date": "2026-08-24",
   "event_date": null,
@@ -91877,33 +90691,6 @@
   "verified": true
  },
  {
-  "id": "2026-08-25-instagram-dcdfdl2acme",
-  "published_date": "2026-08-25",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram DJ Keonho drop the beat",
-  "title_original": "DJ Keonho drop the beat\n\n#CORTIS #코르티스 #CORTIS_PACKITUP",
-  "url": "https://www.instagram.com/reel/DcdfDL2AcMe/",
-  "thumbnail": "thumbs-sheet-20.jpg#5,4",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-08-25-jpnews-78f65f2a99cd",
   "published_date": "2026-08-25",
   "event_date": null,
@@ -91989,35 +90776,6 @@
   "verified": true
  },
  {
-  "id": "2026-08-25-tt-7677922979216379156",
-  "published_date": "2026-08-25",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "DJ Keonho drop the beat #CORTIS #코르티스 #CORTIS_PACKITUP",
-  "title_original": "DJ Keonho drop the beat #CORTIS #코르티스 #CORTIS_PACKITUP",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7677922979216379156",
-  "thumbnail": "thumbs-sheet-20.jpg#7,4",
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_PACKITUP"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間50秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
   "id": "2026-08-25-yt-501fxu_cdd8",
   "published_date": "2026-08-25",
   "event_date": null,
@@ -92069,36 +90827,6 @@
    "Shorts"
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間29秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-08-25-yt-ev6ggpfbmrw",
-  "published_date": "2026-08-25",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "Create a Short with PACK IT UP! DJ Keonho drop the beat #CORTIS #코르티스 #CORTIS_PACKITUP",
-  "title_original": "Create a Short with PACK IT UP! DJ Keonho drop the beat #CORTIS #코르티스 #CORTIS_PACKITUP",
-  "url": "https://www.youtube.com/watch?v=Ev6GgPfBmrw",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_PACKITUP",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間50秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -92743,33 +91471,6 @@
   "verified": true
  },
  {
-  "id": "2026-08-28-instagram-dckwogahbfl",
-  "published_date": "2026-08-28",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 💸💸💸 (feat. keonho)",
-  "title_original": "💸💸💸 (feat. keonho)\n\n#CORTIS #코르티스 #CORTIS_MONEYMONEYMONEY",
-  "url": "https://www.instagram.com/reel/DckWOGahbFl/",
-  "thumbnail": "thumbs-sheet-20.jpg#2,6",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-08-28-instagram-dclgpjzhqp0",
   "published_date": "2026-08-28",
   "event_date": null,
@@ -92877,35 +91578,6 @@
   ],
   "note": "CORTIS日本公式サイト NEWS（MEMBERSHIP）。棚卸し第3弾で一覧全12ページ中page1,4,7,10のみ個別URL取得済み（429のため残り未取得）",
   "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
-  "verified": true
- },
- {
-  "id": "2026-08-28-tt-7678907023055965447",
-  "published_date": "2026-08-28",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "💸💸💸 (feat. keonho) #CORTIS #코르티스 #CORTIS_MONEYMONEYMONEY",
-  "title_original": "💸💸💸 (feat. keonho) #CORTIS #코르티스 #CORTIS_MONEYMONEYMONEY",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7678907023055965447",
-  "thumbnail": "thumbs-sheet-20.jpg#5,6",
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_MONEYMONEYMONEY"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間30秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
  {
@@ -93018,36 +91690,6 @@
    "Shorts"
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間34秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-08-28-yt-gij0-pzug1e",
-  "published_date": "2026-08-28",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "💸💸💸 (feat. keonho) #CORTIS #코르티스 #CORTIS_MONEYMONEYMONEY",
-  "title_original": "💸💸💸 (feat. keonho) #CORTIS #코르티스 #CORTIS_MONEYMONEYMONEY",
-  "url": "https://www.youtube.com/watch?v=Gij0-pzuG1E",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_MONEYMONEYMONEY",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間31秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -93377,33 +92019,6 @@
   "title_original": "머니머니머니 많이많이많이 사랑해주세요\n\n#CORTIS #코르티스 #CORTIS_MONEYMONEYMONEY",
   "url": "https://www.instagram.com/reel/DcqCMO3h32A/",
   "thumbnail": "thumbs-sheet-20.jpg#5,7",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-08-30-instagram-dcqpcjgs86y",
-  "published_date": "2026-08-30",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram 수리 x 성현 x 위니 #cortis #redred",
-  "title_original": "수리 x 성현 x 위니 #cortis #redred",
-  "url": "https://www.instagram.com/reel/DcqPCjGs86y/",
-  "thumbnail": "thumbs-sheet-20.jpg#6,7",
   "tags": [
    "リール"
   ],
@@ -94053,7 +92668,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（監督が他メンバー、出演未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -94080,7 +92695,7 @@
   "tags": [
    "リール"
   ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
+  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定 【要確認】ジュフン出演未確認（ニックネームの本人特定未確認）。混入監査2026-12-24",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
  },
@@ -94194,7 +92809,7 @@
    "코르티스",
    "CORTIS_MONEYMONEYMONEY"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間43秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間43秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】ジュフン出演未確認（監督が他メンバー、出演未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -94223,7 +92838,7 @@
    "코르티스",
    "CORTIS_MONEYMONEYMONEY"
   ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間32秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "note": "CORTIS公式TikTok @cortis_bighit。動画時間32秒。scope判定はキャプション基準（映像内の出演有無は未検証）。 【要確認】ジュフン出演未確認（ニックネームの本人特定未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
  },
@@ -94253,7 +92868,7 @@
    "CORTIS_MONEYMONEYMONEY",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間32秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間32秒。 【要確認】ジュフン出演未確認（ニックネームの本人特定未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -94308,7 +92923,7 @@
    "CORTIS_MONEYMONEYMONEY",
    "Shorts"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間43秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間43秒。 【要確認】ジュフン出演未確認（監督が他メンバー、出演未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -95405,33 +94020,6 @@
   "verified": true
  },
  {
-  "id": "2026-09-05-instagram-dc5zqnsat9f",
-  "published_date": "2026-09-05",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram martin pov 2 📹",
-  "title_original": "martin pov 2 📹\n\n#CORTIS #코르티스 #CORTIS_TOUR\n#PUTYOURPHONEDOWN #PYPD_IN_JAPAN",
-  "url": "https://www.instagram.com/reel/Dc5ZQNsAt9F/",
-  "thumbnail": "thumbs-sheet-21.jpg#1,2",
-  "tags": [
-   "リール"
-  ],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-09-05-instagram-dc6jtrpakw7",
   "published_date": "2026-09-05",
   "event_date": null,
@@ -95490,37 +94078,6 @@
   "verified": true
  },
  {
-  "id": "2026-09-05-tt-7681945009288940821",
-  "published_date": "2026-09-05",
-  "event_date": null,
-  "platform": "TikTok",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "martin pov 2 📹 #CORTIS #코르티스 #CORTIS_TOUR #PUTYOURPHONEDOWN #PYPD_IN_JAPAN",
-  "title_original": "martin pov 2 📹 #CORTIS #코르티스 #CORTIS_TOUR #PUTYOURPHONEDOWN #PYPD_IN_JAPAN",
-  "url": "https://www.tiktok.com/@cortis_bighit/video/7681945009288940821",
-  "thumbnail": "thumbs-sheet-21.jpg#4,2",
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "CORTIS_TOUR",
-   "PUTYOURPHONEDOWN",
-   "PYPD_IN_JAPAN"
-  ],
-  "note": "CORTIS公式TikTok @cortis_bighit。動画時間60秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
-  "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
   "id": "2026-09-05-tt-7682053201142680853",
   "published_date": "2026-09-05",
   "event_date": null,
@@ -95549,39 +94106,6 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間40秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-09-05-yt-fdfa9mez8gs",
-  "published_date": "2026-09-05",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "martin pov #2 📹 #CORTIS #코르티스 #CORTIS_TOUR #PUTYOURPHONEDOWN #PYPD_IN_JAPAN",
-  "title_original": "martin pov #2 📹 #CORTIS #코르티스 #CORTIS_TOUR #PUTYOURPHONEDOWN #PYPD_IN_JAPAN",
-  "url": "https://www.youtube.com/watch?v=fDFa9mez8Gs",
-  "thumbnail": null,
-  "tags": [
-   "2",
-   "CORTIS",
-   "코르티스",
-   "CORTIS_TOUR",
-   "PUTYOURPHONEDOWN",
-   "PYPD_IN_JAPAN",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間60秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
  {
@@ -100243,31 +98767,6 @@
   "verified": true
  },
  {
-  "id": "2026-10-08-yt-kayrfzgjy7g",
-  "published_date": "2026-10-08",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "動画",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "martin pov in busan TMA",
-  "title_original": "martin pov in busan TMA",
-  "url": "https://www.youtube.com/watch?v=kaYrFZGjY7g",
-  "thumbnail": null,
-  "tags": [],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間1340秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
   "id": "2026-10-09-instagram-deqrrs4u3pk",
   "published_date": "2026-10-09",
   "event_date": null,
@@ -100762,31 +99261,6 @@
   "verified": true
  },
  {
-  "id": "2026-10-12-yt-hhrvua1wcvu",
-  "published_date": "2026-10-12",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "動画",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "martin pov in barcelona",
-  "title_original": "martin pov in barcelona",
-  "url": "https://www.youtube.com/watch?v=hhrvUa1wcvU",
-  "thumbnail": null,
-  "tags": [],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間1120秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
   "id": "2026-10-13-instagram-dea5my7gto-",
   "published_date": "2026-10-13",
   "event_date": null,
@@ -100840,56 +99314,6 @@
   "verified": true
  },
  {
-  "id": "2026-10-14-instagram-ded57iagjnk",
-  "published_date": "2026-10-14",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram it‘s my birthday",
-  "title_original": "it‘s my birthday",
-  "url": "https://www.instagram.com/p/Ded57iAGjNk/",
-  "thumbnail": null,
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-10-14-yt-4xxjtudtvjs",
-  "published_date": "2026-10-14",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "動画",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "Cooking james BDAY",
-  "title_original": "Cooking james BDAY",
-  "url": "https://www.youtube.com/watch?v=4XXjTUDtvJs",
-  "thumbnail": null,
-  "tags": [],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間1784秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
   "id": "2026-10-14-yt-symchv2obfw",
   "published_date": "2026-10-14",
   "event_date": null,
@@ -100910,7 +99334,7 @@
   "url": "https://www.youtube.com/watch?v=syMChV2obfw",
   "thumbnail": null,
   "tags": [],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間118秒。",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間118秒。 【要確認】ジュフン出演未確認（誕生日プロジェクト、出演未確認）。混入監査2026-12-24",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
@@ -105063,31 +103487,6 @@
   "verified": true
  },
  {
-  "id": "2026-11-21-instagram-dgalhptdex5",
-  "published_date": "2026-11-21",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram Le Smoking, 60 Years",
-  "title_original": "Le Smoking, 60 Years\nby Anthony Vaccarello\n \nCORTIS MARTIN\n \nPhotographed by Mark Kean\nDirected by Nathalie Canguilhem\n \n#YSL #YvesSaintLaurent#SaintLaurent\n@cortis \n@markrkean\n@ncanguilhem",
-  "url": "https://www.instagram.com/p/DgALhptDex5/",
-  "thumbnail": "thumbs-sheet-23.jpg#8,5",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
   "id": "2026-11-21-jpnews-de66c261e574",
   "published_date": "2026-11-21",
   "event_date": null,
@@ -106015,31 +104414,6 @@
   "title_original": "CORTISが＜GQ MEN OF THE YEAR 2026＞ブレイクスルー・グローバル・アーティスト賞を受賞！\n\n受賞者リストは @gqjapan プロフィールのリンクから✓\n\n@gqjapan をフォローして 「GQ MEN OF THE YEAR 2026」の続報をお見逃しなく！\n\n【ライブ配信が決定！】\nイベント当日の模様をライブ配信予定。2026年の主役たちが集う一夜をオンラインで堪能しよう。\n\n配信日時：11月30日（月）19時頃スタート予定\n配信先：『GQ JAPAN』公式TikTok・X・YouTube\n※一部受賞者は当日来場しない可能性があります。\n\n#GQJP_MOTY #GQMOTY\n#CORTIS #코르티스 @cortis\n\nSupported by\nジャガー・ルクルト\nアウトモビリ・ランボルギーニ・ジャパン\n\nPHOTOGRAPHS BY TAKASHI HOMMA \nSTYLED BY TAKANOHVSKAYA\nHAIR STYLED BY JEONGHYUN KIM\nMAKE-UP BY YUNHA CHO",
   "url": "https://www.instagram.com/p/DgI3zmhEuCM/",
   "thumbnail": "thumbs-sheet-23.jpg#6,7",
-  "tags": [],
-  "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
-  "source": "instagram-cli posts --username cortis 全量取得",
-  "verified": true
- },
- {
-  "id": "2026-11-25-instagram-dgjnz8bgp_i",
-  "published_date": "2026-11-25",
-  "event_date": null,
-  "platform": "Instagram",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "公式Instagram martin cam archive 2",
-  "title_original": "martin cam archive 2",
-  "url": "https://www.instagram.com/p/DgJnz8BGp_i/",
-  "thumbnail": "thumbs-sheet-23.jpg#7,7",
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
