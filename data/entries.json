@@ -258,6 +258,90 @@
   "verified": true
  },
  {
+  "id": "2025-08-11-jpnews-6b462cdf5bf7",
+  "published_date": "2025-08-11",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES]予約販売決定！",
+  "title_original": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES]予約販売決定！",
+  "url": "https://cortis-official.jp/news/6b462cdf5bf7",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2025-08-11-jpnews-6ff4dd57994a",
+  "published_date": "2025-08-11",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS JAPAN OFFICIAL SITE オープン！",
+  "title_original": "CORTIS JAPAN OFFICIAL SITE オープン！",
+  "url": "https://cortis-official.jp/news/6ff4dd57994a",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "OTHER"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（OTHER）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2025-08-11-jpnews-8362fe924056",
+  "published_date": "2025-08-11",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES]予約販売開始！",
+  "title_original": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES]予約販売開始！",
+  "url": "https://cortis-official.jp/news/8362fe924056",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2025-08-11-yt--yslp7o-jzm",
   "published_date": "2025-08-11",
   "event_date": null,
@@ -1655,6 +1739,62 @@
   "verified": true
  },
  {
+  "id": "2025-08-18-jpnews-bc8eb1359ce2",
+  "published_date": "2025-08-18",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "「What You Want」先行配信スタート！デジタルキャンペーンも実施決定！",
+  "title_original": "「What You Want」先行配信スタート！デジタルキャンペーンも実施決定！",
+  "url": "https://cortis-official.jp/news/bc8eb1359ce2",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2025-08-18-jpnews-d8768afe3c6d",
+  "published_date": "2025-08-18",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] シリアル特典 イベント概要発表！",
+  "title_original": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] シリアル特典 イベント概要発表！",
+  "url": "https://cortis-official.jp/news/d8768afe3c6d",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2025-08-18-what-you-want-debut",
   "published_date": "2025-08-18",
   "event_date": null,
@@ -1795,6 +1935,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間22秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2025-08-19-jpnews-ed038b305ada",
+  "published_date": "2025-08-19",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES]収録曲「GO!」と「What You Want」の応援方法公開！",
+  "title_original": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES]収録曲「GO!」と「What You Want」の応援方法公開！",
+  "url": "https://cortis-official.jp/news/ed038b305ada",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -2229,6 +2397,62 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間33秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2025-08-21-jpnews-1a9c874ac6c0",
+  "published_date": "2025-08-21",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] 発売記念ラッキードローイベント開催決定！",
+  "title_original": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] 発売記念ラッキードローイベント開催決定！",
+  "url": "https://cortis-official.jp/news/1a9c874ac6c0",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2025-08-21-jpnews-a57e401bee4a",
+  "published_date": "2025-08-21",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "「MUSIC EXPO LIVE 2025」出演決定！",
+  "title_original": "「MUSIC EXPO LIVE 2025」出演決定！",
+  "url": "https://cortis-official.jp/news/a57e401bee4a",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -3986,6 +4210,34 @@
   "verified": true
  },
  {
+  "id": "2025-08-26-jpnews-0399bac504b0",
+  "published_date": "2025-08-26",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] CD購入特典絵柄公開！",
+  "title_original": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] CD購入特典絵柄公開！",
+  "url": "https://cortis-official.jp/news/0399bac504b0",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2025-08-26-yt-of-faob3x9w",
   "published_date": "2025-08-26",
   "event_date": null,
@@ -5479,6 +5731,34 @@
   "verified": true
  },
  {
+  "id": "2025-09-05-jpnews-1d7e7944c467",
+  "published_date": "2025-09-05",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【9/22更新】CORTIS The 1st EP [COLOR OUTSIDE THE LINES] シリアルナンバー特典特設ページに関するお知らせ",
+  "title_original": "【9/22更新】CORTIS The 1st EP [COLOR OUTSIDE THE LINES] シリアルナンバー特典特設ページに関するお知らせ",
+  "url": "https://cortis-official.jp/news/1d7e7944c467",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2025-09-05-kbs-z5_im3rxewo",
   "published_date": "2025-09-05",
   "event_date": "2025-09-05",
@@ -5790,6 +6070,62 @@
   "verified": true
  },
  {
+  "id": "2025-09-08-jpnews-4819cadd7866",
+  "published_date": "2025-09-08",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【9/10更新】CORTIS The 1st EP [COLOR OUTSIDE THE LINES]配信開始！デジタルキャンペーンも実施決定！",
+  "title_original": "【9/10更新】CORTIS The 1st EP [COLOR OUTSIDE THE LINES]配信開始！デジタルキャンペーンも実施決定！",
+  "url": "https://cortis-official.jp/news/4819cadd7866",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2025-09-08-jpnews-ffb7a582ed52",
+  "published_date": "2025-09-08",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES]収録曲「FaSHioN」の応援方法公開！",
+  "title_original": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES]収録曲「FaSHioN」の応援方法公開！",
+  "url": "https://cortis-official.jp/news/ffb7a582ed52",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2025-09-08-kbs-v4ia94mqztg",
   "published_date": "2025-09-08",
   "event_date": "2025-09-05",
@@ -5929,6 +6265,62 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間29秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2025-09-09-jpnews-d830a641daaf",
+  "published_date": "2025-09-09",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] 発売記念、大型ディスプレイ展示などの店頭企画実施が決定！",
+  "title_original": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] 発売記念、大型ディスプレイ展示などの店頭企画実施が決定！",
+  "url": "https://cortis-official.jp/news/d830a641daaf",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2025-09-09-jpnews-f619ab29a6ab",
+  "published_date": "2025-09-09",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "9月11日(木) メールサービスメンテナンスのお知らせ",
+  "title_original": "9月11日(木) メールサービスメンテナンスのお知らせ",
+  "url": "https://cortis-official.jp/news/f619ab29a6ab",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "OTHER"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（OTHER）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -6478,6 +6870,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間31秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2025-09-12-jpnews-cc98388d8735",
+  "published_date": "2025-09-12",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] RELEASE PARTY Merch.予約販売決定！",
+  "title_original": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] RELEASE PARTY Merch.予約販売決定！",
+  "url": "https://cortis-official.jp/news/cc98388d8735",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -9021,6 +9441,34 @@
   "verified": true
  },
  {
+  "id": "2025-09-24-jpnews-40b7bb9a3b36",
+  "published_date": "2025-09-24",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] 発売記念先着ラッキードローイベント開催決定！",
+  "title_original": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] 発売記念先着ラッキードローイベント開催決定！",
+  "url": "https://cortis-official.jp/news/40b7bb9a3b36",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2025-09-24-yt-4gj9nfjl0ts",
   "published_date": "2025-09-24",
   "event_date": null,
@@ -9456,6 +9904,34 @@
   "verified": true
  },
  {
+  "id": "2025-09-29-jpnews-d6a6a5375e92",
+  "published_date": "2025-09-29",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES(CORTIS Ball ver.)]予約販売開始！",
+  "title_original": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES(CORTIS Ball ver.)]予約販売開始！",
+  "url": "https://cortis-official.jp/news/d6a6a5375e92",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2025-09-29-yt-6qv7cj_uyaa",
   "published_date": "2025-09-29",
   "event_date": null,
@@ -9769,6 +10245,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間29秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2025-10-02-jpnews-34e767db764a",
+  "published_date": "2025-10-02",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "『CORTIS The 1st EP [COLOR OUTSIDE THE LINES] RELEASE PARTY 密着SP』放送決定！",
+  "title_original": "『CORTIS The 1st EP [COLOR OUTSIDE THE LINES] RELEASE PARTY 密着SP』放送決定！",
+  "url": "https://cortis-official.jp/news/34e767db764a",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEDIA"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEDIA）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -10644,6 +11148,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間17秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2025-10-13-jpnews-f6bb9c053688",
+  "published_date": "2025-10-13",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] 発売記念ショーケース開催決定！",
+  "title_original": "CORTIS The 1st EP [COLOR OUTSIDE THE LINES] 発売記念ショーケース開催決定！",
+  "url": "https://cortis-official.jp/news/f6bb9c053688",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -14136,6 +14668,34 @@
   "verified": true
  },
  {
+  "id": "2025-12-22-jpnews-49aaccda7832",
+  "published_date": "2025-12-22",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "<HOLIDAY HOUSE> 2026 SEASON’S GREETINGS POP-UP IN JAPAN開催のご案内",
+  "title_original": "<HOLIDAY HOUSE> 2026 SEASON’S GREETINGS POP-UP IN JAPAN開催のご案内",
+  "url": "https://cortis-official.jp/news/49aaccda7832",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2025-12-22-yt-2hj8zunw0nu",
   "published_date": "2025-12-22",
   "event_date": null,
@@ -14190,6 +14750,34 @@
   ],
   "note": "ツリー飾り付け映像にメンバー別プレイリスト（JUHOON PLAYLIST含む）。Weverse公式メディアにも掲載",
   "source": "Weverse公式メディアページ＋2025-12-24付告知の検索結果",
+  "verified": true
+ },
+ {
+  "id": "2025-12-24-jpnews-09ec23eb3588",
+  "published_date": "2025-12-24",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTISが『SPUR』表紙に初登場！",
+  "title_original": "CORTISが『SPUR』表紙に初登場！",
+  "url": "https://cortis-official.jp/news/09ec23eb3588",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEDIA"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEDIA）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -17143,6 +17731,34 @@
   "verified": true
  },
  {
+  "id": "2026-01-22-jpnews-85b00ba86801",
+  "published_date": "2026-01-22",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTISが『GQ JAPAN』に初登場！",
+  "title_original": "CORTISが『GQ JAPAN』に初登場！",
+  "url": "https://cortis-official.jp/news/85b00ba86801",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEDIA"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEDIA）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-01-22-tt-7598125227570138388",
   "published_date": "2026-01-22",
   "event_date": null,
@@ -17279,6 +17895,34 @@
   "tags": [],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間2014秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-01-25-jpnews-f8d78eb6d3d7",
+  "published_date": "2026-01-25",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "3月13日(金) 「D.U.N.K. Showcase in K-Arena Yokohama 2026」に出演決定！",
+  "title_original": "3月13日(金) 「D.U.N.K. Showcase in K-Arena Yokohama 2026」に出演決定！",
+  "url": "https://cortis-official.jp/news/f8d78eb6d3d7",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -20109,6 +20753,34 @@
   "verified": true
  },
  {
+  "id": "2026-02-20-jpnews-e93ab7e806da",
+  "published_date": "2026-02-20",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "3月14日(土)「第42回 マイナビ 東京ガールズコレクション 2026 SPRING/SUMMER」に出演決定！",
+  "title_original": "3月14日(土)「第42回 マイナビ 東京ガールズコレクション 2026 SPRING/SUMMER」に出演決定！",
+  "url": "https://cortis-official.jp/news/e93ab7e806da",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-02-20-tt-7608769175774858516",
   "published_date": "2026-02-20",
   "event_date": null,
@@ -20545,6 +21217,62 @@
   "verified": true
  },
  {
+  "id": "2026-02-24-jpnews-0af003f943de",
+  "published_date": "2026-02-24",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTISが『GQ HYPE』に登場！",
+  "title_original": "CORTISが『GQ HYPE』に登場！",
+  "url": "https://cortis-official.jp/news/0af003f943de",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEDIA"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEDIA）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2026-02-24-jpnews-ce4da4e2ee1f",
+  "published_date": "2026-02-24",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTISが『VOGUE JAPAN』に初登場！",
+  "title_original": "CORTISが『VOGUE JAPAN』に初登場！",
+  "url": "https://cortis-official.jp/news/ce4da4e2ee1f",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEDIA"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEDIA）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-02-24-tt-7609982624261557524",
   "published_date": "2026-02-24",
   "event_date": null,
@@ -20744,6 +21472,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間43秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-02-26-jpnews-fbb7a06a1934",
+  "published_date": "2026-02-26",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIPのご案内",
+  "title_original": "CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIPのご案内",
+  "url": "https://cortis-official.jp/news/fbb7a06a1934",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "OTHER"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（OTHER）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -21694,6 +22450,34 @@
   "verified": true
  },
  {
+  "id": "2026-03-05-jpnews-fc25c976d78c",
+  "published_date": "2026-03-05",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP(JP)オープンのお知らせ",
+  "title_original": "CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP(JP)オープンのお知らせ",
+  "url": "https://cortis-official.jp/news/fc25c976d78c",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "OTHER"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（OTHER）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-03-05-tt-7613565327749713160",
   "published_date": "2026-03-05",
   "event_date": null,
@@ -21828,6 +22612,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間34秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-03-06-jpnews-e892af96caf3",
+  "published_date": "2026-03-06",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【重要】CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP(JP)早期入会特典のご案内",
+  "title_original": "【重要】CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP(JP)早期入会特典のご案内",
+  "url": "https://cortis-official.jp/news/e892af96caf3",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "OTHER"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（OTHER）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -24577,6 +25389,62 @@
   "verified": true
  },
  {
+  "id": "2026-03-27-jpnews-04073ac4f542",
+  "published_date": "2026-03-27",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 2nd EP [GREENGREEN]発売記念ラッキードローイベント開催決定！",
+  "title_original": "CORTIS The 2nd EP [GREENGREEN]発売記念ラッキードローイベント開催決定！",
+  "url": "https://cortis-official.jp/news/04073ac4f542",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2026-03-27-jpnews-28c8e7f48f2e",
+  "published_date": "2026-03-27",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【4/14更新】CORTIS The 2nd EP [GREENGREEN]予約販売開始！",
+  "title_original": "【4/14更新】CORTIS The 2nd EP [GREENGREEN]予約販売開始！",
+  "url": "https://cortis-official.jp/news/28c8e7f48f2e",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-03-27-tt-7621737491552275732",
   "published_date": "2026-03-27",
   "event_date": null,
@@ -25969,6 +26837,34 @@
   "verified": true
  },
  {
+  "id": "2026-04-09-jpnews-f3e14b514179",
+  "published_date": "2026-04-09",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 2nd EP [GREENGREEN] シリアルナンバー特典第一弾発表！",
+  "title_original": "CORTIS The 2nd EP [GREENGREEN] シリアルナンバー特典第一弾発表！",
+  "url": "https://cortis-official.jp/news/f3e14b514179",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-04-11-tt-7627332739741617428",
   "published_date": "2026-04-11",
   "event_date": null,
@@ -26085,6 +26981,62 @@
   "verified": true
  },
  {
+  "id": "2026-04-13-jpnews-0a0c07d3ef8c",
+  "published_date": "2026-04-13",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 2nd EP [GREENGREEN] シリアルナンバー特典第二弾発表！",
+  "title_original": "CORTIS The 2nd EP [GREENGREEN] シリアルナンバー特典第二弾発表！",
+  "url": "https://cortis-official.jp/news/0a0c07d3ef8c",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2026-04-13-jpnews-37a501a1dc4f",
+  "published_date": "2026-04-13",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【4/14更新】CORTIS The 2nd EP [GREENGREEN]発売記念先着ラッキードローイベント開催決定！",
+  "title_original": "【4/14更新】CORTIS The 2nd EP [GREENGREEN]発売記念先着ラッキードローイベント開催決定！",
+  "url": "https://cortis-official.jp/news/37a501a1dc4f",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-04-13-tt-7628233330533616916",
   "published_date": "2026-04-13",
   "event_date": null,
@@ -26146,6 +27098,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間17秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-04-14-jpnews-38ffd579989c",
+  "published_date": "2026-04-14",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 2nd EP [GREENGREEN] CD購入特典絵柄公開！",
+  "title_original": "CORTIS The 2nd EP [GREENGREEN] CD購入特典絵柄公開！",
+  "url": "https://cortis-official.jp/news/38ffd579989c",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -26344,6 +27324,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間44秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-04-20-jpnews-fd0f46a26dfc",
+  "published_date": "2026-04-20",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 2nd EP [GREENGREEN] SNSシェアキャンペーン実施決定！",
+  "title_original": "CORTIS The 2nd EP [GREENGREEN] SNSシェアキャンペーン実施決定！",
+  "url": "https://cortis-official.jp/news/fd0f46a26dfc",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -26638,6 +27646,34 @@
   ],
   "note": "HYBE LABELS。動画時間31秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-04-21-jpnews-358943d06dae",
+  "published_date": "2026-04-21",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "テレビ朝日『This is CORTIS!!』放送決定！",
+  "title_original": "テレビ朝日『This is CORTIS!!』放送決定！",
+  "url": "https://cortis-official.jp/news/358943d06dae",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEDIA"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEDIA）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -27013,6 +28049,34 @@
   "verified": true
  },
  {
+  "id": "2026-04-22-jpnews-d57629e3d91c",
+  "published_date": "2026-04-22",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "ゴールデンウィーク期間中の配送およびお問い合わせ窓口休業期間のご案内",
+  "title_original": "ゴールデンウィーク期間中の配送およびお問い合わせ窓口休業期間のご案内",
+  "url": "https://cortis-official.jp/news/d57629e3d91c",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "OTHER"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（OTHER）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-04-22-tt-7631215296073714964",
   "published_date": "2026-04-22",
   "event_date": null,
@@ -27275,6 +28339,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間33秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-04-23-jpnews-3bfc0e7f6523",
+  "published_date": "2026-04-23",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP (JP)入会特典配布のご案内",
+  "title_original": "CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP (JP)入会特典配布のご案内",
+  "url": "https://cortis-official.jp/news/3bfc0e7f6523",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEMBERSHIP"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEMBERSHIP）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -41149,6 +42241,34 @@
   "verified": true
  },
  {
+  "id": "2026-06-03-jpnews-920022bff29b",
+  "published_date": "2026-06-03",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "9月20日(日)「ROCK IN JAPAN FESTIVAL 2026」に出演決定！",
+  "title_original": "9月20日(日)「ROCK IN JAPAN FESTIVAL 2026」に出演決定！",
+  "url": "https://cortis-official.jp/news/920022bff29b",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-06-03-tt-7647013981562866965",
   "published_date": "2026-06-03",
   "event_date": null,
@@ -41383,6 +42503,34 @@
   "verified": true
  },
  {
+  "id": "2026-06-04-jpnews-a229d6e6cb65",
+  "published_date": "2026-06-04",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』詳細公開！さらに6月5日(金)13:00よりCOER Membership (JP)会員先行抽選受付決定！",
+  "title_original": "『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』詳細公開！さらに6月5日(金)13:00よりCOER Membership (JP)会員先行抽選受付決定！",
+  "url": "https://cortis-official.jp/news/a229d6e6cb65",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-06-04-tt-7647369516724325652",
   "published_date": "2026-06-04",
   "event_date": null,
@@ -41580,6 +42728,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間9秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-06-05-jpnews-670dc2fd900c",
+  "published_date": "2026-06-05",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【先行開始】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』6月5日(金)13:00よりCOER Membership (JP)会員先行抽選受付スタート！",
+  "title_original": "【先行開始】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』6月5日(金)13:00よりCOER Membership (JP)会員先行抽選受付スタート！",
+  "url": "https://cortis-official.jp/news/670dc2fd900c",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -42324,6 +43500,34 @@
   "tags": [],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間1031秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-06-10-jpnews-484c8c4a921b",
+  "published_date": "2026-06-10",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP KIT販売開始のご案内",
+  "title_original": "CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP KIT販売開始のご案内",
+  "url": "https://cortis-official.jp/news/484c8c4a921b",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEMBERSHIP"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEMBERSHIP）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -43613,6 +44817,34 @@
   "verified": true
  },
  {
+  "id": "2026-06-22-jpnews-00c58daf622d",
+  "published_date": "2026-06-22",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【当落発表】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』COER Membership (JP)会員先行抽選受付の当落結果発表および特設サイトオープンのお知らせ",
+  "title_original": "【当落発表】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』COER Membership (JP)会員先行抽選受付の当落結果発表および特設サイトオープンのお知らせ",
+  "url": "https://cortis-official.jp/news/00c58daf622d",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-06-22-yt-ymzv7fejnsa",
   "published_date": "2026-06-22",
   "event_date": null,
@@ -43978,6 +45210,34 @@
   "verified": true
  },
  {
+  "id": "2026-06-29-jpnews-74f1504d9684",
+  "published_date": "2026-06-29",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【先行追加】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』COER Membership (JP)会員2次先行抽選受付が6月30日(火)13:00より開始決定！",
+  "title_original": "【先行追加】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』COER Membership (JP)会員2次先行抽選受付が6月30日(火)13:00より開始決定！",
+  "url": "https://cortis-official.jp/news/74f1504d9684",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-06-29-tt-7656662251184688405",
   "published_date": "2026-06-29",
   "event_date": null,
@@ -44175,6 +45435,34 @@
   "tags": [],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間455秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-06-30-jpnews-0e385c2a79ee",
+  "published_date": "2026-06-30",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【先行開始】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』6月30日(火)13:00よりCOER Membership (JP)会員2次先行抽選受付スタート！",
+  "title_original": "【先行開始】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』6月30日(火)13:00よりCOER Membership (JP)会員2次先行抽選受付スタート！",
+  "url": "https://cortis-official.jp/news/0e385c2a79ee",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -44551,6 +45839,34 @@
   "verified": true
  },
  {
+  "id": "2026-07-09-jpnews-734f4013574f",
+  "published_date": "2026-07-09",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS OFFICIAL LIGHT STICK予約販売決定！",
+  "title_original": "CORTIS OFFICIAL LIGHT STICK予約販売決定！",
+  "url": "https://cortis-official.jp/news/734f4013574f",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-07-09-tt-7660419046860475669",
   "published_date": "2026-07-09",
   "event_date": null,
@@ -44612,6 +45928,34 @@
   "verified": true
  },
  {
+  "id": "2026-07-10-jpnews-e3a71dd8daf3",
+  "published_date": "2026-07-10",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【7/14修正】2026 CORTIS TOUR <PUT YOUR PHONE DOWN> Official Merch.予約販売決定！",
+  "title_original": "【7/14修正】2026 CORTIS TOUR <PUT YOUR PHONE DOWN> Official Merch.予約販売決定！",
+  "url": "https://cortis-official.jp/news/e3a71dd8daf3",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-07-10-yt-au92yw_rvco",
   "published_date": "2026-07-10",
   "event_date": null,
@@ -44659,6 +46003,62 @@
   "tags": [],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間863秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-07-13-jpnews-e23f7d17e73e",
+  "published_date": "2026-07-13",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【当落発表】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』COER Membership (JP)会員2次先行抽選受付の当落結果発表のお知らせ",
+  "title_original": "【当落発表】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』COER Membership (JP)会員2次先行抽選受付の当落結果発表のお知らせ",
+  "url": "https://cortis-official.jp/news/e23f7d17e73e",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2026-07-14-jpnews-3f41d69a1d76",
+  "published_date": "2026-07-14",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【受付追加】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』ローソンチケット抽選先行受付＆一般発売日決定！",
+  "title_original": "【受付追加】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』ローソンチケット抽選先行受付＆一般発売日決定！",
+  "url": "https://cortis-official.jp/news/3f41d69a1d76",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -44743,6 +46143,62 @@
   "tags": [],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間374秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-07-16-jpnews-12306cff9433",
+  "published_date": "2026-07-16",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』7月17日(金)13:00よりVIP席アップグレード抽選受付開始！",
+  "title_original": "『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』7月17日(金)13:00よりVIP席アップグレード抽選受付開始！",
+  "url": "https://cortis-official.jp/news/12306cff9433",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2026-07-17-jpnews-6d0e79b884fa",
+  "published_date": "2026-07-17",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【受付開始】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』7月17日(金)13:00よりCOER Membership (JP)会員VIP席アップグレード抽選受付スタート！",
+  "title_original": "【受付開始】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』7月17日(金)13:00よりCOER Membership (JP)会員VIP席アップグレード抽選受付スタート！",
+  "url": "https://cortis-official.jp/news/6d0e79b884fa",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -45162,6 +46618,34 @@
   "verified": true
  },
  {
+  "id": "2026-07-22-jpnews-ca5ed248a1e1",
+  "published_date": "2026-07-22",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "Weverse Shop 夏季休業のご案内",
+  "title_original": "Weverse Shop 夏季休業のご案内",
+  "url": "https://cortis-official.jp/news/ca5ed248a1e1",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "OTHER"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（OTHER）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-07-23-tt-7665604086187756816",
   "published_date": "2026-07-23",
   "event_date": null,
@@ -45520,6 +47004,34 @@
   "tags": [],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間1256秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-07-29-jpnews-a4fe406eae5c",
+  "published_date": "2026-07-29",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【当落発表】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』VIP席アップグレード抽選受付の当落結果発表のお知らせ",
+  "title_original": "【当落発表】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』VIP席アップグレード抽選受付の当落結果発表のお知らせ",
+  "url": "https://cortis-official.jp/news/a4fe406eae5c",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -46249,6 +47761,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間13秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-08-04-jpnews-90fe2ca69ef1",
+  "published_date": "2026-08-04",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN Official Merch.予約販売決定！",
+  "title_original": "2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN Official Merch.予約販売決定！",
+  "url": "https://cortis-official.jp/news/90fe2ca69ef1",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -47333,6 +48873,34 @@
   "verified": true
  },
  {
+  "id": "2026-08-11-jpnews-8846a8196b7a",
+  "published_date": "2026-08-11",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "2026 CORTIS TOUR <PUT YOUR PHONE DOWN> BIRTHDAY PARTY オンライン・ライブ・ストリーミング開催および利用券販売のご案内",
+  "title_original": "2026 CORTIS TOUR <PUT YOUR PHONE DOWN> BIRTHDAY PARTY オンライン・ライブ・ストリーミング開催および利用券販売のご案内",
+  "url": "https://cortis-official.jp/news/8846a8196b7a",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-08-11-tt-7672590726215093524",
   "published_date": "2026-08-11",
   "event_date": null,
@@ -47450,6 +49018,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間55秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-08-13-jpnews-44fe73dbdf70",
+  "published_date": "2026-08-13",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "2026 CORTIS TOUR <PUT YOUR PHONE DOWN> BIRTHDAY PARTY Merch. 予約販売決定！",
+  "title_original": "2026 CORTIS TOUR <PUT YOUR PHONE DOWN> BIRTHDAY PARTY Merch. 予約販売決定！",
+  "url": "https://cortis-official.jp/news/44fe73dbdf70",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -47982,6 +49578,62 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間31秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-08-19-jpnews-3db9450201be",
+  "published_date": "2026-08-19",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』会場 CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP (JP) 新規入会&お友達紹介キャンペーン参加方法の詳細ご案内",
+  "title_original": "『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』会場 CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP (JP) 新規入会&お友達紹介キャンペーン参加方法の詳細ご案内",
+  "url": "https://cortis-official.jp/news/3db9450201be",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEMBERSHIP"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEMBERSHIP）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2026-08-19-jpnews-58dcd7111314",
+  "published_date": "2026-08-19",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』会場 CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP (JP)ブース運営のご案内",
+  "title_original": "『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』会場 CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP (JP)ブース運営のご案内",
+  "url": "https://cortis-official.jp/news/58dcd7111314",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEMBERSHIP"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEMBERSHIP）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -50389,6 +52041,90 @@
   "verified": true
  },
  {
+  "id": "2026-08-31-jpnews-4ee6ca8f5b91",
+  "published_date": "2026-08-31",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "9月7日(月) TBS系『CDTVライブ！ライブ！』に初生出演決定！",
+  "title_original": "9月7日(月) TBS系『CDTVライブ！ライブ！』に初生出演決定！",
+  "url": "https://cortis-official.jp/news/4ee6ca8f5b91",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEDIA"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEDIA）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2026-08-31-jpnews-69d975b88980",
+  "published_date": "2026-08-31",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【お知らせ】CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP (JP)特典提供に関する情報の入力方法変更について",
+  "title_original": "【お知らせ】CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP (JP)特典提供に関する情報の入力方法変更について",
+  "url": "https://cortis-official.jp/news/69d975b88980",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEMBERSHIP"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEMBERSHIP）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2026-08-31-jpnews-a0af1e72bf98",
+  "published_date": "2026-08-31",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』9月5日(土)、6日(日) オンライン生配信開催記念、Xプレゼントキャンペーン実施！",
+  "title_original": "『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』9月5日(土)、6日(日) オンライン生配信開催記念、Xプレゼントキャンペーン実施！",
+  "url": "https://cortis-official.jp/news/a0af1e72bf98",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-08-31-tt-7679679623357074695",
   "published_date": "2026-08-31",
   "event_date": null,
@@ -50623,6 +52359,62 @@
   "verified": true
  },
  {
+  "id": "2026-09-01-jpnews-989e74dc64fa",
+  "published_date": "2026-09-01",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』COER Membership (JP)特典受け取りサイト予約開始！",
+  "title_original": "『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』COER Membership (JP)特典受け取りサイト予約開始！",
+  "url": "https://cortis-official.jp/news/989e74dc64fa",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEMBERSHIP"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEMBERSHIP）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2026-09-01-jpnews-e741ec90077c",
+  "published_date": "2026-09-01",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【9/17訂正】【お知らせ】CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP (JP)自動決済機能導入について",
+  "title_original": "【9/17訂正】【お知らせ】CORTIS GLOBAL OFFICIAL FANCLUB COER MEMBERSHIP (JP)自動決済機能導入について",
+  "url": "https://cortis-official.jp/news/e741ec90077c",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEMBERSHIP"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEMBERSHIP）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-09-01-tt-7680398801462463752",
   "published_date": "2026-09-01",
   "event_date": null,
@@ -50792,6 +52584,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間43秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-09-02-jpnews-827dc3e210bf",
+  "published_date": "2026-09-02",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【9/3修正】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』機材開放席のチケット販売決定！",
+  "title_original": "【9/3修正】『2026 CORTIS TOUR <PUT YOUR PHONE DOWN> IN JAPAN』機材開放席のチケット販売決定！",
+  "url": "https://cortis-official.jp/news/827dc3e210bf",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -51745,6 +53565,34 @@
   "verified": true
  },
  {
+  "id": "2026-09-07-x-jp-official-x-open",
+  "published_date": "2026-09-07",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS JAPAN OFFICIAL X OPEN（日本公式X）",
+  "title_original": "CORTIS JAPAN OFFICIAL X OPEN #CORTIS #코르티스",
+  "url": "https://x.com/cortis_jp/status/1964675016241119698",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "動画0:13添付。@cortis_jp固定投稿。URL末尾は画面表示リンク由来のため要確認",
+  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
+  "verified": false
+ },
+ {
   "id": "2026-09-07-yt--5d8ergkjmu",
   "published_date": "2026-09-07",
   "event_date": null,
@@ -51864,34 +53712,6 @@
   "verified": true
  },
  {
-  "id": "2026-09-07-x-jp-official-x-open",
-  "published_date": "2026-09-07",
-  "event_date": null,
-  "platform": "X",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "CORTIS JAPAN OFFICIAL X OPEN（日本公式X）",
-  "title_original": "CORTIS JAPAN OFFICIAL X OPEN #CORTIS #코르티스",
-  "url": "https://x.com/cortis_jp/status/1964675016241119698",
-  "thumbnail": null,
-  "tags": [
-   "公式X",
-   "日本公式X"
-  ],
-  "note": "動画0:13添付。@cortis_jp固定投稿。URL末尾は画面表示リンク由来のため要確認",
-  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
-  "verified": false
- },
- {
   "id": "2026-09-08-tt-7683063308177526037",
   "published_date": "2026-09-08",
   "event_date": null,
@@ -51952,6 +53772,62 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間59秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-09-09-jpnews-82eeb93a1f07",
+  "published_date": "2026-09-09",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "2026 CORTIS TOUR <PUT YOUR PHONE DOWN> Official Merch.事後予約販売決定！",
+  "title_original": "2026 CORTIS TOUR <PUT YOUR PHONE DOWN> Official Merch.事後予約販売決定！",
+  "url": "https://cortis-official.jp/news/82eeb93a1f07",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2026-09-09-jpnews-db27ddd6d292",
+  "published_date": "2026-09-09",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【9/18更新】10月31日(土)CS放送「TBSチャンネル1 最新ドラマ・音楽・映画」にて、『2026 CORTIS TOUR < PUT YOUR PHONE DOWN> IN JAPAN』テレビ初独占放送決定！",
+  "title_original": "【9/18更新】10月31日(土)CS放送「TBSチャンネル1 最新ドラマ・音楽・映画」にて、『2026 CORTIS TOUR < PUT YOUR PHONE DOWN> IN JAPAN』テレビ初独占放送決定！",
+  "url": "https://cortis-official.jp/news/db27ddd6d292",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEDIA"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEDIA）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -52778,6 +54654,34 @@
   "verified": true
  },
  {
+  "id": "2026-09-18-jpnews-730946b83207",
+  "published_date": "2026-09-18",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【9/25更新】9月28日(月)TBSテレビ＆TVerにて、『新星「CORTIS」～５人のクリエイターがつくる、日本初ツアーの舞台裏～』テレビ初放送・独占配信決定！",
+  "title_original": "【9/25更新】9月28日(月)TBSテレビ＆TVerにて、『新星「CORTIS」～５人のクリエイターがつくる、日本初ツアーの舞台裏～』テレビ初放送・独占配信決定！",
+  "url": "https://cortis-official.jp/news/730946b83207",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEDIA"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEDIA）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-09-18-tt-7686797501734718740",
   "published_date": "2026-09-18",
   "event_date": null,
@@ -53040,6 +54944,34 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間39秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-09-23-jpnews-539104ce91a8",
+  "published_date": "2026-09-23",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "HYBE MUSIC GROUPアーティストと全世界のファンがひとつにつながる映画祭「HYBE CINE FEST 2026」10月30日(金)より全国の映画館にて開催決定！",
+  "title_original": "HYBE MUSIC GROUPアーティストと全世界のファンがひとつにつながる映画祭「HYBE CINE FEST 2026」10月30日(金)より全国の映画館にて開催決定！",
+  "url": "https://cortis-official.jp/news/539104ce91a8",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -53497,6 +55429,62 @@
   "tags": [],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間955秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-09-29-jpnews-860273ea1ebe",
+  "published_date": "2026-09-29",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "＜FROM CORTIS＞更新",
+  "title_original": "＜FROM CORTIS＞更新",
+  "url": "https://cortis-official.jp/news/860273ea1ebe",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEMBERSHIP"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEMBERSHIP）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2026-09-29-jpnews-931e69321ba3",
+  "published_date": "2026-09-29",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS The 2nd EP [GREENGREEN_playextended] (Vinyl ver.)予約販売開始！",
+  "title_original": "CORTIS The 2nd EP [GREENGREEN_playextended] (Vinyl ver.)予約販売開始！",
+  "url": "https://cortis-official.jp/news/931e69321ba3",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -54965,6 +56953,34 @@
   "verified": true
  },
  {
+  "id": "2026-10-23-jpnews-c607b26ae13d",
+  "published_date": "2026-10-23",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "「HYBE CHEERING PARTY」全国の映画館にて11月5日(木)以降、毎週木曜日開催！入場者特典、3D上映も決定！",
+  "title_original": "「HYBE CHEERING PARTY」全国の映画館にて11月5日(木)以降、毎週木曜日開催！入場者特典、3D上映も決定！",
+  "url": "https://cortis-official.jp/news/c607b26ae13d",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-10-24-tt-7700079145081965845",
   "published_date": "2026-10-24",
   "event_date": null,
@@ -55412,6 +57428,34 @@
   "tags": [],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間2815秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-11-03-jpnews-e6d3de5c697b",
+  "published_date": "2026-11-03",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "12月2日(水) フジテレビ系列 『2026 FNS 歌謡祭 第1夜』に初出演決定！",
+  "title_original": "12月2日(水) フジテレビ系列 『2026 FNS 歌謡祭 第1夜』に初出演決定！",
+  "url": "https://cortis-official.jp/news/e6d3de5c697b",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEDIA"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEDIA）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -56107,6 +58151,34 @@
   "verified": true
  },
  {
+  "id": "2026-11-16-jpnews-64221d2d05cc",
+  "published_date": "2026-11-16",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "『GQ MEN OF THE YEAR 2026』でCORTISがCo-Hostに選出！",
+  "title_original": "『GQ MEN OF THE YEAR 2026』でCORTISがCo-Hostに選出！",
+  "url": "https://cortis-official.jp/news/64221d2d05cc",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEDIA"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEDIA）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-11-16-tt-7708433980827192597",
   "published_date": "2026-11-16",
   "event_date": null,
@@ -56674,6 +58746,58 @@
   "verified": true
  },
  {
+  "id": "2026-11-21-instagram-df_n4j6aljv",
+  "published_date": "2026-11-21",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "公式Instagram ジュフン単独ダンスリール（MAMA 2026）",
+  "title_original": "",
+  "url": "https://www.instagram.com/reel/Df_N4J6ALjV/",
+  "thumbnail": null,
+  "tags": [
+   "MAMA",
+   "リール"
+  ],
+  "note": "公式@cortis投稿。棚卸し第5弾で検索＋投稿ページで日付・作者確認（投稿時刻をKST変換）。キャプション原文は未確認。サムネイル画像URLは取得できずnull（CDN URLは期限切れの可能性があるため未記録）",
+  "source": "Instagram公式投稿ページのテキスト取得＋検索結果",
+  "verified": true
+ },
+ {
+  "id": "2026-11-21-jpnews-de66c261e574",
+  "published_date": "2026-11-21",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "『第68回 日本レコード大賞』にて「特別国際音楽賞」を受賞！",
+  "title_original": "『第68回 日本レコード大賞』にて「特別国際音楽賞」を受賞！",
+  "url": "https://cortis-official.jp/news/de66c261e574",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "OTHER"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（OTHER）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-11-21-mama-song-of-the-year",
   "published_date": "2026-11-21",
   "event_date": "2026-11-21",
@@ -56789,6 +58913,30 @@
   "verified": true
  },
  {
+  "id": "2026-11-21-weverse-artist-hyung",
+  "published_date": "2026-11-21",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse投稿「우리 형아들 멋있어용」",
+  "title_original": "우리 형아들 멋있어용",
+  "url": "https://weverse.io/cortis/artist/3-244082272",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿",
+  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
+  "verified": true
+ },
+ {
   "id": "2026-11-21-yt-fp5uxjcaq3o",
   "published_date": "2026-11-21",
   "event_date": null,
@@ -56877,27 +59025,58 @@
   "verified": true
  },
  {
-  "id": "2026-11-21-weverse-artist-hyung",
-  "published_date": "2026-11-21",
+  "id": "2026-11-22-instagram-dgcoofzgpn5",
+  "published_date": "2026-11-22",
   "event_date": null,
-  "platform": "Weverse",
+  "platform": "Instagram",
   "type": "投稿",
   "members": {
-   "scope": "solo",
+   "scope": "group",
    "names": [
-    "JUHOON"
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
    ]
   },
-  "title_ja": "ジュフン Weverse投稿「우리 형아들 멋있어용」",
-  "title_original": "우리 형아들 멋있어용",
-  "url": "https://weverse.io/cortis/artist/3-244082272",
+  "title_ja": "公式Instagram 2026 MAMA Awards受賞カルーセル（ジュフン写真含む）",
+  "title_original": "",
+  "url": "https://www.instagram.com/p/DgCOofzGpN5/",
   "thumbnail": null,
   "tags": [
-   "Weverse",
-   "Artist投稿"
+   "MAMA",
+   "受賞"
   ],
-  "note": "ジュフン単独のArtist投稿",
-  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
+  "note": "公式@cortis投稿。棚卸し第5弾で検索＋投稿ページで日付・作者確認（投稿時刻をKST変換）。キャプション原文は未確認。サムネイル画像URLは取得できずnull（CDN URLは期限切れの可能性があるため未記録）",
+  "source": "Instagram公式投稿ページのテキスト取得＋検索結果",
+  "verified": true
+ },
+ {
+  "id": "2026-11-22-instagram-dgcpj-mmkj2",
+  "published_date": "2026-11-22",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram GREENGREEN_playextended写真カルーセル（ジュフン単独カット＋グループ）",
+  "title_original": "",
+  "url": "https://www.instagram.com/p/DgCPJ-Mmkj2/",
+  "thumbnail": null,
+  "tags": [
+   "GREENGREEN"
+  ],
+  "note": "公式@cortis投稿。棚卸し第5弾で検索＋投稿ページで日付・作者確認（投稿時刻をKST変換）。キャプション原文は未確認。サムネイル画像URLは取得できずnull（CDN URLは期限切れの可能性があるため未記録）",
+  "source": "Instagram公式投稿ページのテキスト取得＋検索結果",
   "verified": true
  },
  {
@@ -56980,6 +59159,34 @@
   "tags": [],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間567秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-11-23-jpnews-f8ac0ca4f544",
+  "published_date": "2026-11-23",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "HYBE MUSIC GROUP MERCH POP-UP STORE開催決定！",
+  "title_original": "HYBE MUSIC GROUP MERCH POP-UP STORE開催決定！",
+  "url": "https://cortis-official.jp/news/f8ac0ca4f544",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "LIVE/EVENT"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（LIVE/EVENT）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
  },
  {
@@ -57097,6 +59304,62 @@
   "verified": true
  },
  {
+  "id": "2026-11-24-jpnews-a90d0349264f",
+  "published_date": "2026-11-24",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS Official Light Stick Cradle & COER 1st Anniversary Merch.予約販売決定！",
+  "title_original": "CORTIS Official Light Stick Cradle & COER 1st Anniversary Merch.予約販売決定！",
+  "url": "https://cortis-official.jp/news/a90d0349264f",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
+  "id": "2026-11-24-jpnews-d03508ff0895",
+  "published_date": "2026-11-24",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS X PORORO Collaboration Merch.予約販売決定！",
+  "title_original": "CORTIS X PORORO Collaboration Merch.予約販売決定！",
+  "url": "https://cortis-official.jp/news/d03508ff0895",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "RELEASE"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-11-24-tt-7711675394935541013",
   "published_date": "2026-11-24",
   "event_date": null,
@@ -57207,6 +59470,34 @@
   "verified": true
  },
  {
+  "id": "2026-11-25-jpnews-1b7a614c5700",
+  "published_date": "2026-11-25",
+  "event_date": null,
+  "platform": "公式サイト",
+  "type": "記事",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "『GQ MEN OF THE YEAR 2026』にて「ブレイクスルー・グローバル・アーティスト賞」を受賞！ 『GQ JAPAN』2027年1・2月合併号特別版の表紙に決定！",
+  "title_original": "『GQ MEN OF THE YEAR 2026』にて「ブレイクスルー・グローバル・アーティスト賞」を受賞！ 『GQ JAPAN』2027年1・2月合併号特別版の表紙に決定！",
+  "url": "https://cortis-official.jp/news/1b7a614c5700",
+  "thumbnail": null,
+  "tags": [
+   "日本公式ニュース",
+   "MEDIA"
+  ],
+  "note": "CORTIS日本公式サイト NEWS（MEDIA）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
+  "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
+  "verified": true
+ },
+ {
   "id": "2026-11-25-tt-7711907786401090837",
   "published_date": "2026-11-25",
   "event_date": null,
@@ -57233,6 +59524,30 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間25秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-11-25-weverse-artist-tokyo",
+  "published_date": "2026-11-25",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse投稿「도쿄에서도 좋은하루👍」",
+  "title_original": "도쿄에서도 좋은하루👍",
+  "url": "https://weverse.io/cortis/artist/4-244204745",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿",
+  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
   "verified": true
  },
  {
@@ -57314,30 +59629,6 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間25秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-11-25-weverse-artist-tokyo",
-  "published_date": "2026-11-25",
-  "event_date": null,
-  "platform": "Weverse",
-  "type": "投稿",
-  "members": {
-   "scope": "solo",
-   "names": [
-    "JUHOON"
-   ]
-  },
-  "title_ja": "ジュフン Weverse投稿「도쿄에서도 좋은하루👍」",
-  "title_original": "도쿄에서도 좋은하루👍",
-  "url": "https://weverse.io/cortis/artist/4-244204745",
-  "thumbnail": null,
-  "tags": [
-   "Weverse",
-   "Artist投稿"
-  ],
-  "note": "ジュフン単独のArtist投稿",
-  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
   "verified": true
  },
  {
@@ -57454,6 +59745,30 @@
   "verified": true
  },
  {
+  "id": "2026-11-26-weverse-artist-good-morning",
+  "published_date": "2026-11-26",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse投稿「굿모닝이네여」",
+  "title_original": "굿모닝이네여",
+  "url": "https://weverse.io/cortis/artist/4-244243125",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿",
+  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
+  "verified": true
+ },
+ {
   "id": "2026-11-26-yt-1on5pij_cty",
   "published_date": "2026-11-26",
   "event_date": null,
@@ -57510,30 +59825,6 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間17秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-11-26-weverse-artist-good-morning",
-  "published_date": "2026-11-26",
-  "event_date": null,
-  "platform": "Weverse",
-  "type": "投稿",
-  "members": {
-   "scope": "solo",
-   "names": [
-    "JUHOON"
-   ]
-  },
-  "title_ja": "ジュフン Weverse投稿「굿모닝이네여」",
-  "title_original": "굿모닝이네여",
-  "url": "https://weverse.io/cortis/artist/4-244243125",
-  "thumbnail": null,
-  "tags": [
-   "Weverse",
-   "Artist投稿"
-  ],
-  "note": "ジュフン単独のArtist投稿",
-  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
   "verified": true
  },
  {
@@ -57728,6 +60019,31 @@
   ],
   "note": "写真添付あり。@cortis_jp投稿の埋め込みで確認。公式X直接URL未確認のためアーカイブページを仮置き（要差し替え）",
   "source": "公開ウェブ検索・投稿埋め込み（X直接閲覧なし）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-01-instagram-dgzladjgvmd",
+  "published_date": "2026-12-01",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "unit",
+   "names": [
+    "JUHOON",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram GQ Men of the Year 2026写真カルーセル（ゴノ・ジュフン・ソンヒョン）",
+  "title_original": "",
+  "url": "https://www.instagram.com/p/DgZLadJGvmd/",
+  "thumbnail": null,
+  "tags": [
+   "GQ"
+  ],
+  "note": "公式@cortis投稿。棚卸し第5弾で検索＋投稿ページで日付・作者確認（投稿時刻をKST変換）。キャプション原文は未確認。サムネイル画像URLは取得できずnull（CDN URLは期限切れの可能性があるため未記録）",
+  "source": "Instagram公式投稿ページのテキスト取得＋検索結果",
   "verified": true
  },
  {
@@ -58026,6 +60342,35 @@
   "verified": true
  },
  {
+  "id": "2026-12-02-x-jp-fns-2025-night2",
+  "published_date": "2026-12-02",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【お知らせ】2025 FNS歌謡祭 第2夜出演（日本公式X）",
+  "title_original": "【お知らせ】2026年12月6日(日)放送 フジテレビ『2025 FNS歌謡祭 第2夜』に #CORTIS が出演いたします！ぜひご覧ください🎤✨ #코르티스",
+  "url": "https://x.com/cortis_jp/status/1996112516241119698",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X",
+   "お知らせ"
+  ],
+  "note": "写真添付。@cortis_jp投稿。URL末尾は画面表示リンク由来のため要確認",
+  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
+  "verified": false
+ },
+ {
   "id": "2026-12-02-yt-5fwmqinfvj8",
   "published_date": "2026-12-02",
   "event_date": null,
@@ -58082,35 +60427,6 @@
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間10秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
- },
- {
-  "id": "2026-12-02-x-jp-fns-2025-night2",
-  "published_date": "2026-12-02",
-  "event_date": null,
-  "platform": "X",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "【お知らせ】2025 FNS歌謡祭 第2夜出演（日本公式X）",
-  "title_original": "【お知らせ】2026年12月6日(日)放送 フジテレビ『2025 FNS歌謡祭 第2夜』に #CORTIS が出演いたします！ぜひご覧ください🎤✨ #코르티스",
-  "url": "https://x.com/cortis_jp/status/1996112516241119698",
-  "thumbnail": null,
-  "tags": [
-   "公式X",
-   "日本公式X",
-   "お知らせ"
-  ],
-  "note": "写真添付。@cortis_jp投稿。URL末尾は画面表示リンク由来のため要確認",
-  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
-  "verified": false
  },
  {
   "id": "2026-12-03-gq-japan-moty",
@@ -58201,6 +60517,30 @@
   "verified": true
  },
  {
+  "id": "2026-12-03-weverse-artist-morning",
+  "published_date": "2026-12-03",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse投稿「아침이네요 좋은 하루 되세요 🫡」",
+  "title_original": "아침이네요 좋은 하루 되세요 🫡",
+  "url": "https://weverse.io/cortis/artist/4-244475226",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿",
+  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
+  "verified": true
+ },
+ {
   "id": "2026-12-03-yt-ub7ztu-vbla",
   "published_date": "2026-12-03",
   "event_date": null,
@@ -58262,27 +60602,30 @@
   "verified": true
  },
  {
-  "id": "2026-12-03-weverse-artist-morning",
-  "published_date": "2026-12-03",
+  "id": "2026-12-04-instagram-dggsptomo7w",
+  "published_date": "2026-12-04",
   "event_date": null,
-  "platform": "Weverse",
+  "platform": "Instagram",
   "type": "投稿",
   "members": {
-   "scope": "solo",
+   "scope": "group",
    "names": [
-    "JUHOON"
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
    ]
   },
-  "title_ja": "ジュフン Weverse投稿「아침이네요 좋은 하루 되세요 🫡」",
-  "title_original": "아침이네요 좋은 하루 되세요 🫡",
-  "url": "https://weverse.io/cortis/artist/4-244475226",
+  "title_ja": "公式Instagram GREENGREEN_playextendedグッズ写真カルーセル（ジュフン中心）",
+  "title_original": "",
+  "url": "https://www.instagram.com/p/DggspTOmo7W/",
   "thumbnail": null,
   "tags": [
-   "Weverse",
-   "Artist投稿"
+   "GREENGREEN"
   ],
-  "note": "ジュフン単独のArtist投稿",
-  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
+  "note": "公式@cortis投稿。棚卸し第5弾で検索＋投稿ページで日付・作者確認（投稿時刻をKST変換）。キャプション原文は未確認。サムネイル画像URLは取得できずnull（CDN URLは期限切れの可能性があるため未記録）",
+  "source": "Instagram公式投稿ページのテキスト取得＋検索結果",
   "verified": true
  },
  {
@@ -58370,6 +60713,59 @@
   "verified": true
  },
  {
+  "id": "2026-12-05-weverse-artist-photo",
+  "published_date": "2026-12-05",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse写真投稿（本文なし）",
+  "title_original": "",
+  "url": "https://weverse.io/cortis/artist/0-181956432",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿",
+  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-05-x-jp-coer-membership-open",
+  "published_date": "2026-12-05",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【お知らせ】COER Membership (JP) 入会受付開始（日本公式X）",
+  "title_original": "【お知らせ】CORTIS JAPAN OFFICIAL FANCLUB COER Membership (JP) 入会受付開始！ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_jp/status/1997197516241119698",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X",
+   "お知らせ"
+  ],
+  "note": "写真添付。@cortis_jp投稿。URL末尾は画面表示リンク由来のため要確認",
+  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
+  "verified": false
+ },
+ {
   "id": "2026-12-05-yt-34bufgnex2w",
   "published_date": "2026-12-05",
   "event_date": null,
@@ -58425,59 +60821,6 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間28秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-12-05-x-jp-coer-membership-open",
-  "published_date": "2026-12-05",
-  "event_date": null,
-  "platform": "X",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "【お知らせ】COER Membership (JP) 入会受付開始（日本公式X）",
-  "title_original": "【お知らせ】CORTIS JAPAN OFFICIAL FANCLUB COER Membership (JP) 入会受付開始！ #CORTIS #코르티스",
-  "url": "https://x.com/cortis_jp/status/1997197516241119698",
-  "thumbnail": null,
-  "tags": [
-   "公式X",
-   "日本公式X",
-   "お知らせ"
-  ],
-  "note": "写真添付。@cortis_jp投稿。URL末尾は画面表示リンク由来のため要確認",
-  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
-  "verified": false
- },
- {
-  "id": "2026-12-05-weverse-artist-photo",
-  "published_date": "2026-12-05",
-  "event_date": null,
-  "platform": "Weverse",
-  "type": "投稿",
-  "members": {
-   "scope": "solo",
-   "names": [
-    "JUHOON"
-   ]
-  },
-  "title_ja": "ジュフン Weverse写真投稿（本文なし）",
-  "title_original": "",
-  "url": "https://weverse.io/cortis/artist/0-181956432",
-  "thumbnail": null,
-  "tags": [
-   "Weverse",
-   "Artist投稿"
-  ],
-  "note": "ジュフン単独のArtist投稿",
-  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
   "verified": true
  },
  {
@@ -58704,6 +61047,30 @@
   "verified": true
  },
  {
+  "id": "2026-12-08-weverse-artist-chicken-skin",
+  "published_date": "2026-12-08",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse投稿「닭껍질튀김 안드셔보신 분 진짜 드셔보세요 제발」",
+  "title_original": "닭껍질튀김 안드셔보신 분 진짜 드셔보세요 제발",
+  "url": "https://weverse.io/cortis/artist/3-244714240",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿",
+  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
+  "verified": true
+ },
+ {
   "id": "2026-12-08-yt-czhwndghhcm",
   "published_date": "2026-12-08",
   "event_date": null,
@@ -58763,30 +61130,6 @@
   "verified": true
  },
  {
-  "id": "2026-12-08-weverse-artist-chicken-skin",
-  "published_date": "2026-12-08",
-  "event_date": null,
-  "platform": "Weverse",
-  "type": "投稿",
-  "members": {
-   "scope": "solo",
-   "names": [
-    "JUHOON"
-   ]
-  },
-  "title_ja": "ジュフン Weverse投稿「닭껍질튀김 안드셔보신 분 진짜 드셔보세요 제발」",
-  "title_original": "닭껍질튀김 안드셔보신 분 진짜 드셔보세요 제발",
-  "url": "https://weverse.io/cortis/artist/3-244714240",
-  "thumbnail": null,
-  "tags": [
-   "Weverse",
-   "Artist投稿"
-  ],
-  "note": "ジュフン単独のArtist投稿",
-  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
-  "verified": true
- },
- {
   "id": "2026-12-09-tt-7717226511706688774",
   "published_date": "2026-12-09",
   "event_date": null,
@@ -58812,35 +61155,6 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間8秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-12-09-yt-ayfxi7sg2o0",
-  "published_date": "2026-12-09",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "random aura check #CORTIS #코르티스",
-  "title_original": "random aura check #CORTIS #코르티스",
-  "url": "https://www.youtube.com/watch?v=AyFxI7SG2O0",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間8秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
  {
@@ -58871,6 +61185,35 @@
   "note": "写真添付。@cortis_jp投稿。URL末尾は画面表示リンク由来のため要確認",
   "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
   "verified": false
+ },
+ {
+  "id": "2026-12-09-yt-ayfxi7sg2o0",
+  "published_date": "2026-12-09",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "Shorts",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "random aura check #CORTIS #코르티스",
+  "title_original": "random aura check #CORTIS #코르티스",
+  "url": "https://www.youtube.com/watch?v=AyFxI7SG2O0",
+  "thumbnail": null,
+  "tags": [
+   "CORTIS",
+   "코르티스",
+   "Shorts"
+  ],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間8秒。",
+  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
  },
  {
   "id": "2026-12-10-tt-7717597342983130420",
@@ -58919,6 +61262,31 @@
   ],
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間16秒。 タイトル／ハッシュタグからジュフン単独と判定。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-11-instagram-dgzwybbaohz",
+  "published_date": "2026-12-11",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "unit",
+   "names": [
+    "JUHOON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram ジュフン×ゴノ ホリデーダンスリール",
+  "title_original": "who‘s excited for the holidays? #코르티스 #cortis",
+  "url": "https://www.instagram.com/reel/DgzWyBbAOhZ/",
+  "thumbnail": null,
+  "tags": [
+   "クリスマス",
+   "リール"
+  ],
+  "note": "公式@cortis投稿。棚卸し第5弾で検索＋投稿ページで日付・作者確認（投稿時刻をKST変換）。キャプション原文は検索結果の引用で確認。サムネイル画像URLは取得できずnull（CDN URLは期限切れの可能性があるため未記録）",
+  "source": "Instagram公式投稿ページのテキスト取得＋検索結果",
   "verified": true
  },
  {
@@ -59006,6 +61374,64 @@
   "verified": true
  },
  {
+  "id": "2026-12-11-x-jp-cdtv-christmas",
+  "published_date": "2026-12-11",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【お知らせ】CDTVライブ！ライブ！クリスマス LOVE SONG Fes.出演（日本公式X）",
+  "title_original": "【お知らせ】2026年12月20日(日)放送 TBS『CDTVライブ！ライブ！クリスマス LOVE SONG Fes.』に #CORTIS が出演いたします！ぜひご覧ください🎤✨ #코르티스",
+  "url": "https://x.com/cortis_jp/status/1999370016241119698",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X",
+   "お知らせ"
+  ],
+  "note": "写真添付。@cortis_jp投稿。URL末尾は画面表示リンク由来のため要確認",
+  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
+  "verified": false
+ },
+ {
+  "id": "2026-12-11-x-jp-coer-membership-2026",
+  "published_date": "2026-12-11",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【お知らせ】COER Membership (JP) 2026年1月以降の会員特典・継続特典（日本公式X）",
+  "title_original": "【お知らせ】CORTIS JAPAN OFFICIAL FANCLUB COER Membership (JP) 2026年1月以降の会員特典・継続特典のご案内 #CORTIS #코르티스",
+  "url": "https://x.com/cortis_jp/status/1999370516241119698",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X",
+   "お知らせ"
+  ],
+  "note": "写真添付。@cortis_jp投稿。URL末尾は画面表示リンク由来のため要確認",
+  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
+  "verified": false
+ },
+ {
   "id": "2026-12-11-yt-3o2qj3xmxse",
   "published_date": "2026-12-11",
   "event_date": null,
@@ -59058,64 +61484,6 @@
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間22秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
- },
- {
-  "id": "2026-12-11-x-jp-coer-membership-2026",
-  "published_date": "2026-12-11",
-  "event_date": null,
-  "platform": "X",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "【お知らせ】COER Membership (JP) 2026年1月以降の会員特典・継続特典（日本公式X）",
-  "title_original": "【お知らせ】CORTIS JAPAN OFFICIAL FANCLUB COER Membership (JP) 2026年1月以降の会員特典・継続特典のご案内 #CORTIS #코르티스",
-  "url": "https://x.com/cortis_jp/status/1999370516241119698",
-  "thumbnail": null,
-  "tags": [
-   "公式X",
-   "日本公式X",
-   "お知らせ"
-  ],
-  "note": "写真添付。@cortis_jp投稿。URL末尾は画面表示リンク由来のため要確認",
-  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
-  "verified": false
- },
- {
-  "id": "2026-12-11-x-jp-cdtv-christmas",
-  "published_date": "2026-12-11",
-  "event_date": null,
-  "platform": "X",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "【お知らせ】CDTVライブ！ライブ！クリスマス LOVE SONG Fes.出演（日本公式X）",
-  "title_original": "【お知らせ】2026年12月20日(日)放送 TBS『CDTVライブ！ライブ！クリスマス LOVE SONG Fes.』に #CORTIS が出演いたします！ぜひご覧ください🎤✨ #코르티스",
-  "url": "https://x.com/cortis_jp/status/1999370016241119698",
-  "thumbnail": null,
-  "tags": [
-   "公式X",
-   "日本公式X",
-   "お知らせ"
-  ],
-  "note": "写真添付。@cortis_jp投稿。URL末尾は画面表示リンク由来のため要確認",
-  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
-  "verified": false
  },
  {
   "id": "2026-12-12-tt-7718246845163588916",
@@ -59348,6 +61716,30 @@
   "verified": true
  },
  {
+  "id": "2026-12-14-instagram-dg7fnyuggui",
+  "published_date": "2026-12-14",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "unit",
+   "names": [
+    "JUHOON",
+    "MARTIN"
+   ]
+  },
+  "title_ja": "公式Instagram MUSIC BANK GLOBAL FESTIVAL IN JAPAN写真カルーセル（マーティン×ジュフン）",
+  "title_original": "",
+  "url": "https://www.instagram.com/p/Dg7FNyuGgui/",
+  "thumbnail": null,
+  "tags": [
+   "Music Bank"
+  ],
+  "note": "公式@cortis投稿。棚卸し第5弾で検索＋投稿ページで日付・作者確認（投稿時刻をKST変換）。キャプション原文は未確認。サムネイル画像URLは取得できずnull（CDN URLは期限切れの可能性があるため未記録）",
+  "source": "Instagram公式投稿ページのテキスト取得＋検索結果",
+  "verified": true
+ },
+ {
   "id": "2026-12-14-jpnews-3b3a6a234fd8",
   "published_date": "2026-12-14",
   "event_date": null,
@@ -59404,32 +61796,27 @@
   "verified": true
  },
  {
-  "id": "2026-12-14-yt-sgbgcy-31na",
+  "id": "2026-12-14-weverse-artist-hat",
   "published_date": "2026-12-14",
   "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
+  "platform": "Weverse",
+  "type": "投稿",
   "members": {
-   "scope": "group",
+   "scope": "solo",
    "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
+    "JUHOON"
    ]
   },
-  "title_ja": "되고파 너의 오빠 #CORTIS #코르티스",
-  "title_original": "되고파 너의 오빠 #CORTIS #코르티스",
-  "url": "https://www.youtube.com/watch?v=SgBGCy-31NA",
+  "title_ja": "ジュフン Weverse投稿「상남자 특) 코르티스 모자쓰면 안벗음」",
+  "title_original": "상남자 특) 코르티스 모자쓰면 안벗음",
+  "url": "https://weverse.io/cortis/artist/3-244909363",
   "thumbnail": null,
   "tags": [
-   "CORTIS",
-   "코르티스",
-   "Shorts"
+   "Weverse",
+   "Artist投稿"
   ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間28秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "note": "ジュフン単独のArtist投稿",
+  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
   "verified": true
  },
  {
@@ -59462,27 +61849,32 @@
   "verified": false
  },
  {
-  "id": "2026-12-14-weverse-artist-hat",
+  "id": "2026-12-14-yt-sgbgcy-31na",
   "published_date": "2026-12-14",
   "event_date": null,
-  "platform": "Weverse",
-  "type": "投稿",
+  "platform": "YouTube",
+  "type": "Shorts",
   "members": {
-   "scope": "solo",
+   "scope": "group",
    "names": [
-    "JUHOON"
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
    ]
   },
-  "title_ja": "ジュフン Weverse投稿「상남자 특) 코르티스 모자쓰면 안벗음」",
-  "title_original": "상남자 특) 코르티스 모자쓰면 안벗음",
-  "url": "https://weverse.io/cortis/artist/3-244909363",
+  "title_ja": "되고파 너의 오빠 #CORTIS #코르티스",
+  "title_original": "되고파 너의 오빠 #CORTIS #코르티스",
+  "url": "https://www.youtube.com/watch?v=SgBGCy-31NA",
   "thumbnail": null,
   "tags": [
-   "Weverse",
-   "Artist投稿"
+   "CORTIS",
+   "코르티스",
+   "Shorts"
   ],
-  "note": "ジュフン単独のArtist投稿",
-  "source": "Weverse棚卸し第1バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch1.md）",
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間28秒。",
+  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
  {
@@ -59862,35 +62254,6 @@
   "verified": true
  },
  {
-  "id": "2026-12-17-yt-qztaxtdwyvg",
-  "published_date": "2026-12-17",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "no wonder coers are busy too #CORTIS #코르티스",
-  "title_original": "no wonder coers are busy too #CORTIS #코르티스",
-  "url": "https://www.youtube.com/watch?v=qzTaXtdWYvg",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間7秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
   "id": "2026-12-17-x-jp-music-station-super-live",
   "published_date": "2026-12-17",
   "event_date": null,
@@ -59918,6 +62281,35 @@
   "note": "写真添付。@cortis_jp投稿。URL末尾は画面表示リンク由来のため要確認",
   "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
   "verified": false
+ },
+ {
+  "id": "2026-12-17-yt-qztaxtdwyvg",
+  "published_date": "2026-12-17",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "Shorts",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "no wonder coers are busy too #CORTIS #코르티스",
+  "title_original": "no wonder coers are busy too #CORTIS #코르티스",
+  "url": "https://www.youtube.com/watch?v=qzTaXtdWYvg",
+  "thumbnail": null,
+  "tags": [
+   "CORTIS",
+   "코르티스",
+   "Shorts"
+  ],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間7秒。",
+  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
  },
  {
   "id": "2026-12-18-jpnews-ddf25e464df9",
@@ -59976,6 +62368,120 @@
   "verified": true
  },
  {
+  "id": "2026-12-18-x-2025-melon-music-awards",
+  "published_date": "2026-12-18",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "2025 Melon Music Awards（公式X）",
+  "title_original": "2025 Melon Music Awards 🏆🥇🥈🥉 #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2001842518425489476",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "Melon Music Awards",
+   "受賞"
+  ],
+  "note": "写真添付。@cortis_bighit投稿",
+  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-18-x-holiday-popup-seoul",
+  "published_date": "2026-12-18",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CORTIS HOLIDAY POP-UP IN SEOUL（公式X）",
+  "title_original": "CORTIS HOLIDAY POP-UP IN SEOUL 🛒 📆 2026. 12. 19 - 2027. 1. 18 📍 14-2, Seongsui-ro 7ga-gil, Seongdong-gu, Seoul #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2001888249176711571",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "お知らせ",
+   "ポップアップ"
+  ],
+  "note": "写真添付。@cortis_bighit投稿",
+  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-18-x-jp-coer-membership-benefit",
+  "published_date": "2026-12-18",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "【お知らせ】COER Membership (JP) 会員特典のご案内（日本公式X）",
+  "title_original": "【お知らせ】CORTIS JAPAN OFFICIAL FANCLUB COER Membership (JP) 会員特典のご案内 #CORTIS #코르티스",
+  "url": "https://x.com/cortis_jp/status/2001951249069498376",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X",
+   "お知らせ"
+  ],
+  "note": "写真添付。@cortis_jp投稿。URL末尾は画面表示リンク由来のため要確認",
+  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
+  "verified": false
+ },
+ {
+  "id": "2026-12-18-x-mission-hat",
+  "published_date": "2026-12-18",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "mission: hat（公式X）",
+  "title_original": "mission: hat 🎅 #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2001857809874714682",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "動画0:09添付。@cortis_bighit投稿",
+  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
+  "verified": true
+ },
+ {
   "id": "2026-12-18-yt-bxy56v4is88",
   "published_date": "2026-12-18",
   "event_date": null,
@@ -60028,120 +62534,6 @@
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間632秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
- },
- {
-  "id": "2026-12-18-x-holiday-popup-seoul",
-  "published_date": "2026-12-18",
-  "event_date": null,
-  "platform": "X",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "CORTIS HOLIDAY POP-UP IN SEOUL（公式X）",
-  "title_original": "CORTIS HOLIDAY POP-UP IN SEOUL 🛒 📆 2026. 12. 19 - 2027. 1. 18 📍 14-2, Seongsui-ro 7ga-gil, Seongdong-gu, Seoul #CORTIS #코르티스",
-  "url": "https://x.com/cortis_bighit/status/2001888249176711571",
-  "thumbnail": null,
-  "tags": [
-   "公式X",
-   "お知らせ",
-   "ポップアップ"
-  ],
-  "note": "写真添付。@cortis_bighit投稿",
-  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
-  "verified": true
- },
- {
-  "id": "2026-12-18-x-mission-hat",
-  "published_date": "2026-12-18",
-  "event_date": null,
-  "platform": "X",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "mission: hat（公式X）",
-  "title_original": "mission: hat 🎅 #CORTIS #코르티스",
-  "url": "https://x.com/cortis_bighit/status/2001857809874714682",
-  "thumbnail": null,
-  "tags": [
-   "公式X"
-  ],
-  "note": "動画0:09添付。@cortis_bighit投稿",
-  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
-  "verified": true
- },
- {
-  "id": "2026-12-18-x-2025-melon-music-awards",
-  "published_date": "2026-12-18",
-  "event_date": null,
-  "platform": "X",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "2025 Melon Music Awards（公式X）",
-  "title_original": "2025 Melon Music Awards 🏆🥇🥈🥉 #CORTIS #코르티스",
-  "url": "https://x.com/cortis_bighit/status/2001842518425489476",
-  "thumbnail": null,
-  "tags": [
-   "公式X",
-   "Melon Music Awards",
-   "受賞"
-  ],
-  "note": "写真添付。@cortis_bighit投稿",
-  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
-  "verified": true
- },
- {
-  "id": "2026-12-18-x-jp-coer-membership-benefit",
-  "published_date": "2026-12-18",
-  "event_date": null,
-  "platform": "X",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "【お知らせ】COER Membership (JP) 会員特典のご案内（日本公式X）",
-  "title_original": "【お知らせ】CORTIS JAPAN OFFICIAL FANCLUB COER Membership (JP) 会員特典のご案内 #CORTIS #코르티스",
-  "url": "https://x.com/cortis_jp/status/2001951249069498376",
-  "thumbnail": null,
-  "tags": [
-   "公式X",
-   "日本公式X",
-   "お知らせ"
-  ],
-  "note": "写真添付。@cortis_jp投稿。URL末尾は画面表示リンク由来のため要確認",
-  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
-  "verified": false
  },
  {
   "id": "2026-12-20-tt-7721230823038487814",
@@ -60198,6 +62590,62 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間32秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-20-x-not-the-only-one",
+  "published_date": "2026-12-20",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "TikTokリンク動画投稿（公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_bighit/status/2002642933298794988",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画0:16添付、TikTokリンク vt.tiktok.com/ZSGgbEqaP/。@cortis_bighit投稿。自動英訳表示（I'm not the only one like this, right?）で確認したため韓国語原文未取得（title_original空欄）。scope判定保留寄りのためgroup扱い",
+  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-20-x-whatsinmydraft",
+  "published_date": "2026-12-20",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "#whatsinmydraft（公式X）",
+  "title_original": "🫰 #whatsinmydraft 🔗 vt.tiktok.com/ZSGp7xLdh/ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2002763916144939063",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画0:32添付。@cortis_bighit固定投稿",
+  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
   "verified": true
  },
  {
@@ -60260,62 +62708,6 @@
   "verified": true
  },
  {
-  "id": "2026-12-20-x-whatsinmydraft",
-  "published_date": "2026-12-20",
-  "event_date": null,
-  "platform": "X",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "#whatsinmydraft（公式X）",
-  "title_original": "🫰 #whatsinmydraft 🔗 vt.tiktok.com/ZSGp7xLdh/ #CORTIS #코르티스",
-  "url": "https://x.com/cortis_bighit/status/2002763916144939063",
-  "thumbnail": null,
-  "tags": [
-   "公式X",
-   "TikTok"
-  ],
-  "note": "動画0:32添付。@cortis_bighit固定投稿",
-  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
-  "verified": true
- },
- {
-  "id": "2026-12-20-x-not-the-only-one",
-  "published_date": "2026-12-20",
-  "event_date": null,
-  "platform": "X",
-  "type": "投稿",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "TikTokリンク動画投稿（公式X）",
-  "title_original": "",
-  "url": "https://x.com/cortis_bighit/status/2002642933298794988",
-  "thumbnail": null,
-  "tags": [
-   "公式X",
-   "TikTok"
-  ],
-  "note": "動画0:16添付、TikTokリンク vt.tiktok.com/ZSGgbEqaP/。@cortis_bighit投稿。自動英訳表示（I'm not the only one like this, right?）で確認したため韓国語原文未取得（title_original空欄）。scope判定保留寄りのためgroup扱い",
-  "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
-  "verified": true
- },
- {
   "id": "2026-12-21-tt-7721679354123668742",
   "published_date": "2026-12-21",
   "event_date": null,
@@ -60341,60 +62733,6 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間15秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
-  "verified": true
- },
- {
-  "id": "2026-12-21-yt-gh-iuht40py",
-  "published_date": "2026-12-21",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "style testing pt.2 #CORTIS #코르티스",
-  "title_original": "style testing pt.2 #CORTIS #코르티스",
-  "url": "https://www.youtube.com/watch?v=Gh-IuhT40pY",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間15秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
-  "id": "2026-12-21-yt-uvfaogu8bfi",
-  "published_date": "2026-12-21",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "動画",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "혼마니 아리가또네 MAMA",
-  "title_original": "혼마니 아리가또네 MAMA",
-  "url": "https://www.youtube.com/watch?v=uvfAoGu8bfI",
-  "thumbnail": null,
-  "tags": [],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間2848秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
  {
@@ -60452,6 +62790,60 @@
   ],
   "note": "動画0:15添付。@cortis_bighit投稿。scope判定保留寄りのためgroup扱い（映像内出演未検証）",
   "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-21-yt-gh-iuht40py",
+  "published_date": "2026-12-21",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "Shorts",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "style testing pt.2 #CORTIS #코르티스",
+  "title_original": "style testing pt.2 #CORTIS #코르티스",
+  "url": "https://www.youtube.com/watch?v=Gh-IuhT40pY",
+  "thumbnail": null,
+  "tags": [
+   "CORTIS",
+   "코르티스",
+   "Shorts"
+  ],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間15秒。",
+  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-21-yt-uvfaogu8bfi",
+  "published_date": "2026-12-21",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "動画",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "혼마니 아리가또네 MAMA",
+  "title_original": "혼마니 아리가또네 MAMA",
+  "url": "https://www.youtube.com/watch?v=uvfAoGu8bfI",
+  "thumbnail": null,
+  "tags": [],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間2848秒。",
+  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  },
  {
@@ -60540,35 +62932,6 @@
   "verified": true
  },
  {
-  "id": "2026-12-23-yt-ghcrwt4u5xw",
-  "published_date": "2026-12-23",
-  "event_date": null,
-  "platform": "YouTube",
-  "type": "Shorts",
-  "members": {
-   "scope": "group",
-   "names": [
-    "JUHOON",
-    "MARTIN",
-    "JAMES",
-    "SEONGHYEON",
-    "KEONHO"
-   ]
-  },
-  "title_ja": "fight for your freedom 💪 #CORTIS #코르티스",
-  "title_original": "fight for your freedom 💪 #CORTIS #코르티스",
-  "url": "https://www.youtube.com/watch?v=ghCRWT4u5xw",
-  "thumbnail": null,
-  "tags": [
-   "CORTIS",
-   "코르티스",
-   "Shorts"
-  ],
-  "note": "CORTIS公式YouTube @cortis_bighit。動画時間7秒。",
-  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
-  "verified": true
- },
- {
   "id": "2026-12-23-x-fight-for-your-freedom",
   "published_date": "2026-12-23",
   "event_date": null,
@@ -60623,6 +62986,35 @@
   ],
   "note": "リンクカード。@cortis_bighit投稿。自動英訳表示で確認したため韓国語原文未取得（title_original空欄）",
   "source": "公式X棚卸し第1バッチ（2026-12-24、@5ortiisログインで閲覧。docs/x-inventory-batch1.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-23-yt-ghcrwt4u5xw",
+  "published_date": "2026-12-23",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "Shorts",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "fight for your freedom 💪 #CORTIS #코르티스",
+  "title_original": "fight for your freedom 💪 #CORTIS #코르티스",
+  "url": "https://www.youtube.com/watch?v=ghCRWT4u5xw",
+  "thumbnail": null,
+  "tags": [
+   "CORTIS",
+   "코르티스",
+   "Shorts"
+  ],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間7秒。",
+  "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
  }
 ]
