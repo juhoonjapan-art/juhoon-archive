@@ -102173,6 +102173,30 @@
   "verified": true
  },
  {
+  "id": "2026-10-28-weverse-artist-photo-2",
+  "published_date": "2026-10-28",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse写真投稿（本文なし）",
+  "title_original": "",
+  "url": "https://weverse.io/cortis/artist/1-181249068",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿。写真2枚",
+  "source": "Weverse棚卸し第2バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch2.md）",
+  "verified": true
+ },
+ {
   "id": "2026-10-28-yt-zrkcdiwszqm",
   "published_date": "2026-10-28",
   "event_date": null,
@@ -102341,6 +102365,30 @@
   "verified": true
  },
  {
+  "id": "2026-10-30-weverse-artist-photo-5",
+  "published_date": "2026-10-30",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse写真投稿（本文なし）",
+  "title_original": "",
+  "url": "https://weverse.io/cortis/artist/4-243228045",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿。写真5枚",
+  "source": "Weverse棚卸し第2バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch2.md）",
+  "verified": true
+ },
+ {
   "id": "2026-10-30-yt-sgzqrlghk5q",
   "published_date": "2026-10-30",
   "event_date": null,
@@ -102417,6 +102465,30 @@
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
+  "verified": true
+ },
+ {
+  "id": "2026-11-01-weverse-artist-photo-1",
+  "published_date": "2026-11-01",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse写真投稿（本文なし）",
+  "title_original": "",
+  "url": "https://weverse.io/cortis/artist/0-181296264",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿。写真1枚",
+  "source": "Weverse棚卸し第2バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch2.md）",
   "verified": true
  },
  {
@@ -102525,6 +102597,30 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間24秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-11-03-weverse-artist-photo-6b",
+  "published_date": "2026-11-03",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse写真投稿（本文なし）",
+  "title_original": "",
+  "url": "https://weverse.io/cortis/artist/0-181334635",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿。写真6枚",
+  "source": "Weverse棚卸し第2バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch2.md）",
   "verified": true
  },
  {
@@ -102707,6 +102803,30 @@
   "verified": true
  },
  {
+  "id": "2026-11-05-weverse-artist-photo-8",
+  "published_date": "2026-11-05",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse写真投稿（本文なし）",
+  "title_original": "",
+  "url": "https://weverse.io/cortis/artist/1-181383223",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿。写真8枚",
+  "source": "Weverse棚卸し第2バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch2.md）",
+  "verified": true
+ },
+ {
   "id": "2026-11-06-instagram-dfzphnlhoyi",
   "published_date": "2026-11-06",
   "event_date": null,
@@ -102843,6 +102963,30 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間12秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-11-07-weverse-artist-cold",
+  "published_date": "2026-11-07",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse投稿「코어분들 감기 조심하세요~」",
+  "title_original": "코어분들 감기 조심하세요~",
+  "url": "https://weverse.io/cortis/artist/4-243494424",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿。写真2枚",
+  "source": "Weverse棚卸し第2バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch2.md）",
   "verified": true
  },
  {
@@ -103006,6 +103150,30 @@
   "tags": [],
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
+  "verified": true
+ },
+ {
+  "id": "2026-11-09-weverse-artist-monday",
+  "published_date": "2026-11-09",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse投稿「월요일 화이팅」",
+  "title_original": "월요일 화이팅",
+  "url": "https://weverse.io/cortis/artist/2-181478316",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿。写真1枚",
+  "source": "Weverse棚卸し第2バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch2.md）",
   "verified": true
  },
  {
@@ -103359,6 +103527,30 @@
   "verified": true
  },
  {
+  "id": "2026-11-13-weverse-artist-photo-6",
+  "published_date": "2026-11-13",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse写真投稿（本文なし）",
+  "title_original": "",
+  "url": "https://weverse.io/cortis/artist/0-181521035",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿。写真6枚",
+  "source": "Weverse棚卸し第2バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch2.md）",
+  "verified": true
+ },
+ {
   "id": "2026-11-13-yt-laubwtycpgo",
   "published_date": "2026-11-13",
   "event_date": null,
@@ -103490,6 +103682,30 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間12秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-11-14-weverse-artist-photo-video",
+  "published_date": "2026-11-14",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse写真投稿（本文なし）",
+  "title_original": "",
+  "url": "https://weverse.io/cortis/artist/4-243781384",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿。写真1枚+動画",
+  "source": "Weverse棚卸し第2バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch2.md）",
   "verified": true
  },
  {
@@ -103871,6 +104087,30 @@
   "verified": true
  },
  {
+  "id": "2026-11-16-weverse-artist-mma-daesang",
+  "published_date": "2026-11-16",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse投稿 MMA大賞受賞コメント",
+  "title_original": "코어 여러분 대상 축하드립니다!! 항상 말하지만 이 상은 정말 코어들을 위한 상이라고 생각합니다. 여러분이 없었더라면 저희는 그냥 음악을 좋아하는 다섯 남자애들이었을 텐데, 여러분이 그 자리에 계셔주신 덕분에 저희가 이렇게 MMA에서 대상을 받는 날까지 온 것 같습니다. 앞으로 얼마 남지 않는 올해도 모두 화이팅했으면 좋겠습니다! 저희도 열심히 해보겠습니다. 감사합니다!!!🙇‍♂️",
+  "url": "https://weverse.io/cortis/artist/0-181590154",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿。写真1枚",
+  "source": "Weverse棚卸し第2バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch2.md）",
+  "verified": true
+ },
+ {
   "id": "2026-11-16-yt-dtmqlfwdkhq",
   "published_date": "2026-11-16",
   "event_date": null,
@@ -104203,6 +104443,30 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間18秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-11-18-weverse-artist-goodnight",
+  "published_date": "2026-11-18",
+  "event_date": null,
+  "platform": "Weverse",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "ジュフン Weverse投稿「다들 굿밤... 근데 우리 코어분들은 혹시 잠을 자도 안 자도 피곤한가요」",
+  "title_original": "다들 굿밤... 근데 우리 코어분들은 혹시 잠을 자도 안 자도 피곤한가요...? 저희가 주는 에너지를 받고도 피곤하다면 조금 더 열심히 하는 수밖에 없겠네요. 아차차, 오늘도 수고했어요! (이건 비밀인데요, 저도 잘 거예요... 여러분도 잘 자요. 그래야 내일도 화이팅 할 수 있으니까요.)",
+  "url": "https://weverse.io/cortis/artist/2-181641934",
+  "thumbnail": null,
+  "tags": [
+   "Weverse",
+   "Artist投稿"
+  ],
+  "note": "ジュフン単独のArtist投稿。動画1本",
+  "source": "Weverse棚卸し第2バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch2.md）",
   "verified": true
  },
  {
