@@ -92267,6 +92267,90 @@
   "verified": true
  },
  {
+  "id": "2026-09-06-x-jp-231587",
+  "published_date": "2026-09-06",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "Xプレゼントキャンペーン告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2096444528039231587",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "引用投稿。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
+  "id": "2026-09-06-x-jp-602453",
+  "published_date": "2026-09-06",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "tour new_pic（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2096529769806602453",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
+  "id": "2026-09-06-x-jp-757156",
+  "published_date": "2026-09-06",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "tour写真投稿（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2096529775141757156",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
   "id": "2026-09-07-instagram-dc-gk45mvwx",
   "published_date": "2026-09-07",
   "event_date": null,
@@ -92460,6 +92544,62 @@
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間59秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
+ },
+ {
+  "id": "2026-09-07-x-jp-599130",
+  "published_date": "2026-09-07",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "CDTV LIVE！LIVE！ new_pic（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2096931492756599130",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
+  "id": "2026-09-07-x-jp-625205",
+  "published_date": "2026-09-07",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "merch告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2096792679363625205",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "引用投稿。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
  },
  {
   "id": "2026-09-07-x-jp-official-x-open",
@@ -93044,6 +93184,90 @@
   "verified": true
  },
  {
+  "id": "2026-09-09-x-jp-321690",
+  "published_date": "2026-09-09",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "merch告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2097505274756321690",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
+  "id": "2026-09-09-x-jp-330170",
+  "published_date": "2026-09-09",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "TBS告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2097595865326330170",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
+  "id": "2026-09-09-x-jp-598473",
+  "published_date": "2026-09-09",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "cafe告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2097657486094598473",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "リンク投稿。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
   "id": "2026-09-09-yt-_2i674wpatm",
   "published_date": "2026-09-09",
   "event_date": null,
@@ -93179,6 +93403,34 @@
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
+ },
+ {
+  "id": "2026-09-10-x-jp-866894",
+  "published_date": "2026-09-10",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "写真告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2097958262737866894",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
  },
  {
   "id": "2026-09-10-yt-yvwjehskmws",
@@ -94150,6 +94402,34 @@
   "verified": true
  },
  {
+  "id": "2026-09-17-x-jp-811952",
+  "published_date": "2026-09-17",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "引用告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2100404371263811952",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "引用投稿。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
   "id": "2026-09-17-yt-255l-aczphw",
   "published_date": "2026-09-17",
   "event_date": null,
@@ -94338,6 +94618,34 @@
   "verified": true
  },
  {
+  "id": "2026-09-18-x-jp-550916",
+  "published_date": "2026-09-18",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "リンク告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2100766764271550916",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "リンク投稿。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
   "id": "2026-09-18-yt-jdr9wrrmjbe",
   "published_date": "2026-09-18",
   "event_date": null,
@@ -94477,6 +94785,34 @@
   "note": "公式@cortis投稿。instagram-cli全量棚卸し（2026-12-24、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。サムネイル未設定",
   "source": "instagram-cli posts --username cortis 全量取得",
   "verified": true
+ },
+ {
+  "id": "2026-09-20-x-jp-121799",
+  "published_date": "2026-09-20",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "写真告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2101642544543121799",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
  },
  {
   "id": "2026-09-21-instagram-ddid7xsgmdr",
@@ -94722,6 +95058,34 @@
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間38秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
+ },
+ {
+  "id": "2026-09-22-x-jp-140520",
+  "published_date": "2026-09-22",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "動画告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2102382414526140520",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "動画添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
  },
  {
   "id": "2026-09-22-yt-o7uw0j5zzls",
@@ -95110,6 +95474,34 @@
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間24秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
+ },
+ {
+  "id": "2026-09-23-x-jp-285308",
+  "published_date": "2026-09-23",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "HYBE長文告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2102714607043285308",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
  },
  {
   "id": "2026-09-23-yt-4hxw34q115k",
@@ -95585,6 +95977,62 @@
   "note": "CORTIS日本公式サイト NEWS（RELEASE）。棚卸し第5弾で残りページ（page2,3,5,6,8,9,11,12）の個別URL取得を完了",
   "source": "CORTIS JAPAN OFFICIAL SITE NEWS一覧＋個別ページ",
   "verified": true
+ },
+ {
+  "id": "2026-09-29-x-jp-037668",
+  "published_date": "2026-09-29",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "Vinyl告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2104753027320037668",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
+  "id": "2026-09-29-x-jp-445378",
+  "published_date": "2026-09-29",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "tour message告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2104893450470445378",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "リンク投稿。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
  },
  {
   "id": "2026-09-30-instagram-dd59jdggd10",
@@ -98049,6 +98497,34 @@
   "verified": true
  },
  {
+  "id": "2026-10-23-x-jp-092129",
+  "published_date": "2026-10-23",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "HYBE CHEERING長文告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2113593783506092129",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
   "id": "2026-10-24-instagram-de3ovacayip",
   "published_date": "2026-10-24",
   "event_date": null,
@@ -98933,6 +99409,34 @@
   "note": "ジュフン単独のArtist投稿。写真6枚",
   "source": "Weverse棚卸し第2バッチ（2026-12-24、Googleログインで閲覧。docs/weverse-inventory-batch2.md）",
   "verified": true
+ },
+ {
+  "id": "2026-11-03-x-jp-593904",
+  "published_date": "2026-11-03",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "FNS告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2117406402226593904",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "リンク投稿。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
  },
  {
   "id": "2026-11-03-yt-e29s1t2ev5o",
@@ -100347,6 +100851,34 @@
   "verified": true
  },
  {
+  "id": "2026-11-16-x-jp-938808",
+  "published_date": "2026-11-16",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "GQ Co-Host長文告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2122185394275938808",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
   "id": "2026-11-16-yt-dtmqlfwdkhq",
   "published_date": "2026-11-16",
   "event_date": null,
@@ -101411,6 +101943,34 @@
   "verified": true
  },
  {
+  "id": "2026-11-21-x-jp-565624",
+  "published_date": "2026-11-21",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "レコード大賞告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2123797262656565624",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "リンク投稿。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
   "id": "2026-11-21-yt-fp5uxjcaq3o",
   "published_date": "2026-11-21",
   "event_date": null,
@@ -101821,6 +102381,34 @@
   "verified": true
  },
  {
+  "id": "2026-11-23-x-jp-809518",
+  "published_date": "2026-11-23",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "HYBE POP-UP告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2124759855214809518",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
   "id": "2026-11-23-yt-3d65qel6um0",
   "published_date": "2026-11-23",
   "event_date": null,
@@ -101988,6 +102576,62 @@
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間17秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
+ },
+ {
+  "id": "2026-11-24-x-jp-112884",
+  "published_date": "2026-11-24",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "PORORO告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2125046997380112884",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
+  "id": "2026-11-24-x-jp-533680",
+  "published_date": "2026-11-24",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "Light Stick告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2125046748628533680",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
  },
  {
   "id": "2026-11-24-yt-7defcj1kzgg",
@@ -102284,6 +102928,62 @@
   "verified": true
  },
  {
+  "id": "2026-11-25-x-jp-510973",
+  "published_date": "2026-11-25",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "merch告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2125469536258510973",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "引用投稿。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
+  "id": "2026-11-25-x-jp-971479",
+  "published_date": "2026-11-25",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "GQ award長文告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2125378936632971479",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
   "id": "2026-11-25-yt-knkahlgzv7e",
   "published_date": "2026-11-25",
   "event_date": null,
@@ -102527,6 +103227,34 @@
   "verified": true
  },
  {
+  "id": "2026-11-26-x-jp-758406",
+  "published_date": "2026-11-26",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "photobook告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2125786626630758406",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "写真添付。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
   "id": "2026-11-26-yt-1on5pij_cty",
   "published_date": "2026-11-26",
   "event_date": null,
@@ -102611,6 +103339,34 @@
   "verified": true
  },
  {
+  "id": "2026-11-27-x-jp-156136",
+  "published_date": "2026-11-27",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "photobook長文告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2126133917703156136",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "引用投稿。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
   "id": "2026-11-28-instagram-dgr4gvhbfa8",
   "published_date": "2026-11-28",
   "event_date": null,
@@ -102692,6 +103448,34 @@
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間23秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
+ },
+ {
+  "id": "2026-11-28-x-jp-105280",
+  "published_date": "2026-11-28",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "Weverse COER Membership JP限定コンテンツ告知（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2126636722264105280",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "リンク投稿。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
  },
  {
   "id": "2026-11-28-yt-u1mfd8wu1u4",
@@ -102924,14 +103708,42 @@
   },
   "title_ja": "GQ MEN OF THE YEAR 2026 new_pic（日本公式X）",
   "title_original": "#持ってこい_new_pic 📸 261130 GQ MEN OF THE YEAR 2026 #CORTIS #가져와_new_pic #GQJP_MOTY #GQMOTY",
-  "url": "https://818archive.wordpress.com/2026/11/30/261130-cortis-japan-twitter-update/",
+  "url": "https://x.com/cortis_jp/status/2127411448125215017",
   "thumbnail": "thumbs-sheet-23.jpg#4,9",
   "tags": [
    "公式X"
   ],
-  "note": "写真添付あり。@cortis_jp投稿の埋め込みで確認。公式X直接URL未確認のためアーカイブページを仮置き（要差し替え）",
-  "source": "公開ウェブ検索・投稿埋め込み（X直接閲覧なし）",
+  "note": "写真添付。@cortis_jp投稿。公式X直接URLを第3バッチで確認し、仮置き出典URLから差し替え",
+  "source": "公開ウェブ検索・投稿埋め込み（X直接閲覧なし）／公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
   "verified": true
+ },
+ {
+  "id": "2026-11-30-x-jp-131156",
+  "published_date": "2026-11-30",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "長文告知（11月30日）（日本公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_jp/status/2127326776221131156",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "日本公式X"
+  ],
+  "note": "リンク投稿。@cortis_jp投稿。原文未取得（長文告知、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
  },
  {
   "id": "2026-12-01-instagram-dgaqlncakm1",
@@ -104144,6 +104956,61 @@
   "verified": true
  },
  {
+  "id": "2026-12-05-x-bighit-035912",
+  "published_date": "2026-12-05",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "몸 좀 풀어봤습니다（公式X）",
+  "title_original": "몸 좀 풀어봤습니다 🔗 vt.tiktok.com/ZSsnqnuPC/ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2129185551547035912",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-05-x-bighit-401611",
+  "published_date": "2026-12-05",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "Spotify Best of Boy in the Moon 2026表紙告知（公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_bighit/status/2129167962695401611",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "写真添付。@cortis_bighit投稿。原文未取得（省略表示、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
   "id": "2026-12-05-x-jp-coer-membership-open",
   "published_date": "2026-12-05",
   "event_date": null,
@@ -104303,13 +105170,41 @@
   },
   "title_ja": "2026 Asia Artist Awards new_pic（公式X）",
   "title_original": "#가져와_new_pic 📸 261206 2026 Asia Artist Awards #CORTIS #코르티스",
-  "url": "https://818archive.wordpress.com/2026/12/06/261206-cortis-twitter-update/",
+  "url": "https://x.com/cortis_bighit/status/2129588603508720062",
   "thumbnail": "thumbs-sheet-24.jpg#0,3",
   "tags": [
    "公式X"
   ],
-  "note": "写真添付あり。@cortis_bighit投稿の埋め込みで確認。公式X直接URL未確認のためアーカイブページを仮置き（要差し替え）",
-  "source": "公開ウェブ検索・投稿埋め込み（X直接閲覧なし）",
+  "note": "写真添付。@cortis_bighit投稿。公式X直接URLを第3バッチで確認し、仮置き出典URLから差し替え",
+  "source": "公開ウェブ検索・投稿埋め込み（X直接閲覧なし）／公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-06-x-bighit-762292",
+  "published_date": "2026-12-06",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "so smooth（公式X）",
+  "title_original": "so smooth 🔗 vt.tiktok.com/ZSs7y4HvB/ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2129425761920762292",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
   "verified": true
  },
  {
@@ -104470,6 +105365,60 @@
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間23秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
   "verified": true
+ },
+ {
+  "id": "2026-12-07-x-bighit-399669",
+  "published_date": "2026-12-07",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "AAA 2026ステージ動画（公式X）",
+  "title_original": "[Video] #CORTIS (#코르티스) ‘ACAI + TNT + YOUNGCREATORCREW + REDRED’ @ 2026 Asia Artist Awards (youtu.be/mDLuEBnf8eY) #CORTIS_ACAI #CORTIS_TNT #CORTIS_YOUNGCREATORCREW #CORTIS_REDRED #GREENGREEN",
+  "url": "https://x.com/cortis_bighit/status/2129593362848399669",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "リンク投稿。@cortis_bighit投稿",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-07-x-bighit-892876",
+  "published_date": "2026-12-07",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "AAA対象2冠王感謝（公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_bighit/status/2129758640982892876",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。原文未取得（省略表示、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
  },
  {
   "id": "2026-12-07-yt-2avmalhwabq",
@@ -104661,6 +105610,116 @@
   "verified": true
  },
  {
+  "id": "2026-12-08-x-bighit-101876",
+  "published_date": "2026-12-08",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "Everybody on TikTok, thank you（公式X）",
+  "title_original": "Everybody on TikTok, thank you for loving us! 🔗 vt.tiktok.com/ZSsK6aHTB/ #CORTIS #코르티스 #TheYearOnTikTok",
+  "url": "https://x.com/cortis_bighit/status/2130135638209101876",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-08-x-bighit-104827",
+  "published_date": "2026-12-08",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "GDA投票告知（公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_bighit/status/2130217941237104827",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "リンク投稿。@cortis_bighit投稿。原文未取得（省略表示、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
+  "id": "2026-12-08-x-bighit-794582",
+  "published_date": "2026-12-08",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "GREENGREEN 'STUDIO' 비하인드 필름告知（公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_bighit/status/2130260601003794582",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "リンク投稿。@cortis_bighit投稿。原文未取得（省略表示、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
+  "id": "2026-12-08-x-bighit-828054",
+  "published_date": "2026-12-08",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "ㅋㅋㅋㅋ실수（公式X）",
+  "title_original": "ㅋㅋㅋㅋ실수 🔗 vt.tiktok.com/ZSsENjMQD/ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2130226095907828054",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
   "id": "2026-12-08-yt-czhwndghhcm",
   "published_date": "2026-12-08",
   "event_date": null,
@@ -104800,6 +105859,61 @@
   "verified": true
  },
  {
+  "id": "2026-12-09-x-bighit-640051",
+  "published_date": "2026-12-09",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "random aura check（公式X）",
+  "title_original": "random aura check 🔗 vt.tiktok.com/ZSGJfJQ7A/ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2130588839152640051",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-09-x-bighit-709571",
+  "published_date": "2026-12-09",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "Apple Music Replay告知（公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_bighit/status/2130543313954709571",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。原文未取得（省略表示、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
   "id": "2026-12-09-x-jp-cdtv-live",
   "published_date": "2026-12-09",
   "event_date": null,
@@ -104902,6 +106016,57 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間16秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-10-x-bighit-279663",
+  "published_date": "2026-12-10",
+  "event_date": "2026-12-25",
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "[Notice] 261225 お知らせ（公式X）",
+  "title_original": "",
+  "url": "https://x.com/cortis_bighit/status/2130935559451279663",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "リンク投稿。@cortis_bighit投稿。原文未取得（省略表示、要再取得）",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": false
+ },
+ {
+  "id": "2026-12-10-x-bighit-661824",
+  "published_date": "2026-12-10",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "winter made me juhoonie（公式X）",
+  "title_original": "winter made me juhoonie 🔗 vt.tiktok.com/ZSGL9EqhE/ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2130951189856661824",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
   "verified": true
  },
  {
@@ -105036,6 +106201,88 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間21秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-11-x-bighit-118758",
+  "published_date": "2026-12-11",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "smelling like a teen（公式X）",
+  "title_original": "smelling like a teen 🌱 (youtu.be/3O2QJ3XmxSE) #CORTIS #코르티스 #SMELLING_LIKE_A_TEEN",
+  "url": "https://x.com/cortis_bighit/status/2131358357177118758",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "写真添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-11-x-bighit-429877",
+  "published_date": "2026-12-11",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "who's excited for the holidays?（公式X）",
+  "title_original": "who's excited for the holidays? 🔗 vt.tiktok.com/ZSGYcHerV/ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2131313410063429877",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-11-x-bighit-548741",
+  "published_date": "2026-12-11",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "Look how far we've come!（公式X）",
+  "title_original": "Look how far we've come! Thank you, COER! ❤️🔥",
+  "url": "https://x.com/cortis_bighit/status/2131240897224548741",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "写真添付。@cortis_bighit投稿",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
   "verified": true
  },
  {
@@ -105312,6 +106559,62 @@
   "verified": true
  },
  {
+  "id": "2026-12-12-x-bighit-196721",
+  "published_date": "2026-12-12",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "코어들도 les gooo（公式X）",
+  "title_original": "코어들도 les gooo 🔗 vt.tiktok.com/ZSG66hvec/ #CORTIS #코르티스 #CORTIS_GO #COLOR_OUTSIDE_THE_LINES #COTL",
+  "url": "https://x.com/cortis_bighit/status/2131585395620196721",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-12-x-bighit-561303",
+  "published_date": "2026-12-12",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "형이 200cm잖아（公式X）",
+  "title_original": "형이 200cm잖아 🔗 vt.tiktok.com/ZSGMKNffP/ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2131751337700561303",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
   "id": "2026-12-12-yt-0fbcq4cqryi",
   "published_date": "2026-12-12",
   "event_date": null,
@@ -105478,6 +106781,62 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間40秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-13-x-bighit-538679",
+  "published_date": "2026-12-13",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "꽉 잡아 날 덮치기 전에（公式X）",
+  "title_original": "꽉 잡아 날 덮치기 전에 🔗 vt.tiktok.com/ZSGknPbov/ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2132113860811538679",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-13-x-bighit-988655",
+  "published_date": "2026-12-13",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "level: extreme（公式X）",
+  "title_original": "level: extreme 🔗 vt.tiktok.com/ZSGh54upf/ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2131962948293988655",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
   "verified": true
  },
  {
@@ -105745,6 +107104,61 @@
   "verified": true
  },
  {
+  "id": "2026-12-14-x-bighit-271569",
+  "published_date": "2026-12-14",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "되고파 너의 오빠（公式X）",
+  "title_original": "되고파 너의 오빠 🔗 vt.tiktok.com/ZSGBp2CN2/ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2132265893317271569",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-14-x-bighit-536104",
+  "published_date": "2026-12-14",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "Spotify Wrapped 街頭広告（公式X）",
+  "title_original": "Heads up 👀 CORTIS made it onto the streets with @Spotify Wrapped Snap it, post it, tag us, COER. We'll be looking 🎧 #CORTIS #코르티스 #SpotifyWrapped",
+  "url": "https://x.com/cortis_bighit/status/2132394421832536104",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "写真添付。@cortis_bighit投稿",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
   "id": "2026-12-14-x-jp-with-music",
   "published_date": "2026-12-14",
   "event_date": null,
@@ -105916,6 +107330,116 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間30秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-15-x-bighit-391819",
+  "published_date": "2026-12-15",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "오늘 연습곡 패션（公式X）",
+  "title_original": "오늘 연습곡 패션 #댄스부 #코어고 🔗 vt.tiktok.com/ZSGygrEVY/ #CORTIS #코르티스 #CORTIS_FaSHioN #COLOR_OUTSIDE_THE_LINES #COTL",
+  "url": "https://x.com/cortis_bighit/status/2132778276888391819",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-15-x-bighit-495204",
+  "published_date": "2026-12-15",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "찍다가 쉬는 시간 끝남（公式X）",
+  "title_original": "찍다가 쉬는 시간 끝남 #08 #09 🔗 vt.tiktok.com/ZSGy9LhsH/ #CORTIS #코르티스 #CORTIS_MONEYMONEYMONEY #GREENGREEN_playextended",
+  "url": "https://x.com/cortis_bighit/status/2132763382095495204",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-15-x-bighit-617466",
+  "published_date": "2026-12-15",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "난 오른손잡이야（公式X）",
+  "title_original": "난 오른손잡이야 ✋ (youtu.be/7pxN5xVQiN0) #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2132807907238617466",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "写真添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-15-x-bighit-709191",
+  "published_date": "2026-12-15",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "REDRED SpotifyKR Top Track of 2026（公式X）",
+  "title_original": "The trophy's here 🏆 \"REDRED\" is @SpotifyKR's Top Track of 2026! This one's for you, COER 💚❤️ #CORTIS #코르티스 #SpotifyWrapped @Spotify @spotifyartists",
+  "url": "https://x.com/cortis_bighit/status/2132717291804709191",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "写真添付。@cortis_bighit投稿",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
   "verified": true
  },
  {
@@ -106196,6 +107720,34 @@
   "verified": true
  },
  {
+  "id": "2026-12-16-x-bighit-822084",
+  "published_date": "2026-12-16",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "@내친구들（公式X）",
+  "title_original": "@내친구들 🔗 vt.tiktok.com/ZSGaHJomr/ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2133171436902822084",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
   "id": "2026-12-16-yt-el48jwd4xwy",
   "published_date": "2026-12-16",
   "event_date": null,
@@ -106359,6 +107911,61 @@
   ],
   "note": "CORTIS公式TikTok @cortis_bighit。動画時間7秒。scope判定はキャプション基準（映像内の出演有無は未検証）。",
   "source": "yt-dlpで2026-12-24取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換。ページネーション空応答のため2026-01-05以降のみ取得（それ以前は未取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-17-x-bighit-753306",
+  "published_date": "2026-12-17",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "no wonder coers are busy（公式X）",
+  "title_original": "no wonder coers are busy 🔗 vt.tiktok.com/ZSGumsTXL/ #CORTIS #코르티스",
+  "url": "https://x.com/cortis_bighit/status/2133412073736753306",
+  "thumbnail": null,
+  "tags": [
+   "公式X",
+   "TikTok"
+  ],
+  "note": "動画添付。@cortis_bighit投稿。ジュフン出演未確認（TikTok動画等、要確認）。X棚卸し2026-12-27",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-17-x-bighit-862635",
+  "published_date": "2026-12-17",
+  "event_date": null,
+  "platform": "X",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "TikTok #1 global artist感謝（Times Square）（公式X）",
+  "title_original": "Thank you COER! You made us #1 global artist on TikTok ❤️🔥 📍Times Square, 1530 Broadway, New York (~12/31) #CORTIS #코르티스 #TheYearOnTikTok",
+  "url": "https://x.com/cortis_bighit/status/2133396785418862635",
+  "thumbnail": null,
+  "tags": [
+   "公式X"
+  ],
+  "note": "動画添付。@cortis_bighit投稿",
+  "source": "公式X棚卸し第3バッチ（2026-12-27。docs/x-inventory-batch3.md）",
   "verified": true
  },
  {
