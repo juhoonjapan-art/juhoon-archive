@@ -108941,5 +108941,843 @@
   "note": "CORTIS公式YouTube @cortis_bighit。動画時間7秒。",
   "source": "yt-dlpで2026-12-24取得：公式チャンネルvideos/shortsタブ全量（HYBE LABELSはチャンネル内検索でCORTIS抽出）＋各動画メタデータ。公開日はtimestampをKST変換",
   "verified": true
+ },
+ {
+  "id": "2026-12-24-instagram-dhu1octh4v7",
+  "published_date": "2026-12-24",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram at least i laughed",
+  "title_original": "at least i laughed\n\n#CORTIS #코르티스",
+  "url": "https://www.instagram.com/reel/DhU1Octh4v7/",
+  "thumbnail": "thumbs/2026-12-24-instagram-dhu1octh4v7.jpg",
+  "tags": [
+   "リール"
+  ],
+  "note": "公式@cortis投稿。instagram-cli取得（2026-12-28、投稿時刻UTCをKST変換）。単独出演の可能性がありジュフン出演未確認（要確認）。scope判定はキャプション基準。",
+  "source": "instagram-cli posts --username cortis（2026-12-28取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-24-instagram-dhvyipnh2wy",
+  "published_date": "2026-12-24",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "公式Instagram I have the one and only 24K CORTIS Ball",
+  "title_original": "I have the one and only 24K CORTIS Ball\n\n#24kgoldcortisball #CORTIS #코르티스",
+  "url": "https://www.instagram.com/reel/DhVYIPnh2Wy/",
+  "thumbnail": "thumbs/2026-12-24-instagram-dhvyipnh2wy.jpg",
+  "tags": [
+   "リール"
+  ],
+  "note": "公式@cortis投稿。instagram-cli取得（2026-12-28、投稿時刻UTCをKST変換）。サムネイル目視＋報道でジュフン単独と確認（24K gold CORTIS Ballシリーズ、他メンバー分は除外）。",
+  "source": "instagram-cli posts --username cortis（2026-12-28取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-24-tt-7722792458924330292",
+  "published_date": "2026-12-24",
+  "event_date": null,
+  "platform": "TikTok",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "at least i laughed #CORTIS #코르티스",
+  "title_original": "at least i laughed #CORTIS #코르티스",
+  "url": "https://www.tiktok.com/@cortis_bighit/video/7722792458924330292",
+  "thumbnail": "thumbs/2026-12-24-tt-7722792458924330292.jpg",
+  "tags": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "note": "CORTIS公式TikTok @cortis_bighit。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "source": "yt-dlpで2026-12-28取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-24-tt-7722870531711569158",
+  "published_date": "2026-12-24",
+  "event_date": null,
+  "platform": "TikTok",
+  "type": "投稿",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "I have the one and only 24K CORTIS Ball #24kgoldcortisball #CORTIS #코르티스",
+  "title_original": "I have the one and only 24K CORTIS Ball #24kgoldcortisball #CORTIS #코르티스",
+  "url": "https://www.tiktok.com/@cortis_bighit/video/7722870531711569158",
+  "thumbnail": "thumbs/2026-12-24-tt-7722870531711569158.jpg",
+  "tags": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "note": "CORTIS公式TikTok @cortis_bighit。ジュフン単独（24K gold CORTIS Ballシリーズ、他メンバー分は除外）。",
+  "source": "yt-dlpで2026-12-28取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-24-yt-7op5kumv0fo",
+  "published_date": "2026-12-24",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "Shorts",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "I have the one and only 24K CORTIS Ball #24kgoldcortisball #CORTIS #코르티스",
+  "title_original": "I have the one and only 24K CORTIS Ball #24kgoldcortisball #CORTIS #코르티스",
+  "url": "https://www.youtube.com/watch?v=7oP5kUMv0fo",
+  "thumbnail": null,
+  "tags": [
+   "CORTIS",
+   "코르티스",
+   "Shorts"
+  ],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間14秒。ジュフン単独（24K gold CORTIS Ballシリーズ、他メンバー分は除外）。",
+  "source": "yt-dlpで2026-12-28取得：公式チャンネルvideos/shortsタブ＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-24-yt-intbyr9z3jy",
+  "published_date": "2026-12-24",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "Shorts",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "at least i laughed #CORTIS #코르티스",
+  "title_original": "at least i laughed #CORTIS #코르티스",
+  "url": "https://www.youtube.com/watch?v=iNTBYR9Z3JY",
+  "thumbnail": null,
+  "tags": [
+   "CORTIS",
+   "코르티스",
+   "Shorts"
+  ],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間9秒。",
+  "source": "yt-dlpで2026-12-28取得：公式チャンネルvideos/shortsタブ＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-24-yt-la1rfk7bngs",
+  "published_date": "2026-12-24",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "動画",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "home alone: 24k cortis ball",
+  "title_original": "home alone: 24k cortis ball",
+  "url": "https://www.youtube.com/watch?v=la1rfK7bngs",
+  "thumbnail": null,
+  "tags": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間1946秒。",
+  "source": "yt-dlpで2026-12-28取得：公式チャンネルvideos/shortsタブ＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-25-instagram-dhw3tc8heit",
+  "published_date": "2026-12-25",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram hope coer loves it",
+  "title_original": "hope coer loves it\n\n#CORTIS #코르티스",
+  "url": "https://www.instagram.com/reel/DhW3tC8hEIT/",
+  "thumbnail": "thumbs/2026-12-25-instagram-dhw3tc8heit.jpg",
+  "tags": [
+   "リール"
+  ],
+  "note": "公式@cortis投稿。instagram-cli取得（2026-12-28、投稿時刻UTCをKST変換）。単独出演の可能性がありジュフン出演未確認（要確認）。scope判定はキャプション基準。",
+  "source": "instagram-cli posts --username cortis（2026-12-28取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-25-instagram-dhww2bomtjv",
+  "published_date": "2026-12-25",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram 😱",
+  "title_original": "😱",
+  "url": "https://www.instagram.com/p/DhWw2BomtjV/",
+  "thumbnail": null,
+  "tags": [],
+  "note": "公式@cortis投稿。instagram-cli取得（2026-12-28、投稿時刻UTCをKST変換）。カルーセル投稿。scope判定はキャプション基準で写真内の出演は未検証（要確認）。",
+  "source": "instagram-cli posts --username cortis（2026-12-28取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-25-instagram-dhwxv6mmuzr",
+  "published_date": "2026-12-25",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram home alone",
+  "title_original": "home alone",
+  "url": "https://www.instagram.com/p/DhWxV6mmuZR/",
+  "thumbnail": null,
+  "tags": [],
+  "note": "公式@cortis投稿。instagram-cli取得（2026-12-28、投稿時刻UTCをKST変換）。カルーセル投稿。scope判定はキャプション基準で写真内の出演は未検証（要確認）。",
+  "source": "instagram-cli posts --username cortis（2026-12-28取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-25-instagram-dhx85r9bvlb",
+  "published_date": "2026-12-25",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram 작은 미소 하나만 주면 돼 ",
+  "title_original": "작은 미소 하나만 주면 돼 \n\n#CORTIS #코르티스",
+  "url": "https://www.instagram.com/reel/DhX85R9BVLb/",
+  "thumbnail": "thumbs/2026-12-25-instagram-dhx85r9bvlb.jpg",
+  "tags": [
+   "リール"
+  ],
+  "note": "公式@cortis投稿。instagram-cli取得（2026-12-28、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。",
+  "source": "instagram-cli posts --username cortis（2026-12-28取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-25-instagram-dhx8shhblyn",
+  "published_date": "2026-12-25",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram put your hands up come on",
+  "title_original": "put your hands up come on\n\n#CORTIS #코르티스",
+  "url": "https://www.instagram.com/reel/DhX8ShhBlyN/",
+  "thumbnail": "thumbs/2026-12-25-instagram-dhx8shhblyn.jpg",
+  "tags": [
+   "リール"
+  ],
+  "note": "公式@cortis投稿。instagram-cli取得（2026-12-28、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。",
+  "source": "instagram-cli posts --username cortis（2026-12-28取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-25-tt-7723086361909021953",
+  "published_date": "2026-12-25",
+  "event_date": null,
+  "platform": "TikTok",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "hope coer loves it #CORTIS #코르티스",
+  "title_original": "hope coer loves it #CORTIS #코르티스",
+  "url": "https://www.tiktok.com/@cortis_bighit/video/7723086361909021953",
+  "thumbnail": "thumbs/2026-12-25-tt-7723086361909021953.jpg",
+  "tags": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "note": "CORTIS公式TikTok @cortis_bighit。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "source": "yt-dlpで2026-12-28取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-25-tt-7723241066018704692",
+  "published_date": "2026-12-25",
+  "event_date": null,
+  "platform": "TikTok",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "put your hands up come on #CORTIS #코르티스",
+  "title_original": "put your hands up come on #CORTIS #코르티스",
+  "url": "https://www.tiktok.com/@cortis_bighit/video/7723241066018704692",
+  "thumbnail": "thumbs/2026-12-25-tt-7723241066018704692.jpg",
+  "tags": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "note": "CORTIS公式TikTok @cortis_bighit。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "source": "yt-dlpで2026-12-28取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-25-yt-aoma75luegg",
+  "published_date": "2026-12-25",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "Shorts",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "hope coer loves it #CORTIS #코르티스",
+  "title_original": "hope coer loves it #CORTIS #코르티스",
+  "url": "https://www.youtube.com/watch?v=aoma75LUEgg",
+  "thumbnail": null,
+  "tags": [
+   "CORTIS",
+   "코르티스",
+   "Shorts"
+  ],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間16秒。",
+  "source": "yt-dlpで2026-12-28取得：公式チャンネルvideos/shortsタブ＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-25-yt-taydnh9flg0",
+  "published_date": "2026-12-25",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "Shorts",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "작은 미소 하나만 주면 돼 #CORTIS #코르티스",
+  "title_original": "작은 미소 하나만 주면 돼 #CORTIS #코르티스",
+  "url": "https://www.youtube.com/watch?v=tAyDnh9FLG0",
+  "thumbnail": null,
+  "tags": [
+   "CORTIS",
+   "코르티스",
+   "Shorts"
+  ],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間30秒。",
+  "source": "yt-dlpで2026-12-28取得：公式チャンネルvideos/shortsタブ＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-25-yt-zcfehxx7wsi",
+  "published_date": "2026-12-25",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "Shorts",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "put your hands up come on #CORTIS #코르티스",
+  "title_original": "put your hands up come on #CORTIS #코르티스",
+  "url": "https://www.youtube.com/watch?v=zcfEhxX7WSI",
+  "thumbnail": null,
+  "tags": [
+   "CORTIS",
+   "코르티스",
+   "Shorts"
+  ],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間40秒。",
+  "source": "yt-dlpで2026-12-28取得：公式チャンネルvideos/shortsタブ＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-26-instagram-dhahij8b7kg",
+  "published_date": "2026-12-26",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram randomly tried this",
+  "title_original": "randomly tried this\n\n#CORTIS #코르티스",
+  "url": "https://www.instagram.com/reel/DhahIJ8B7KG/",
+  "thumbnail": "thumbs/2026-12-26-instagram-dhahij8b7kg.jpg",
+  "tags": [
+   "リール"
+  ],
+  "note": "公式@cortis投稿。instagram-cli取得（2026-12-28、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。",
+  "source": "instagram-cli posts --username cortis（2026-12-28取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-26-instagram-dhz_0sdghds",
+  "published_date": "2026-12-26",
+  "event_date": "2026-12-25",
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram 2026 SBS 가요대전 🔥",
+  "title_original": "2026 SBS 가요대전 🔥",
+  "url": "https://www.instagram.com/p/DhZ_0SDGhdS/",
+  "thumbnail": null,
+  "tags": [],
+  "note": "公式@cortis投稿。instagram-cli取得（2026-12-28、投稿時刻UTCをKST変換）。カルーセル投稿。scope判定はキャプション基準で写真内の出演は未検証（要確認）。",
+  "source": "instagram-cli posts --username cortis（2026-12-28取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-26-instagram-dhz_4igmjzc",
+  "published_date": "2026-12-26",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram 🎄🎅❄️",
+  "title_original": "🎄🎅❄️",
+  "url": "https://www.instagram.com/p/DhZ_4Igmjzc/",
+  "thumbnail": null,
+  "tags": [],
+  "note": "公式@cortis投稿。instagram-cli取得（2026-12-28、投稿時刻UTCをKST変換）。カルーセル投稿。scope判定はキャプション基準で写真内の出演は未検証（要確認）。",
+  "source": "instagram-cli posts --username cortis（2026-12-28取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-26-instagram-dhz_vkvgons",
+  "published_date": "2026-12-26",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram 🕶️",
+  "title_original": "🕶️",
+  "url": "https://www.instagram.com/p/DhZ_vkVGons/",
+  "thumbnail": null,
+  "tags": [],
+  "note": "公式@cortis投稿。instagram-cli取得（2026-12-28、投稿時刻UTCをKST変換）。カルーセル投稿。scope判定はキャプション基準で写真内の出演は未検証（要確認）。",
+  "source": "instagram-cli posts --username cortis（2026-12-28取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-26-instagram-dhzcctdgikf",
+  "published_date": "2026-12-26",
+  "event_date": null,
+  "platform": "Instagram",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "公式Instagram 쿵쿠쿵칵이라고",
+  "title_original": "쿵쿠쿵칵이라고\n\n#CORTIS #코르티스",
+  "url": "https://www.instagram.com/reel/DhZccTDgikf/",
+  "thumbnail": "thumbs/2026-12-26-instagram-dhzcctdgikf.jpg",
+  "tags": [
+   "リール"
+  ],
+  "note": "公式@cortis投稿。instagram-cli取得（2026-12-28、投稿時刻UTCをKST変換）。scope判定はキャプション基準で映像・写真内の出演は未検証。",
+  "source": "instagram-cli posts --username cortis（2026-12-28取得）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-26-sbs-1xmkymv_m10",
+  "published_date": "2026-12-26",
+  "event_date": "2026-12-25",
+  "platform": "音楽番組",
+  "type": "本舞台",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "SBS歌謡大典 本舞台「안녕이란 말 대신 (Instead say goodbye) (원곡 : 비) (2002)」",
+  "title_original": "CORTIS(코르티스) - 안녕이란 말 대신 (Instead say goodbye) (원곡 : 비) (2002) @2026 SBS GayoDaejeon 30TH",
+  "url": "https://www.youtube.com/watch?v=1XmKYmV_m10",
+  "thumbnail": null,
+  "tags": [
+   "SBS歌謡大典",
+   "2026 SBS Gayo Daejeon 30th"
+  ],
+  "note": "SBSKPOP X INKIGAYO公式チャンネル。2026 SBS歌謡大典30th（2026-12-25開催）。",
+  "source": "yt-dlp：SBS公式チャンネル内検索「CORTIS」＋各動画メタデータ（公開日はtimestampをKST変換）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-26-sbs-bbyx38lkrvu",
+  "published_date": "2026-12-26",
+  "event_date": "2026-12-25",
+  "platform": "音楽番組",
+  "type": "本舞台",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "SBS歌謡大典 本舞台「Wassup + REDRED」",
+  "title_original": "CORTIS(코르티스) - Wassup + REDRED @2026 SBS GayoDaejeon 30TH",
+  "url": "https://www.youtube.com/watch?v=bByX38LkrvU",
+  "thumbnail": null,
+  "tags": [
+   "SBS歌謡大典",
+   "2026 SBS Gayo Daejeon 30th"
+  ],
+  "note": "SBSKPOP X INKIGAYO公式チャンネル。2026 SBS歌謡大典30th（2026-12-25開催）。",
+  "source": "yt-dlp：SBS公式チャンネル内検索「CORTIS」＋各動画メタデータ（公開日はtimestampをKST変換）",
+  "verified": true
+ },
+ {
+  "id": "2026-12-26-tt-7723279629313756422",
+  "published_date": "2026-12-26",
+  "event_date": null,
+  "platform": "TikTok",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "작은 미소 하나만 주면 돼  #CORTIS #코르티스",
+  "title_original": "작은 미소 하나만 주면 돼  #CORTIS #코르티스",
+  "url": "https://www.tiktok.com/@cortis_bighit/video/7723279629313756422",
+  "thumbnail": "thumbs/2026-12-26-tt-7723279629313756422.jpg",
+  "tags": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "note": "CORTIS公式TikTok @cortis_bighit。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "source": "yt-dlpで2026-12-28取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-26-tt-7723457341407988993",
+  "published_date": "2026-12-26",
+  "event_date": null,
+  "platform": "TikTok",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "쿵쿠쿵칵이라고 #CORTIS #코르티스",
+  "title_original": "쿵쿠쿵칵이라고 #CORTIS #코르티스",
+  "url": "https://www.tiktok.com/@cortis_bighit/video/7723457341407988993",
+  "thumbnail": "thumbs/2026-12-26-tt-7723457341407988993.jpg",
+  "tags": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "note": "CORTIS公式TikTok @cortis_bighit。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "source": "yt-dlpで2026-12-28取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-26-tt-7723612118771141940",
+  "published_date": "2026-12-26",
+  "event_date": null,
+  "platform": "TikTok",
+  "type": "投稿",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "randomly tried this #CORTIS #코르티스",
+  "title_original": "randomly tried this #CORTIS #코르티스",
+  "url": "https://www.tiktok.com/@cortis_bighit/video/7723612118771141940",
+  "thumbnail": "thumbs/2026-12-26-tt-7723612118771141940.jpg",
+  "tags": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "note": "CORTIS公式TikTok @cortis_bighit。scope判定はキャプション基準（映像内の出演有無は未検証）。",
+  "source": "yt-dlpで2026-12-28取得：公式TikTok @cortis_bighit投稿一覧（impersonate chrome）。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-26-yt-ebppue-pdkc",
+  "published_date": "2026-12-26",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "動画",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "형 집에 가자",
+  "title_original": "형 집에 가자",
+  "url": "https://www.youtube.com/watch?v=EbpPUE-pDKc",
+  "thumbnail": null,
+  "tags": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間346秒。",
+  "source": "yt-dlpで2026-12-28取得：公式チャンネルvideos/shortsタブ＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-26-yt-kruph7qkbpk",
+  "published_date": "2026-12-26",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "Shorts",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "쿵쿠쿵칵이라고 #CORTIS #코르티스",
+  "title_original": "쿵쿠쿵칵이라고 #CORTIS #코르티스",
+  "url": "https://www.youtube.com/watch?v=krUph7qKBPk",
+  "thumbnail": null,
+  "tags": [
+   "CORTIS",
+   "코르티스",
+   "Shorts"
+  ],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間25秒。",
+  "source": "yt-dlpで2026-12-28取得：公式チャンネルvideos/shortsタブ＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-26-yt-yrpd1r9tq70",
+  "published_date": "2026-12-26",
+  "event_date": null,
+  "platform": "YouTube",
+  "type": "Shorts",
+  "members": {
+   "scope": "group",
+   "names": [
+    "JUHOON",
+    "MARTIN",
+    "JAMES",
+    "SEONGHYEON",
+    "KEONHO"
+   ]
+  },
+  "title_ja": "randomly tried this #CORTIS #코르티스",
+  "title_original": "randomly tried this #CORTIS #코르티스",
+  "url": "https://www.youtube.com/watch?v=YRPd1R9tQ70",
+  "thumbnail": null,
+  "tags": [
+   "CORTIS",
+   "코르티스",
+   "Shorts"
+  ],
+  "note": "CORTIS公式YouTube @cortis_bighit。動画時間14秒。",
+  "source": "yt-dlpで2026-12-28取得：公式チャンネルvideos/shortsタブ＋各動画メタデータ。公開日はtimestampをKST変換",
+  "verified": true
+ },
+ {
+  "id": "2026-12-27-sbs-hliaindkmre",
+  "published_date": "2026-12-27",
+  "event_date": "2026-12-25",
+  "platform": "音楽番組",
+  "type": "チッケム",
+  "members": {
+   "scope": "solo",
+   "names": [
+    "JUHOON"
+   ]
+  },
+  "title_ja": "SBS歌謡大典「안녕이란 말 대신」ジュフンチッケム",
+  "title_original": "[2026 가요대전 30th 4K] 코르티스 주훈 '안녕이란 말 대신 (원곡 : 비)' (CORTIS JUHOON 'Instead say goodbye' FanCam) @SBS",
+  "url": "https://www.youtube.com/watch?v=hlIAINdkmrE",
+  "thumbnail": null,
+  "tags": [
+   "SBS歌謡大典",
+   "2026 SBS Gayo Daejeon 30th",
+   "チッケム"
+  ],
+  "note": "SBSKPOP ZOOM公式チャンネル。2026 SBS歌謡大典30th（2026-12-25開催）。",
+  "source": "yt-dlp：SBS公式チャンネル内検索「CORTIS」＋各動画メタデータ（公開日はtimestampをKST変換）",
+  "verified": true
  }
 ]
